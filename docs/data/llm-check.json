@@ -1,0 +1,19 @@
+{
+ "t": 1796324379216,
+ "alert": "a-mx7x5kzc-sql-crash",
+ "type": "crash",
+ "model": "openai/gpt-4.1-mini",
+ "accepted": false,
+ "stats": {
+  "used": 0,
+  "rejected": 0,
+  "failed": 1,
+  "model": "openai/gpt-4.1-mini"
+ },
+ "template": {
+  "en": "The price moved -41% in the last hour and is now $0.000104.",
+  "pt": "O preço variou -41% na última hora e agora está em $0.000104."
+ },
+ "llm": null,
+ "tokenSet": true
+}

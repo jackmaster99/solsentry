@@ -1,5 +1,27 @@
 [
  {
+  "t": 1796324378232,
+  "trigger": "workflow_dispatch",
+  "ms": 679,
+  "tokens": 15,
+  "wallets": 0,
+  "coingeckoCalls": 2,
+  "coingeckoErrors": 0,
+  "rpcCalls": 2,
+  "rpcErrors": 0,
+  "opened": [
+   "a-mx7x5kzc-sql-crash"
+  ],
+  "resolved": [],
+  "llm": {
+   "used": 0,
+   "rejected": 0,
+   "failed": 0,
+   "model": null
+  },
+  "errors": []
+ },
+ {
   "t": 1796324327225,
   "trigger": "workflow_dispatch",
   "ms": 1114,
