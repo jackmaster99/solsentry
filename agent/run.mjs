@@ -1,4 +1,4 @@
-// One patrol. Run every 15 minutes by GitHub Actions (or `node agent/run.mjs` locally).
+// One patrol. Run by GitHub Actions on a twice-daily schedule, or `node agent/run.mjs` locally.
 import { observe, tokensMulti } from "./observe.mjs";
 import { detect, detectFrozen, diffConditions } from "./detect.mjs";
 import { templateText, llmRewrite, llmStats, drafts } from "./narrate.mjs";
@@ -140,7 +140,7 @@ export async function patrol({ trigger = process.env.TRIGGER || "local", now = D
     lastPatrol: now, patrols: state.patrols, tokens: tokens.length, wallets: watch.wallets.length,
     openAlerts: tokens.reduce((n, t) => n + t.openAlerts.length, 0), alertsTotal: Math.min(alerts.length, LIMITS.alertsKept),
     walletsView: watch.wallets.map((w) => ({ ...w, ...(state.wallets[w.address] || {}) })),
-    schedule: "every 15 minutes (GitHub Actions cron; GitHub may delay scheduled runs)",
+    schedule: "automatic twice a day (GitHub Actions cron; GitHub may delay or skip scheduled runs). Check now on the site does not depend on this.",
   });
   return run;
 }

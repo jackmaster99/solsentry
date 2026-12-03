@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SolSentry · a sentinel for what you already hold on Solana</title>
-<meta name="description" content="SolSentry is an autonomous Solana agent: every 15 minutes it re-checks the tokens and wallets it watches and alerts you, with sources, when the exit changes after you bought. Data by CoinGecko API.">
+<meta name="description" content="SolSentry: click Check now and it evaluates a Solana token on the spot, in your browser. An autonomous agent also watches over time and alerts you, with sources, when the exit changes after you bought. Data by CoinGecko API.">
 <meta property="og:title" content="SolSentry · Solana sentinel agent">
-<meta property="og:description" content="Liquidity pulled, new mint/freeze powers, fees raised, sellers gone: SolSentry patrols every 15 minutes and explains it in PT/EN, with sources.">
+<meta property="og:description" content="Liquidity pulled, new mint/freeze powers, fees raised, sellers gone: check any token now with one click, in your browser. Data by CoinGecko API.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4 8 13v17c0 15 10 26 24 30 14-4 24-15 24-30V13z' fill='%23d4af37'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -36,9 +36,11 @@
     <div class="stats" id="stats"></div>
     <form class="ask" id="askForm" autocomplete="off">
       <input id="askInput" spellcheck="false" aria-label="Solana address">
-      <button type="submit" data-i18n="askBtn"></button>
+      <button type="submit" id="checkBtn" data-i18n="checkBtn"></button>
+      <button type="button" id="watchBtn" class="ghost" data-i18n="askBtn"></button>
     </form>
     <p class="hint" id="askHint" data-i18n="askHint"></p>
+    <div id="checkResult" hidden></div>
   </section>
 
   <section id="alerts">

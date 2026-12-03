@@ -2,7 +2,7 @@ name: SolSentry patrol
 
 on:
   schedule:
-    - cron: "7,22,37,52 * * * *"   # every 15 min, off the busy :00/:15 marks; GitHub may still start runs a few minutes late
+    - cron: "17 11,23 * * *"   # twice a day, 11:17 and 23:17 UTC (08:17 and 20:17 America/Belem). Best-effort; the site Check now does not depend on this.
   workflow_dispatch:
   issues:
     types: [opened]

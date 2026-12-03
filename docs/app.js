@@ -1,32 +1,47 @@
-// SolSentry site: static, reads the JSON the agent publishes after every patrol. No keys in the browser.
+import { checkAddress, isBase58Address } from "./check.mjs";
+// SolSentry site: static. Check now runs in the browser (public GeckoTerminal + Solana RPC, no keys). Patrol JSON is published by the agent.
 const REPO = "jackmaster99/solsentry";
 const I18N = {
   pt: {
     navAlerts: "Alertas", navWatch: "Vigiados", navLog: "Rondas", navHow: "Como funciona",
     kicker: "Agente autônomo · Solana · CoinGecko API",
     title: "A sentinela do que você <em>já comprou</em> na Solana",
-    sub: "Comprar é fácil. O problema é o que muda depois: a liquidez some, o criador ganha poder de congelar, a taxa sobe, ninguém mais consegue vender. O SolSentry confere tudo sozinho a cada 15 minutos e te avisa, em português simples e com a fonte de cada número.",
-    last: (m) => `Última ronda há ${m}`, next: (m) => m > 0 ? ` · próxima em ~${m} min` : " · próxima a qualquer momento",
-    late: " · o GitHub às vezes atrasa rondas agendadas",
+    sub: "Comprar é fácil. O problema é o que muda depois: a liquidez some, o criador ganha poder de congelar, a taxa sobe, ninguém mais consegue vender. Clique em Checar agora e o SolSentry avalia o token na hora, no seu navegador, em português simples e com a fonte de cada número. A ronda automática é um extra.",
+    liveNow: "Checa qualquer token agora com um clique",
+    last: (m) => `última ronda automática há ${m}`,
+    late: " · a ronda automática às vezes atrasa; o clique não depende dela",
     sPatrols: "rondas feitas", sTokens: "tokens vigiados", sOpen: "alertas abertos", sTotal: "alertas emitidos",
-    askBtn: "Vigiar", askPh: "Cole o endereço de um token ou carteira Solana",
-    askHint: "Abre um pedido no GitHub (precisa de conta grátis). A sentinela responde em minutos com o ponto de partida e passa a vigiar por 10 dias. Só endereço público, nunca frase-semente.",
+    askBtn: "Vigiar", checkBtn: "Checar agora", askPh: "Cole o endereço de um token ou carteira Solana",
+    askHint: "Checar agora mostra o resultado na hora, nesta página, sem conta. Vigiar pede à sentinela para acompanhar o token (abre um pedido no GitHub, conta grátis) por 10 dias. Só endereço público, nunca frase-semente.",
     askBad: "Isso não parece um endereço Solana.",
+    askChecking: "Conferindo…",
+    checkVsBase: "Comparado com o ponto de partida, quando a sentinela começou a vigiar.",
+    checkFresh: "Leitura ao vivo, ainda sem ponto de partida. Para acompanhar mudanças com o tempo, use Vigiar.",
+    checkClear: "Nenhum dos riscos rastreados aparece agora.",
+    checkWallet: "Isto é uma carteira. Contas congeladas aparecem abaixo; clique num token para checá-lo.",
+    checkFrozen: "congelada",
+    checkClose: "Fechar",
+    checkPowers: "Poderes agora",
+    err_bad_address: "Isso não parece um endereço Solana.",
+    err_not_found: "Esse endereço não existe na Solana.",
+    err_not_mint_or_wallet: "Isso não é um token nem uma carteira comum.",
+    err_no_data: "Não deu para ler esse token agora. Tente de novo em instantes.",
+    err_rpc_failed: "A leitura on-chain falhou. Tente de novo em instantes.",
     alertsTitle: "Alertas", fAll: "Todos", fOpen: "Abertos", fResolved: "Resolvidos",
     alertsSub: "Cada alerta foi aberto pelo agente sozinho, numa ronda real. Cada número tem link para a fonte.",
     watchTitle: "Em vigia agora", kAll: "Todos", kCore: "Principais", kStable: "Stablecoins", kScout: "Recém-lançados", kUser: "Pedidos",
     watchSub: "Ponto de partida = o que a sentinela viu quando começou a vigiar. Recém-lançados: tokens que acabaram de sair da Pump.fun, vigiados por 72 h, como os que um iniciante compra.",
     logTitle: "Diário de rondas", logSub: "Cada ronda vira um commit no repositório público: dá pra auditar tudo o que o agente fez.",
     howTitle: "Como funciona",
-    h1t: "Você pede", h1d: "Cole um token ou carteira acima. Carteiras: a sentinela lê os tokens direto da Solana e vigia as maiores posições.",
-    h2t: "Ponto de partida", h2d: "Na primeira ronda ela fotografa liquidez do pool de saída, poderes do token, taxa, concentração e quem está vendendo.",
-    h3t: "Ronda a cada 15 min", h3d: "GitHub Actions roda o agente sozinho: CoinGecko API + leitura direta da Solana. Nada de servidor nem chave no navegador.",
-    h4t: "Alerta com fonte", h4d: "Se algo mudou, abre um alerta em PT/EN com cada número citado e rascunhos prontos para X e Telegram. Quando normaliza, marca como resolvido.",
+    h1t: "Você clica", h1d: "Cole um token e aperte Checar agora. O resultado sai na hora, no seu navegador, pela API pública do GeckoTerminal (dados on-chain da CoinGecko) e pela Solana. Sem servidor e sem chave.",
+    h2t: "O que ela olha", h2d: "Liquidez do pool de saída, poderes de emissão e congelamento, taxa, concentração e quem está comprando ou vendendo. Cada número tem link para a fonte.",
+    h3t: "Quer vigiar com o tempo", h3d: "O botão Vigiar pede à sentinela para acompanhar. Ela também reconfere sozinha, algumas vezes por dia, como extra. O clique nunca espera por isso.",
+    h4t: "Alerta com fonte", h4d: "Se algo mudou desde o ponto de partida, abre um alerta em PT/EN com cada número citado e rascunhos prontos para X e Telegram. Quando normaliza, marca como resolvido.",
     dataBy: "Dados por", onchain: "Leituras on-chain:", by: "Feito por", hack: "Long Tail Hackathon · trilha AI Agents",
-    disclaimer: "O SolSentry não compra, não vende e não move fundos. Não é recomendação financeira. Alertas podem chegar atrasados se o GitHub atrasar a ronda.",
+    disclaimer: "O SolSentry não compra, não vende e não move fundos. Não é recomendação financeira. A checagem na hora roda no seu navegador. A ronda automática é um extra e pode atrasar.",
     copyX: "Copiar post X", copyTg: "Copiar Telegram", copied: "Copiado!", source: "fonte", since: "desde",
     open: "aberto", resolved: "resolvido", event: "evento", high: "alto", medium: "atenção",
-    liqNow: "Liquidez de saída", priceSince: "Preço desde o início", top10: "10 maiores donos", sells6: "Compras / vendas 6 h", gt: "GT Score",
+    liqNow: "Liquidez de saída", priceSince: "Preço desde o início", priceNow: "Preço", top10: "10 maiores donos", sells6: "Compras / vendas 6 h", gt: "GT Score",
     mintAuth: "pode criar tokens", freezeAuth: "pode congelar", fee: "taxa", noPowers: "sem poderes especiais",
     kind: { core: "principal", stable: "stablecoin", scout: "recém-lançado", user: "pedido", position: "posição de carteira" },
     runCols: ["Quando", "Gatilho", "Tokens", "CoinGecko", "RPC", "Novos alertas", "Texto", "Tempo"],
@@ -40,28 +55,42 @@ const I18N = {
     navAlerts: "Alerts", navWatch: "On patrol", navLog: "Patrols", navHow: "How it works",
     kicker: "Autonomous agent · Solana · CoinGecko API",
     title: "A sentinel for what you <em>already hold</em> on Solana",
-    sub: "Buying is easy. The trouble is what changes afterwards: liquidity disappears, the creator gains a freeze switch, the fee goes up, nobody can sell anymore. SolSentry re-checks on its own every 15 minutes and tells you in plain words, with the source of every number.",
-    last: (m) => `Last patrol ${m} ago`, next: (m) => m > 0 ? ` · next in ~${m} min` : " · next any moment",
-    late: " · GitHub sometimes delays scheduled patrols",
+    sub: "Buying is easy. The trouble is what changes afterwards: liquidity disappears, the creator gains a freeze switch, the fee goes up, nobody can sell anymore. Click Check now and SolSentry evaluates the token on the spot, in your browser, in plain words, with the source of every number. The automatic patrol is an extra.",
+    liveNow: "Check any token now with one click",
+    last: (m) => `last automatic patrol ${m} ago`,
+    late: " · the automatic patrol can be delayed; Check now does not wait for it",
     sPatrols: "patrols run", sTokens: "tokens on patrol", sOpen: "open alerts", sTotal: "alerts raised",
-    askBtn: "Watch it", askPh: "Paste a Solana token or wallet address",
-    askHint: "Opens a request on GitHub (free account needed). The sentinel replies within minutes with the baseline and watches it for 10 days. Public address only, never a seed phrase.",
+    askBtn: "Watch it", checkBtn: "Check now", askPh: "Paste a Solana token or wallet address",
+    askHint: "Check now shows the result instantly, on this page, no account needed. Watch it asks the sentinel to keep following the token (opens a GitHub request, free account) for 10 days. Public address only, never a seed phrase.",
     askBad: "That doesn't look like a Solana address.",
+    askChecking: "Checking…",
+    checkVsBase: "Compared with the starting snapshot, from when the sentinel began watching.",
+    checkFresh: "Live reading, no starting snapshot yet. To track changes over time, use Watch it.",
+    checkClear: "None of the tracked risks show up right now.",
+    checkWallet: "This is a wallet. Frozen accounts are listed below; click a token to check it.",
+    checkFrozen: "frozen",
+    checkClose: "Close",
+    checkPowers: "Powers now",
+    err_bad_address: "That doesn't look like a Solana address.",
+    err_not_found: "That address does not exist on Solana.",
+    err_not_mint_or_wallet: "That is not a token mint or a regular wallet.",
+    err_no_data: "Could not read that token right now. Try again in a moment.",
+    err_rpc_failed: "The on-chain read failed. Try again in a moment.",
     alertsTitle: "Alerts", fAll: "All", fOpen: "Open", fResolved: "Resolved",
     alertsSub: "Every alert was opened by the agent on its own, during a real patrol. Every number links to its source.",
     watchTitle: "On patrol now", kAll: "All", kCore: "Majors", kStable: "Stablecoins", kScout: "Fresh launches", kUser: "Requests",
     watchSub: "Baseline = what the sentinel saw when it started watching. Fresh launches: tokens that just graduated from Pump.fun, watched for 72 h, like the ones beginners buy.",
     logTitle: "Patrol log", logSub: "Every patrol is a commit in the public repo, so everything the agent did can be audited.",
     howTitle: "How it works",
-    h1t: "You ask", h1d: "Paste a token or wallet above. Wallets: the sentinel reads holdings straight from Solana and watches the largest positions.",
-    h2t: "Baseline", h2d: "On its first patrol it records exit-pool liquidity, token powers, fee, holder concentration and who is selling.",
-    h3t: "Patrol every 15 min", h3d: "GitHub Actions runs the agent on its own: CoinGecko API plus direct Solana reads. No server, no key in the browser.",
-    h4t: "Sourced alert", h4d: "If something changed, it opens a PT/EN alert with every number cited and ready X and Telegram drafts. When things normalise, it marks it resolved.",
+    h1t: "You click", h1d: "Paste a token and hit Check now. The result appears on the spot, in your browser, from the public GeckoTerminal API (CoinGecko onchain data) and Solana. No server, no key.",
+    h2t: "What it looks at", h2d: "Exit-pool liquidity, mint and freeze powers, fee, holder concentration and who is buying or selling. Every number links to its source.",
+    h3t: "Watch it over time", h3d: "Watch it asks the sentinel to keep following the token. It also re-checks on its own a couple of times a day, as an extra. The click never waits on that.",
+    h4t: "Sourced alert", h4d: "If something changed since the starting snapshot, it opens a PT/EN alert with every number cited and ready X and Telegram drafts. When things normalise, it marks it resolved.",
     dataBy: "Data by", onchain: "Onchain reads:", by: "Built by", hack: "Long Tail Hackathon · AI Agents track",
-    disclaimer: "SolSentry never buys, sells or moves funds. Not financial advice. Alerts can arrive late if GitHub delays a patrol.",
+    disclaimer: "SolSentry never buys, sells or moves funds. Not financial advice. Check now runs in your browser. The automatic patrol is an extra and can be delayed.",
     copyX: "Copy X post", copyTg: "Copy Telegram", copied: "Copied!", source: "source", since: "since",
     open: "open", resolved: "resolved", event: "event", high: "high", medium: "watch",
-    liqNow: "Exit liquidity", priceSince: "Price since start", top10: "Top 10 holders", sells6: "Buys / sells 6 h", gt: "GT Score",
+    liqNow: "Exit liquidity", priceSince: "Price since start", priceNow: "Price", top10: "Top 10 holders", sells6: "Buys / sells 6 h", gt: "GT Score",
     mintAuth: "can mint", freezeAuth: "can freeze", fee: "fee", noPowers: "no special powers",
     kind: { core: "major", stable: "stablecoin", scout: "fresh launch", user: "request", position: "wallet position" },
     runCols: ["When", "Trigger", "Tokens", "CoinGecko", "RPC", "New alerts", "Text", "Time"],
@@ -74,7 +103,7 @@ const I18N = {
 };
 
 let lang = (["pt", "en"].includes(new URLSearchParams(location.search).get("lang")) && new URLSearchParams(location.search).get("lang")) || localStorage.getItem("ss-lang") || (navigator.language?.startsWith("pt") ? "pt" : "en");
-let D = { status: null, alerts: [], tokens: [], runs: [] };
+let D = { status: null, alerts: [], tokens: [], runs: [], state: { tokens: {}, wallets: {} } };
 let alertFilter = "all", kindFilter = "all";
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -90,7 +119,7 @@ const ago = (t) => L().ago((Date.now() - t) / 1000);
 async function load() {
   const q = `?t=${Math.floor(Date.now() / 60000)}`;
   const get = (f, d) => fetch(`data/${f}${q}`).then((r) => (r.ok ? r.json() : d)).catch(() => d);
-  [D.status, D.alerts, D.tokens, D.runs] = await Promise.all([get("status.json", null), get("alerts.json", []), get("tokens.json", []), get("runs.json", [])]);
+  [D.status, D.alerts, D.tokens, D.runs, D.state] = await Promise.all([get("status.json", null), get("alerts.json", []), get("tokens.json", []), get("runs.json", []), get("state.json", { tokens: {}, wallets: {} })]);
   render();
 }
 
@@ -106,11 +135,12 @@ function render() {
 
 function renderLive() {
   const s = D.status;
-  if (!s) { $("#liveText").textContent = "…"; return; }
-  const mins = (Date.now() - s.lastPatrol) / 60000;
-  const nextIn = Math.round(15 - mins);
-  $(".pulse").classList.toggle("late", mins > 25);
-  $("#liveText").textContent = L().last(L().ago(mins * 60)) + L().next(nextIn) + (mins > 25 ? L().late : "");
+  if (!s) { $("#liveText").textContent = L().liveNow; return; }
+  const ageMs = Date.now() - s.lastPatrol;
+  const late = Number.isFinite(s.lastPatrol) && ageMs > 16 * 3600e3;
+  $(".pulse").classList.toggle("late", late);
+  const auto = Number.isFinite(s.lastPatrol) ? L().last(L().ago(ageMs / 1000)) : "";
+  $("#liveText").textContent = L().liveNow + (auto ? " · " + auto : "") + (late ? L().late : "");
 }
 
 function renderStats() {
@@ -180,7 +210,8 @@ function renderTokens() {
       <span>${esc(L().priceSince)}</span><b>${usd(n.priceUsd)}${sg(pCh)}</b>
       <span>${esc(L().top10)}</span><b>${n.top10Pct != null ? nf(n.top10Pct, { maximumFractionDigits: 1 }) + "%" : "—"}</b>
       <span>${esc(L().sells6)}</span><b>${n.h6 ? `${nf(n.h6.buys)} / ${nf(n.h6.sells)}` : "—"}</b></div>
-      <div class="pw">${pw.join("")}</div>${spark(t.hist)}</div>`;
+      <div class="pw">${pw.join("")}</div>${spark(t.hist)}
+      <div class="row-btn"><button type="button" class="ghost" data-check="${esc(t.mint)}">${esc(L().checkBtn)}</button></div></div>`;
   }).join("");
 }
 
@@ -194,6 +225,99 @@ function renderRuns() {
 
 function toast(t) { const el = $("#toast"); el.textContent = t; el.classList.add("on"); setTimeout(() => el.classList.remove("on"), 1400); }
 
+function openWatch(v) {
+  const url = `https://github.com/${REPO}/issues/new?template=watch.yml&title=${encodeURIComponent("[watch] " + v)}&address=${encodeURIComponent(v)}`;
+  window.open(url, "_blank", "noopener");
+}
+
+function memoryFor(mint) {
+  const s = D.state?.tokens?.[mint];
+  if (!s?.base) return null;
+  return { base: s.base, prev: s.prev || null, peakLiq: s.peakLiq };
+}
+
+function factRows(facts) {
+  return (facts || []).map((f) => {
+    const page = safeUrl(f.source?.page), doc = safeUrl(f.source?.doc);
+    const host = page ? new URL(page).hostname.replace("www.", "") : "";
+    const val = /^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(f.value) ? f.value : loc(f.value);
+    return `<tr><td>${esc(f[lang])}</td><td>${esc(val)}</td><td>${page ? `<a href="${esc(page)}" target="_blank" rel="noopener">${esc(host)} ↗</a>` : ""}${doc ? ` · <a href="${esc(doc)}" target="_blank" rel="noopener">API</a>` : ""}</td></tr>`;
+  }).join("");
+}
+
+function renderCheck(r) {
+  const box = $("#checkResult");
+  box.hidden = false;
+  const close = `<button type="button" class="ghost" data-closecheck="1">${esc(L().checkClose)}</button>`;
+  if (!r.ok) {
+    box.innerHTML = `<div class="cr-top"><h3>${esc(L().checkBtn)}</h3>${close}</div><p class="cr-err">${esc(L()["err_" + r.error] || L().err_no_data)}</p>`;
+    box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    return;
+  }
+  if (r.kind === "wallet") {
+    const rows = (r.accounts || []).slice(0, 16).map((a) => `<div>
+      <code>${esc(short(a.mint))}</code>
+      <span>${esc(nf(a.amount, { maximumFractionDigits: 4 }))}</span>
+      ${a.frozen ? `<span class="badge high">${esc(L().checkFrozen)}</span>` : ""}
+      <button type="button" class="ghost" data-check="${esc(a.mint)}">${esc(L().checkBtn)}</button>
+      <a href="https://solscan.io/token/${esc(a.mint)}" target="_blank" rel="noopener">Solscan ↗</a>
+    </div>`).join("") || `<div class="empty">${esc("—")}</div>`;
+    box.innerHTML = `<div class="cr-top"><h3>${esc(short(r.address))}</h3>${close}</div>
+      <p class="cr-note">${esc(L().checkWallet)}</p>
+      <div class="wallet-rows">${rows}</div>`;
+    box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    return;
+  }
+  const n = r.cur || {};
+  const conditions = r.conditions || [];
+  const pw = [];
+  if (n.mint?.mintAuthority) pw.push(`<em class="warn">${esc(L().mintAuth)}</em>`);
+  if (n.mint?.freezeAuthority) pw.push(`<em class="warn">${esc(L().freezeAuth)}</em>`);
+  if (n.mint?.feeBps) pw.push(`<em class="warn">${esc(L().fee)} ${nf(n.mint.feeBps / 100, { maximumFractionDigits: 2 })}%</em>`);
+  (n.mint?.powers || []).forEach((x) => pw.push(`<em class="warn">${esc(x)}</em>`));
+  if (!pw.length) pw.push(`<em>${esc(L().noPowers)}</em>`);
+  const condHtml = conditions.length
+    ? conditions.map((c) => `<article class="alert ${esc(c.severity)}"><div class="a-top"><span class="badge ${esc(c.severity)}">${esc(L()[c.severity] || c.severity)}</span></div><table class="facts">${factRows(c.facts)}</table></article>`).join("")
+    : `<p class="cr-note">${esc(L().checkClear)}</p>`;
+  const gt = n.info?.gtScore != null ? nf(n.info.gtScore, { maximumFractionDigits: 0 }) : "—";
+  box.innerHTML = `<div class="cr-top">
+      <span class="tok">${tokIcon(n.image, n.symbol)}${esc(n.symbol || short(r.address))}</span>
+      <b>${esc(n.name || "")}</b>${close}
+    </div>
+    <p class="cr-note">${esc(r.comparedToBaseline ? L().checkVsBase : L().checkFresh)}</p>
+    <div class="kv"><span>${esc(L().liqNow)}</span><b>${usd(n.pool?.reserveUsd)}</b>
+      <span>${esc(L().priceNow)}</span><b>${usd(n.priceUsd)}</b>
+      <span>${esc(L().top10)}</span><b>${n.info?.top10Pct != null ? nf(n.info.top10Pct, { maximumFractionDigits: 1 }) + "%" : "—"}</b>
+      <span>${esc(L().sells6)}</span><b>${n.pool?.h6 ? `${nf(n.pool.h6.buys)} / ${nf(n.pool.h6.sells)}` : "—"}</b>
+      <span>${esc(L().gt)}</span><b>${esc(gt)}</b></div>
+    <div class="pw">${pw.join("")}</div>
+    ${condHtml}
+    <div class="a-foot" style="margin-top:10px">
+      <button type="button" class="ghost" data-watch="${esc(r.address)}">${esc(L().askBtn)}</button>
+      <a href="https://www.geckoterminal.com/solana/tokens/${esc(r.address)}" target="_blank" rel="noopener">GeckoTerminal ↗</a>
+      <a href="https://solscan.io/token/${esc(r.address)}" target="_blank" rel="noopener">Solscan ↗</a>
+    </div>`;
+  box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+
+async function runCheck(addr, btn) {
+  const v = String(addr || "").trim();
+  if (!isBase58Address(v)) { toast(L().askBad); return; }
+  const buttons = [btn, $("#checkBtn"), $("#watchBtn")].filter(Boolean);
+  buttons.forEach((b) => { b.disabled = true; });
+  if (btn) btn.dataset._old = btn.textContent;
+  if ($("#checkBtn")) $("#checkBtn").textContent = L().askChecking;
+  try {
+    const r = await checkAddress(v, memoryFor(v));
+    renderCheck(r);
+  } catch (e) {
+    renderCheck({ ok: false, error: "rpc_failed" });
+  } finally {
+    buttons.forEach((b) => { b.disabled = false; });
+    if ($("#checkBtn")) $("#checkBtn").textContent = L().checkBtn;
+  }
+}
+
 document.addEventListener("click", async (e) => {
   const b = e.target.closest("button");
   if (!b) return;
@@ -205,14 +329,20 @@ document.addEventListener("click", async (e) => {
     const txt = loc(b.dataset.copy === "x" ? a.drafts.x[lang] : a.drafts.telegram[lang]);
     try { await navigator.clipboard.writeText(txt); toast(L().copied); } catch { prompt("", txt); }
   }
+  if (b.dataset.check) runCheck(b.dataset.check, b);
+  if (b.dataset.watch) { const v = b.dataset.watch; $("#askInput").value = v; openWatch(v); }
+  if (b.dataset.closecheck) { $("#checkResult").hidden = true; $("#checkResult").innerHTML = ""; }
 });
 
 $("#askForm").addEventListener("submit", (e) => {
   e.preventDefault();
+  runCheck($("#askInput").value.trim(), $("#checkBtn"));
+});
+
+$("#watchBtn").addEventListener("click", () => {
   const v = $("#askInput").value.trim();
-  if (!/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(v)) { toast(L().askBad); return; }
-  const url = `https://github.com/${REPO}/issues/new?template=watch.yml&title=${encodeURIComponent("[watch] " + v)}&address=${encodeURIComponent(v)}`;
-  window.open(url, "_blank", "noopener");
+  if (!isBase58Address(v)) { toast(L().askBad); return; }
+  openWatch(v);
 });
 
 load();

@@ -6,5 +6,5 @@
  "openAlerts": 3,
  "alertsTotal": 4,
  "walletsView": [],
- "schedule": "every 15 minutes (GitHub Actions cron; GitHub may delay scheduled runs)"
+ "schedule": "automatic twice a day (GitHub Actions cron; GitHub may delay or skip scheduled runs). Check now on the site does not depend on this."
 }
