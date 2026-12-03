@@ -104,7 +104,7 @@ export async function llmRewrite(symbol, facts, tpl) {
   };
   try {
     const res = await fetch("https://models.github.ai/inference/chat/completions", { method: "POST", headers: { authorization: `Bearer ${token}`, "content-type": "application/json", accept: "application/json" }, body: JSON.stringify(body), signal: AbortSignal.timeout(25_000) });
-    if (!res.ok) { llmStats.failed++; return null; }
+    if (!res.ok) { llmStats.failed++; llmStats.lastError = `HTTP ${res.status}: ${(await res.text().catch(() => "")).slice(0, 200)}`; return null; }
     const j = await res.json();
     const txt = j.choices?.[0]?.message?.content || "";
     const m = txt.match(/\{[\s\S]*\}/);
@@ -113,7 +113,7 @@ export async function llmRewrite(symbol, facts, tpl) {
     if (!out || !isGrounded(out.en, allowed) || !isGrounded(out.pt, allowed) || out.en.length > 420 || out.pt.length > 460) { llmStats.rejected++; return null; }
     llmStats.used++;
     return { en: out.en.trim(), pt: out.pt.trim(), model };
-  } catch { llmStats.failed++; return null; }
+  } catch (e) { llmStats.failed++; llmStats.lastError = String(e?.message || e).slice(0, 200); return null; }
 }
 
 /** Ready-to-paste drafts. Not posted anywhere by the agent. */
