@@ -101,6 +101,13 @@
    "pool": "6n7f8EY6rFqfZFttRcQpksUpbpnMsk27uZQF98tbYxYT",
    "addedAt": 1796322874951,
    "expiresAt": 1796582074951
+  },
+  {
+   "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+   "kind": "user",
+   "source": "issue #1",
+   "addedAt": 1796324679914,
+   "expiresAt": 1797188679914
   }
  ],
  "wallets": []
