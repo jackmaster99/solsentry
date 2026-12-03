@@ -35,7 +35,6 @@ jobs:
         run: node agent/run.mjs
       - name: AI wording self-test (manual runs only)
         if: github.event_name == 'workflow_dispatch'
-        env:
         run: node agent/llm-check.mjs
       - name: Watch request from an issue
         if: github.event_name == 'issues'
