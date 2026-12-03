@@ -35,6 +35,11 @@ jobs:
           GITHUB_MODELS_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TRIGGER: ${{ github.event_name }}
         run: node agent/run.mjs
+      - name: GitHub Models self-test (manual runs only)
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          GITHUB_MODELS_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node agent/llm-check.mjs
       - name: Watch request from an issue
         if: github.event_name == 'issues'
         env:
