@@ -94,7 +94,7 @@ export async function patrol({ trigger = process.env.TRIGGER || "local", now = D
       const text = { headline: tpl.headline, body: llm ? { en: llm.en, pt: llm.pt } : tpl.body };
       const alert = {
         id, t: now, mint: m, symbol, name: obs[m]?.name || null, image: obs[m]?.image || null, type: c.type, severity: c.severity, status: c.oneShot ? "event" : "open",
-        wallet: c.wallet || null, ...text, narrator: llm ? `GitHub Models (${llm.model}), checked against the facts` : "template",
+        wallet: c.wallet || null, ...text, narrator: llm ? `AI (${llm.model}), checked against the facts` : "template",
         facts: c.facts, drafts: drafts(symbol, text, id, c.facts),
       };
       alerts.unshift(alert);

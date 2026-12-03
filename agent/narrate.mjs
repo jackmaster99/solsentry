@@ -1,5 +1,6 @@
-// Turns a condition + its facts into plain PT/EN text. Templates always work; GitHub Models (optional) only
+// Turns a condition + its facts into plain PT/EN text. Templates always work; an AI model (optional) only
 // rewrites them in friendlier words, and its text is rejected unless every number in it comes from the facts.
+// Provider: any OpenAI-compatible chat endpoint (LLM_URL). Default: Pollinations' keyless anonymous endpoint (GitHub Models was retired on 30 Jul 2026).
 import { numberTokens } from "./format.mjs";
 import { LIMITS, SITE_URL } from "./config.mjs";
 
@@ -87,12 +88,12 @@ export function isGrounded(text, allowedTexts) {
 let llmCalls = 0;
 export const llmStats = { used: 0, rejected: 0, failed: 0, model: null };
 
-/** Ask GitHub Models for a friendlier wording. Returns null when unavailable or not grounded. */
+/** Ask the AI model for a friendlier wording. Returns null when unavailable or not grounded. */
 export async function llmRewrite(symbol, facts, tpl) {
-  const token = process.env.GITHUB_MODELS_TOKEN;
-  if (!token || llmCalls >= LIMITS.llmCallsPerRun) return null;
+  if (process.env.LLM_DISABLED === "1" || llmCalls >= LIMITS.llmCallsPerRun) return null;
   llmCalls++;
-  const model = process.env.GITHUB_MODELS_MODEL || "openai/gpt-4.1-mini";
+  const url = process.env.LLM_URL || "https://text.pollinations.ai/openai";
+  const model = process.env.LLM_MODEL || "openai-fast";
   llmStats.model = model;
   const factLines = facts.map((x) => `- ${x.en}: ${x.value}`).join("\n");
   const body = {
@@ -103,7 +104,9 @@ export async function llmRewrite(symbol, facts, tpl) {
     ],
   };
   try {
-    const res = await fetch("https://models.github.ai/inference/chat/completions", { method: "POST", headers: { authorization: `Bearer ${token}`, "content-type": "application/json", accept: "application/json" }, body: JSON.stringify(body), signal: AbortSignal.timeout(25_000) });
+    const headers = { "content-type": "application/json", accept: "application/json" };
+    if (process.env.LLM_API_KEY) headers.authorization = `Bearer ${process.env.LLM_API_KEY}`;
+    const res = await fetch(url, { method: "POST", headers, body: JSON.stringify(body), signal: AbortSignal.timeout(25_000) });
     if (!res.ok) { llmStats.failed++; llmStats.lastError = `HTTP ${res.status}: ${(await res.text().catch(() => "")).slice(0, 200)}`; return null; }
     const j = await res.json();
     const txt = j.choices?.[0]?.message?.content || "";

@@ -22,7 +22,7 @@ Each patrol is `node agent/run.mjs`, run by GitHub Actions on a 15-minute cron:
 2. **Scout cohort:** it keeps up to 6 fresh **Pump.fun graduates** (PumpSwap pools 1 to 8 h old, found with the megafilter) on patrol for 72 h. These are exactly the tokens a beginner tends to have just bought, and they give the sentry real "after you bought" events to catch.
 3. **Observe:** it batches CoinGecko calls (tokens/multi, pools/multi, plus token info once an hour). Solana mint accounts come in one `getMultipleAccounts` call.
 4. **Detect:** pure, unit-tested rules compare *baseline → previous patrol → now*. See the detector table below.
-5. **Explain:** a fixed PT/EN template is always produced. If GitHub Models is available, the agent asks it for friendlier wording. That text is **rejected unless every number in it is already in the facts**, and it is also rejected if it gives buy or sell advice. Each alert shows which writer produced it.
+5. **Explain:** a fixed PT/EN template is always produced. The agent can also ask a free, keyless AI endpoint (Pollinations by default, any OpenAI-compatible URL via `LLM_URL`) for friendlier wording. (GitHub Models, the first choice, was retired by GitHub on 30 Jul 2026.) That text is **rejected unless every number in it is already in the facts**, and it is also rejected if it gives buy or sell advice. Each alert shows which writer produced it.
 6. **Publish:** the results are committed to `docs/data/*.json`, which serves as both the public audit log and the website's data. GitHub Pages redeploys after each commit.
 
 Alerts are **stateful**. A condition alerts once when it appears, stays *open* while it is true and becomes *resolved* when it clears, so the agent does not spam the same warning every 15 minutes.
@@ -96,7 +96,7 @@ To make it autonomous in your own fork:
 
 1. Add the repository secret `COINGECKO_API_KEY` (Settings → Secrets → Actions).
 2. Turn on Pages from the `main` branch, `/docs` folder.
-3. The workflow `.github/workflows/patrol.yml` runs every 15 minutes, on demand (Run workflow), and on every `[watch]` issue. It needs the `contents: write`, `issues: write` and `models: read` permissions, which are already declared.
+3. The workflow `.github/workflows/patrol.yml` runs every 15 minutes, on demand (Run workflow), and on every `[watch]` issue. It needs the `contents: write` and `issues: write` permissions, which are already declared. No AI key is required: without the AI endpoint the templates are used.
 
 To ask for a watch, open an issue with the "Watch a token or wallet" template, or use the box on the site.
 
@@ -117,7 +117,7 @@ All code in this repository was written from **3 Dec 2026**, inside the Long Tai
 agent/run.mjs            one patrol: wallets → scout → observe → detect → explain → publish
 agent/observe.mjs        CoinGecko batching, exit-pool choice, pool side handling
 agent/detect.mjs         pure detectors + open/resolve diff
-agent/narrate.mjs        PT/EN templates, GitHub Models wording + grounding check, X/Telegram drafts
+agent/narrate.mjs        PT/EN templates, optional AI wording + grounding check, X/Telegram drafts
 agent/rpc.mjs            Solana RPC with fallback, mint/Token-2022 parsing, wallet accounts
 agent/scout.mjs          fresh PumpSwap graduates via megafilter
 agent/watch-request.mjs  issue → validated watch → baseline reply

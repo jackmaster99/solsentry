@@ -1,20 +1,22 @@
 {
- "t": 1796324444056,
+ "t": 1796324499773,
  "alert": "a-mx7x5kzc-sql-crash",
  "type": "crash",
- "model": "openai/gpt-4.1-mini",
- "accepted": false,
+ "model": "openai-fast",
+ "accepted": true,
  "stats": {
-  "used": 0,
+  "used": 1,
   "rejected": 0,
-  "failed": 1,
-  "model": "openai/gpt-4.1-mini",
-  "lastError": "Unexpected token 'O', \"OK\r\n\" is not valid JSON"
+  "failed": 0,
+  "model": "openai-fast"
  },
  "template": {
   "en": "The price moved -41% in the last hour and is now $0.000104.",
   "pt": "O preço variou -41% na última hora e agora está em $0.000104."
  },
- "llm": null,
- "tokenSet": true
+ "llm": {
+  "en": "SQL dropped -41% in the last hour and is now $0.000104. This sharp move indicates increased short-term price risk.",
+  "pt": "SQL caiu -41% na última hora e agora está em $0.000104. Essa variação acentuada indica maior risco de preço no curto prazo."
+ },
+ "provider": "https://text.pollinations.ai/openai"
 }
