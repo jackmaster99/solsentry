@@ -1,0 +1,10 @@
+{
+ "lastPatrol": 1796323119780,
+ "patrols": 2,
+ "tokens": 15,
+ "wallets": 0,
+ "openAlerts": 3,
+ "alertsTotal": 3,
+ "walletsView": [],
+ "schedule": "every 15 minutes (GitHub Actions cron; GitHub may delay scheduled runs)"
+}

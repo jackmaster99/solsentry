@@ -1,0 +1,17 @@
+name: "🛡️ Watch a token or wallet / Vigiar um token ou carteira"
+description: "SolSentry will patrol it every 15 minutes and alert you when something changes after you bought."
+title: "[watch] "
+labels: ["watch"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Paste a Solana **token mint** or **wallet address** (public address only — never a seed phrase or private key).
+        Cole o endereço de um **token** ou de uma **carteira** Solana (só o endereço público — nunca frase-semente nem chave privada).
+  - type: input
+    id: address
+    attributes:
+      label: "Solana address / Endereço Solana"
+      placeholder: "e.g. JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+    validations:
+      required: true
