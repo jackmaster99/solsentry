@@ -73,13 +73,15 @@ const I18N = {
   },
 };
 
-let lang = localStorage.getItem("ss-lang") || (navigator.language?.startsWith("pt") ? "pt" : "en");
+let lang = (["pt", "en"].includes(new URLSearchParams(location.search).get("lang")) && new URLSearchParams(location.search).get("lang")) || localStorage.getItem("ss-lang") || (navigator.language?.startsWith("pt") ? "pt" : "en");
 let D = { status: null, alerts: [], tokens: [], runs: [] };
 let alertFilter = "all", kindFilter = "all";
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const safeUrl = (u) => (typeof u === "string" && /^https:\/\//.test(u) ? u : null);
 const L = () => I18N[lang];
+// PT shows 1.970 / 2,5% instead of 1,970 / 2.5% (display only; the data keeps one format).
+const loc = (t) => (lang === "pt" ? String(t ?? "").replace(/(\d)([.,])(?=\d)/g, (m, d, sep) => d + (sep === "." ? "," : ".")) : String(t ?? ""));
 const nf = (n, o = {}) => (n == null || !Number.isFinite(n) ? "—" : n.toLocaleString(lang === "pt" ? "pt-BR" : "en-US", o));
 const usd = (n) => n == null || !Number.isFinite(n) ? "—" : Math.abs(n) >= 1e6 ? `$${nf(n / 1e6, { maximumFractionDigits: 2 })}M` : Math.abs(n) >= 1 ? `$${nf(n, { maximumFractionDigits: Math.abs(n) >= 1000 ? 0 : 2 })}` : `$${n.toPrecision(3)}`;
 const short = (a) => a ? `${a.slice(0, 4)}…${a.slice(-4)}` : "";
@@ -130,13 +132,13 @@ function renderAlerts() {
     const facts = a.facts.map((f) => {
       const page = safeUrl(f.source?.page), doc = safeUrl(f.source?.doc);
       const host = page ? new URL(page).hostname.replace("www.", "") : "";
-      return `<tr><td>${esc(f[lang])}</td><td>${esc(f.value)}</td><td>${page ? `<a href="${esc(page)}" target="_blank" rel="noopener" title="${esc(f.source.endpoint)}">${esc(host)} ↗</a>` : ""}${doc ? ` · <a href="${esc(doc)}" target="_blank" rel="noopener" title="${esc(f.source.endpoint)}">API</a>` : ""}</td></tr>`;
+      return `<tr><td>${esc(f[lang])}</td><td>${esc(/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(f.value) ? f.value : loc(f.value))}</td><td>${page ? `<a href="${esc(page)}" target="_blank" rel="noopener" title="${esc(f.source.endpoint)}">${esc(host)} ↗</a>` : ""}${doc ? ` · <a href="${esc(doc)}" target="_blank" rel="noopener" title="${esc(f.source.endpoint)}">API</a>` : ""}</td></tr>`;
     }).join("");
     return `<article class="alert ${esc(st)}" id="${esc(a.id)}">
       <div class="a-top"><span class="tok">${tokIcon(a.image, a.symbol)}${esc(a.symbol)}</span>
         <span class="badge ${esc(st)}">${esc(a.status === "resolved" ? L().resolved : L()[a.severity])}</span>
         <span class="when">${esc(ago(a.t))}${a.resolvedAt ? ` · ${esc(L().resolved)} ${esc(ago(a.resolvedAt))}` : ""}</span></div>
-      <h3>${esc(a.headline[lang])}</h3><p>${esc(a.body[lang])}</p>
+      <h3>${esc(loc(a.headline[lang]))}</h3><p>${esc(loc(a.body[lang]))}</p>
       <table class="facts">${facts}</table>
       <div class="a-foot"><button class="ghost" data-copy="x" data-id="${esc(a.id)}">${esc(L().copyX)}</button><button class="ghost" data-copy="tg" data-id="${esc(a.id)}">${esc(L().copyTg)}</button>
       <span class="narr">${esc(a.narrator === "template" ? L().narrTpl : L().narrLlm)} · <a href="https://solscan.io/token/${esc(a.mint)}" target="_blank" rel="noopener">${esc(short(a.mint))}</a></span></div>
@@ -200,7 +202,7 @@ document.addEventListener("click", async (e) => {
   if (b.dataset.k) { kindFilter = b.dataset.k; document.querySelectorAll("#kindFilter button").forEach((x) => x.classList.toggle("on", x === b)); renderTokens(); }
   if (b.dataset.copy) {
     const a = D.alerts.find((x) => x.id === b.dataset.id);
-    const txt = b.dataset.copy === "x" ? a.drafts.x[lang] : a.drafts.telegram[lang];
+    const txt = loc(b.dataset.copy === "x" ? a.drafts.x[lang] : a.drafts.telegram[lang]);
     try { await navigator.clipboard.writeText(txt); toast(L().copied); } catch { prompt("", txt); }
   }
 });
@@ -214,5 +216,4 @@ $("#askForm").addEventListener("submit", (e) => {
 });
 
 load();
-setInterval(load, 60_000);
-setInterval(renderLive, 20_000);
+if (!new URLSearchParams(location.search).has("shot")) { setInterval(load, 60_000); setInterval(renderLive, 20_000); }
