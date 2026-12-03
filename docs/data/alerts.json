@@ -8,7 +8,7 @@
   "image": "https://assets.geckoterminal.com/1skpyq0yi7zcxsngar7lzrpxc11m",
   "type": "crash",
   "severity": "medium",
-  "status": "open",
+  "status": "resolved",
   "wallet": null,
   "headline": {
    "en": "SQL: sharp drop in one hour",
@@ -50,7 +50,8 @@
     "en": "*SolSentry · SQL: sharp drop in one hour*\nThe price moved -41% in the last hour and is now $0.000104.\n\n• Price change in 1 h: -41% — https://www.geckoterminal.com/solana/pools/6n7f8EY6rFqfZFttRcQpksUpbpnMsk27uZQF98tbYxYT\n• Price now: $0.000104 — https://www.geckoterminal.com/solana/pools/6n7f8EY6rFqfZFttRcQpksUpbpnMsk27uZQF98tbYxYT\n\nData by CoinGecko API and Solana RPC",
     "pt": "*SolSentry · SQL: queda forte em uma hora*\nO preço variou -41% na última hora e agora está em $0.000104.\n\n• Variação do preço em 1 h: -41% — https://www.geckoterminal.com/solana/pools/6n7f8EY6rFqfZFttRcQpksUpbpnMsk27uZQF98tbYxYT\n• Preço agora: $0.000104 — https://www.geckoterminal.com/solana/pools/6n7f8EY6rFqfZFttRcQpksUpbpnMsk27uZQF98tbYxYT\n\nDados da CoinGecko API e da rede Solana"
    }
-  }
+  },
+  "resolvedAt": 1796324442596
  },
  {
   "id": "a-mx7welyc-qrl-sellersscarce",

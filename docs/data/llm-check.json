@@ -1,5 +1,5 @@
 {
- "t": 1796324379216,
+ "t": 1796324444056,
  "alert": "a-mx7x5kzc-sql-crash",
  "type": "crash",
  "model": "openai/gpt-4.1-mini",
@@ -8,7 +8,8 @@
   "used": 0,
   "rejected": 0,
   "failed": 1,
-  "model": "openai/gpt-4.1-mini"
+  "model": "openai/gpt-4.1-mini",
+  "lastError": "Unexpected token 'O', \"OK\r\n\" is not valid JSON"
  },
  "template": {
   "en": "The price moved -41% in the last hour and is now $0.000104.",
