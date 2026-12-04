@@ -19,6 +19,8 @@ const I18N = {
     checkFresh: "Leitura ao vivo, ainda sem ponto de partida. Para acompanhar mudanças com o tempo, use Vigiar.",
     checkClear: "Nenhum dos riscos rastreados aparece agora.",
     checkWallet: "Isto é uma carteira. Contas congeladas aparecem abaixo; clique num token para checá-lo.",
+    checkWalletOnly: "Isto é uma carteira, não um token. Cole o endereço do token (mint) para checar.",
+    checkSolBal: "Saldo SOL",
     checkFrozen: "congelada",
     checkClose: "Fechar",
     checkPowers: "Poderes agora",
@@ -68,6 +70,8 @@ const I18N = {
     checkFresh: "Live reading, no starting snapshot yet. To track changes over time, use Watch it.",
     checkClear: "None of the tracked risks show up right now.",
     checkWallet: "This is a wallet. Frozen accounts are listed below; click a token to check it.",
+    checkWalletOnly: "This is a wallet, not a token. Paste the token (mint) address to check it.",
+    checkSolBal: "SOL balance",
     checkFrozen: "frozen",
     checkClose: "Close",
     checkPowers: "Powers now",
@@ -255,7 +259,17 @@ function renderCheck(r) {
     return;
   }
   if (r.kind === "wallet") {
-    const rows = (r.accounts || []).slice(0, 16).map((a) => `<div>
+    const sol = Number.isFinite(r.sol) ? `${nf(r.sol, { maximumFractionDigits: 4 })} SOL` : "—";
+    const solLine = `<p class="cr-note"><b>${esc(L().checkSolBal)}:</b> ${esc(sol)}</p>`;
+    if (r.accountsUnavailable || r.accounts == null) {
+      box.innerHTML = `<div class="cr-top"><h3>${esc(short(r.address))}</h3>${close}</div>
+        ${solLine}
+        <p class="cr-note">${esc(L().checkWalletOnly)}</p>
+        <div class="a-foot"><a href="https://solscan.io/account/${esc(r.address)}" target="_blank" rel="noopener">Solscan ↗</a></div>`;
+      box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      return;
+    }
+    const rows = r.accounts.slice(0, 16).map((a) => `<div>
       <code>${esc(short(a.mint))}</code>
       <span>${esc(nf(a.amount, { maximumFractionDigits: 4 }))}</span>
       ${a.frozen ? `<span class="badge high">${esc(L().checkFrozen)}</span>` : ""}
@@ -263,6 +277,7 @@ function renderCheck(r) {
       <a href="https://solscan.io/token/${esc(a.mint)}" target="_blank" rel="noopener">Solscan ↗</a>
     </div>`).join("") || `<div class="empty">${esc("—")}</div>`;
     box.innerHTML = `<div class="cr-top"><h3>${esc(short(r.address))}</h3>${close}</div>
+      ${solLine}
       <p class="cr-note">${esc(L().checkWallet)}</p>
       <div class="wallet-rows">${rows}</div>`;
     box.scrollIntoView({ behavior: "smooth", block: "nearest" });

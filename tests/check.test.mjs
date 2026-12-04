@@ -56,3 +56,12 @@ test("docs/lib pool helpers still flip quote-side buys and ignore fake deep pool
   assert.equal(flipped.side, "quote");
   assert.equal(flipped.h6.buys, 9);
 });
+
+import { isTransientRpcError } from "../docs/check.mjs";
+
+test("RPC blocked/forbidden errors are transient and fall through", () => {
+  assert.equal(isTransientRpcError({ code: -32602, message: "Request blocked" }), true);
+  assert.equal(isTransientRpcError({ code: -32602, message: "Indexed requests require a personal token" }), true);
+  assert.equal(isTransientRpcError({ code: 403, message: "Access forbidden" }), true);
+  assert.equal(isTransientRpcError({ code: -32602, message: "Invalid params" }), false);
+});

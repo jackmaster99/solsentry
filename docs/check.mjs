@@ -5,8 +5,26 @@ import { parseMint, isBase58Address, TOKEN_PROGRAM, TOKEN_2022_PROGRAM, SYSTEM_P
 import { pickMainPool, poolSnapshot, poolForToken } from "./lib/pools.mjs";
 
 const GT = "https://api.geckoterminal.com/api/v2";
-const RPCS = ["https://solana-rpc.publicnode.com", "https://api.mainnet-beta.solana.com"];
+// Keyless, CORS-enabled public RPCs, verified with Origin https://jackmaster99.github.io.
+// publicnode: account/sigs/tx OK; getTokenAccountsByOwner returns -32602 "Request blocked".
+// zan.top: account/sigs/tx OK (CORS echoes this origin); token accounts require a paid plan.
+// tatum: getAccountInfo OK; indexed methods are paid-only.
+// official: CORS allows this origin; often 403 from datacenter IPs, may work in a visitor's browser.
+export const RPCS = [
+  "https://solana-rpc.publicnode.com",
+  "https://api.zan.top/solana-mainnet",
+  "https://solana-mainnet.gateway.tatum.io",
+  "https://api.mainnet-beta.solana.com",
+];
 const num = (x) => (x == null || x === "" ? null : Number(x));
+
+/** True when an RPC error should be retried on the next endpoint (blocked/rate-limited/forbidden), not treated as a bad request. */
+export function isTransientRpcError(err) {
+  const code = err?.code ?? err?.error?.code;
+  const msg = String(err?.message ?? err?.error?.message ?? err ?? "").toLowerCase();
+  if (code === 403 || code === 401 || code === 429 || code === -32029 || code === -32002) return true;
+  return /blocked|forbidden|unauthorized|personal token|too many requests|api key|not available|paid plan|unregistered|access forbidden/.test(msg);
+}
 
 async function gt(path) {
   let last;
@@ -25,22 +43,34 @@ async function rpc(method, params) {
   for (const url of RPCS) {
     try {
       const res = await fetch(url, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ jsonrpc: "2.0", id: 1, method, params }), signal: AbortSignal.timeout(20_000) });
-      if (!res.ok) { last = new Error(`${method} HTTP ${res.status}`); continue; }
-      const j = await res.json();
-      if (j.error) { last = new Error(`${method}: ${j.error.message}`); continue; }
+      let j = null;
+      try { j = await res.json(); } catch { j = null; }
+      // HTTP errors and JSON-RPC error bodies both count as a failure and fall through.
+      if (!res.ok) {
+        const msg = j?.error?.message || j?.message || `${method} HTTP ${res.status}`;
+        last = Object.assign(new Error(msg), { code: j?.error?.code ?? res.status });
+        continue;
+      }
+      if (j?.error) { last = Object.assign(new Error(`${method}: ${j.error.message}`), { code: j.error.code }); continue; }
+      if (!j || !("result" in j)) { last = new Error(`${method} empty response`); continue; }
       return j.result;
     } catch (e) { last = e; }
   }
   throw last || new Error(`${method} failed`);
 }
 
-async function classifyAddress(addr) {
+function classifyValue(v) {
+  if (!v) return { kind: null, sol: null, lamports: null };
+  const lamports = Number(v.lamports);
+  const sol = Number.isFinite(lamports) ? lamports / 1e9 : null;
+  if (v.data?.parsed?.type === "mint") return { kind: "mint", sol, lamports };
+  if (v.owner === SYSTEM_PROGRAM && !v.executable) return { kind: "wallet", sol, lamports };
+  return { kind: "other", sol, lamports };
+}
+
+async function inspectAddress(addr) {
   const r = await rpc("getAccountInfo", [addr, { encoding: "jsonParsed" }]);
-  const v = r?.value;
-  if (!v) return null;
-  if (v.data?.parsed?.type === "mint") return "mint";
-  if (v.owner === SYSTEM_PROGRAM && !v.executable) return "wallet";
-  return "other";
+  return classifyValue(r?.value);
 }
 
 async function walletAccounts(owner) {
@@ -112,16 +142,21 @@ export async function checkAddress(addr, memory = null) {
   const address = String(addr || "").trim();
   if (!isBase58Address(address)) return { ok: false, error: "bad_address" };
   const errors = [];
-  let kind;
-  try { kind = await classifyAddress(address); }
+  let info;
+  try { info = await inspectAddress(address); }
   catch (e) { return { ok: false, error: "rpc_failed", detail: String(e.message || e), errors }; }
+  const kind = info.kind;
   if (kind == null) return { ok: false, error: "not_found" };
   if (kind === "other") return { ok: false, error: "not_mint_or_wallet" };
   if (kind === "wallet") {
     try {
       const accounts = await walletAccounts(address);
-      return { ok: true, kind: "wallet", address, accounts, errors };
-    } catch (e) { return { ok: false, error: "rpc_failed", detail: String(e.message || e), errors }; }
+      return { ok: true, kind: "wallet", address, accounts, sol: info.sol, errors };
+    } catch (e) {
+      // Indexed token-account reads are often blocked on public RPCs. Still confirm it is a wallet and show the SOL balance.
+      errors.push(String(e.message || e));
+      return { ok: true, kind: "wallet", address, accounts: null, accountsUnavailable: true, sol: info.sol, errors };
+    }
   }
   const cur = await observeMint(address, errors);
   if (!cur.symbol && !cur.mint && !cur.pool) return { ok: false, error: "no_data", errors, cur };
