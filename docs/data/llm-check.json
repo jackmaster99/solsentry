@@ -1,22 +1,20 @@
 {
- "t": 1796324586536,
- "alert": "a-mx7x5kzc-sql-crash",
- "type": "crash",
+ "t": 1796500145893,
+ "alert": "a-mxatskxz-sql-concentrationup",
+ "type": "concentration_up",
  "model": "openai-fast",
- "accepted": true,
+ "accepted": false,
  "stats": {
-  "used": 1,
+  "used": 0,
   "rejected": 0,
-  "failed": 0,
-  "model": "openai-fast"
+  "failed": 1,
+  "model": "openai-fast",
+  "lastError": "HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 reply every 45 seconds per IP. Retry after 39s, or get unlimited replies with a Pollinations API key at http"
  },
  "template": {
-  "en": "The price moved -41% in the last hour and is now $0.000104.",
-  "pt": "O preço variou -41% na última hora e agora está em $0.000104."
+  "en": "The top 10 holders went from 31.0% to 68.3% of the supply. If they sell, the price can fall hard.",
+  "pt": "Os 10 maiores donos foram de 31.0% para 68.3% da oferta. Se eles venderem, o preço pode despencar."
  },
- "llm": {
-  "en": "SQL dropped -41% in the last hour and is now $0.000104. This sharp move indicates increased short-term price risk.",
-  "pt": "SQL caiu -41% na última hora e agora está em $0.000104. Essa variação acentuada indica maior risco de preço no curto prazo."
- },
+ "llm": null,
  "provider": "https://text.pollinations.ai/openai"
 }

@@ -1,5 +1,44 @@
 [
  {
+  "t": 1796500131335,
+  "trigger": "workflow_dispatch",
+  "ms": 14242,
+  "tokens": 16,
+  "wallets": 0,
+  "coingeckoCalls": 34,
+  "coingeckoErrors": 0,
+  "rpcCalls": 2,
+  "rpcErrors": 0,
+  "opened": [
+   "a-mxatskxz-pyusd-supplyminted",
+   "a-mxatskxz-usdc-supplyminted",
+   "a-mxatskxz-pqc-liquiditypulled",
+   "a-mxatskxz-pqc-concentrationup",
+   "a-mxatskxz-pqc-marketsilent",
+   "a-mxatskxz-qrl-liquiditypulled",
+   "a-mxatskxz-qrl-marketsilent",
+   "a-mxatskxz-lmeow-liquiditypulled",
+   "a-mxatskxz-lmeow-concentrationup",
+   "a-mxatskxz-xmas-marketsilent",
+   "a-mxatskxz-jobcat-marketsilent",
+   "a-mxatskxz-sql-liquiditypulled",
+   "a-mxatskxz-sql-concentrationup"
+  ],
+  "resolved": [
+   "a-mx7welyc-pqc-sellersscarce",
+   "a-mx7welyc-qrl-sellersscarce",
+   "a-mx7w9d1j-lmeow-crash"
+  ],
+  "llm": {
+   "used": 6,
+   "rejected": 0,
+   "failed": 2,
+   "model": "openai-fast",
+   "lastError": "HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 reply every 45 seconds per IP. Retry after 39s, or get unlimited replies with a Pollinations API key at http"
+  },
+  "errors": []
+ },
+ {
   "t": 1796324679914,
   "trigger": "issue #1",
   "ms": 1149,
