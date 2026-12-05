@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { parseMint, isBase58Address } from "../agent/rpc.mjs";
-import { pickMainPool, poolForToken, poolSnapshot } from "../agent/observe.mjs";
+import { pickMainPool, poolForToken, poolSnapshot, observe } from "../agent/observe.mjs";
 import { isGrounded, templateText, drafts } from "../agent/narrate.mjs";
 import { extractAddresses } from "../agent/watch-request.mjs";
 import { pickScouts } from "../agent/scout.mjs";
@@ -38,6 +38,20 @@ test("poolForToken flips buys/sells when the watched token is the quote side", (
   const q = poolForToken(p, "USDCMint");
   assert.equal(q.side, "quote"); assert.equal(q.priceUsd, 0.999); assert.equal(q.h6.buys, 3); assert.equal(q.h6.sells, 10); assert.equal(q.change1h, null);
   assert.equal(poolForToken(p, "SoLMint").h6.buys, 10);
+});
+
+test("observe has local pool helpers and num, so a known main pool does not throw ReferenceError", async () => {
+  const orig = globalThis.fetch;
+  globalThis.fetch = async () => { throw new Error("offline"); };
+  try {
+    const errors = [];
+    const mint = "So1aNaTestMint1111111111111111111111111111";
+    const out = await observe([mint], { [mint]: { mainPool: "SomePoolAddress111", mainPoolAt: Date.now() } }, Date.now(), errors);
+    assert.equal(typeof out, "object");
+    assert.ok(!errors.some((e) => /is not defined/.test(String(e))), errors.join(" | "));
+  } finally {
+    globalThis.fetch = orig;
+  }
 });
 
 test("grounding: numbers must come from the facts", () => {

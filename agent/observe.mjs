@@ -1,8 +1,10 @@
 // One patrol's observation of every watched token: CoinGecko market + holder data, Solana mint account.
 import { cg } from "./cg.mjs";
 import { getMints } from "./rpc.mjs";
-export { pickMainPool, poolSnapshot, poolForToken } from "../docs/lib/pools.mjs";
+import { pickMainPool, poolSnapshot, poolForToken } from "../docs/lib/pools.mjs";
+export { pickMainPool, poolSnapshot, poolForToken };
 
+const num = (x) => (x == null || x === "" ? null : Number(x));
 const chunks = (arr, n) => Array.from({ length: Math.ceil(arr.length / n) }, (_, i) => arr.slice(i * n, i * n + n));
 
 export async function tokensMulti(mints) {
