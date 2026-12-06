@@ -293,7 +293,7 @@
   "image": "https://assets.geckoterminal.com/s7l608jmcp17um8dlg6enzy24ojs",
   "type": "liquidity_pulled",
   "severity": "high",
-  "status": "open",
+  "status": "resolved",
   "wallet": null,
   "headline": {
    "en": "LMEOW: liquidity pulled from the exit pool",
@@ -355,7 +355,8 @@
     "en": "*SolSentry · LMEOW: liquidity pulled from the exit pool*\nThe pool you would sell into went from $10,515 to $5,800 (45% down). With less money in the pool, selling now costs more, or may not be possible.\n\n• Exit pool liquidity at the previous patrol: $10,515 — https://www.geckoterminal.com/solana/pools/5ZCKPK4iH6n1MdYWj7Addg4AmEUjgZEi49Yn3EB72ren\n• Exit pool liquidity now: $5,800 — https://www.geckoterminal.com/solana/pools/5ZCKPK4iH6n1MdYWj7Addg4AmEUjgZEi49Yn3EB72ren\n• Drop: 45% — https://www.geckoterminal.com/solana/pools/5ZCKPK4iH6n1MdYWj7Addg4AmEUjgZEi49Yn3EB72ren\n• Pool: LMEOW / WBTC — https://www.geckoterminal.com/solana/pools/5ZCKPK4iH6n1MdYWj7Addg4AmEUjgZEi49Yn3EB72ren\n\nData by CoinGecko API and Solana RPC",
     "pt": "*SolSentry · LMEOW: liquidez retirada do pool de saída*\nO pool onde você venderia caiu de $10,515 para $5,800 (queda de 45%). Com menos dinheiro no pool, vender agora custa mais caro, ou pode nem ser possível.\n\n• Liquidez do pool de saída na ronda anterior: $10,515 — https://www.geckoterminal.com/solana/pools/5ZCKPK4iH6n1MdYWj7Addg4AmEUjgZEi49Yn3EB72ren\n• Liquidez do pool de saída agora: $5,800 — https://www.geckoterminal.com/solana/pools/5ZCKPK4iH6n1MdYWj7Addg4AmEUjgZEi49Yn3EB72ren\n• Queda: 45% — https://www.geckoterminal.com/solana/pools/5ZCKPK4iH6n1MdYWj7Addg4AmEUjgZEi49Yn3EB72ren\n• Pool: LMEOW / WBTC — https://www.geckoterminal.com/solana/pools/5ZCKPK4iH6n1MdYWj7Addg4AmEUjgZEi49Yn3EB72ren\n\nDados da CoinGecko API e da rede Solana"
    }
-  }
+  },
+  "resolvedAt": 1796529595356
  },
  {
   "id": "a-mxatskxz-qrl-marketsilent",
