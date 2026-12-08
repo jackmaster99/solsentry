@@ -1,5 +1,34 @@
 [
  {
+  "t": 1796690099319,
+  "trigger": "schedule",
+  "ms": 12455,
+  "tokens": 16,
+  "wallets": 0,
+  "coingeckoCalls": 34,
+  "coingeckoErrors": 0,
+  "rpcCalls": 2,
+  "rpcErrors": 0,
+  "opened": [
+   "a-mxdyw96f-usdc-supplyminted",
+   "a-mxdyw96f-pump-marketsilent",
+   "a-mxdyw96f-qrl-marketsilent",
+   "a-mxdyw96f-motes-marketsilent",
+   "a-mxdyw96f-hare-marketsilent",
+   "a-mxdyw96f-acr-marketsilent",
+   "a-mxdyw96f-qrl-marketsilent"
+  ],
+  "resolved": [],
+  "llm": {
+   "used": 1,
+   "rejected": 0,
+   "failed": 6,
+   "model": "openai-fast",
+   "lastError": "HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 reply every 45 seconds per IP. Retry after 40s, or get unlimited replies with a Pollinations API key at http"
+  },
+  "errors": []
+ },
+ {
   "t": 1796617182579,
   "trigger": "schedule",
   "ms": 15599,
