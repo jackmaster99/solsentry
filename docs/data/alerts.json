@@ -1,5 +1,174 @@
 [
  {
+  "id": "a-mxf9sbun-usdt-depeg",
+  "t": 1796768858111,
+  "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+  "symbol": "USDT",
+  "name": "USDT",
+  "image": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
+  "type": "depeg",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "USDT: off its $1 peg",
+   "pt": "USDT: fora da paridade de US$ 1"
+  },
+  "body": {
+   "en": "USDT trades at $0.9944, 0.56% away from $1. A stablecoin should stay at $1.",
+   "pt": "USDT está sendo negociado a $0.9944, 0.56% longe de US$ 1. Uma stablecoin deveria ficar em US$ 1."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Price",
+    "pt": "Preço",
+    "value": "$0.9944",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/multi/{addresses}",
+     "doc": "https://docs.coingecko.com/reference/tokens-data-contract-addresses",
+     "page": "https://www.geckoterminal.com/solana/tokens/Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"
+    }
+   },
+   {
+    "en": "Distance from $1",
+    "pt": "Distância de US$ 1",
+    "value": "0.56%",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/multi/{addresses}",
+     "doc": "https://docs.coingecko.com/reference/tokens-data-contract-addresses",
+     "page": "https://www.geckoterminal.com/solana/tokens/Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · USDT: off its $1 peg\n\nUSDT trades at $0.9944, 0.56% away from $1. A stablecoin should stay at $1.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxf9sbun-usdt-depeg",
+    "pt": "🛡️ SolSentry · USDT: fora da paridade de US$ 1\n\nUSDT está sendo negociado a $0.9944, 0.56% longe de US$ 1. Uma stablecoin deveria ficar em US$ 1.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxf9sbun-usdt-depeg"
+   },
+   "telegram": {
+    "en": "*SolSentry · USDT: off its $1 peg*\nUSDT trades at $0.9944, 0.56% away from $1. A stablecoin should stay at $1.\n\n• Price: $0.9944 — https://www.geckoterminal.com/solana/tokens/Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB\n• Distance from $1: 0.56% — https://www.geckoterminal.com/solana/tokens/Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · USDT: fora da paridade de US$ 1*\nUSDT está sendo negociado a $0.9944, 0.56% longe de US$ 1. Uma stablecoin deveria ficar em US$ 1.\n\n• Preço: $0.9944 — https://www.geckoterminal.com/solana/tokens/Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB\n• Distância de US$ 1: 0.56% — https://www.geckoterminal.com/solana/tokens/Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-mxf9sbun-usdc-concentrationup",
+  "t": 1796768858111,
+  "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "symbol": "USDC",
+  "name": "USD Coin",
+  "image": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+  "type": "concentration_up",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "USDC: a few wallets now hold much more",
+   "pt": "USDC: poucas carteiras agora concentram muito mais"
+  },
+  "body": {
+   "en": "The top 10 holders went from 32.9% to 42.9% of the supply. If they sell, the price can fall hard.",
+   "pt": "Os 10 maiores donos foram de 32.9% para 42.9% da oferta. Se eles venderem, o preço pode despencar."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Top 10 holders' share at start",
+    "pt": "Fatia dos 10 maiores no início",
+    "value": "32.9%",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/info",
+     "doc": "https://docs.coingecko.com/reference/token-info-contract-address",
+     "page": "https://www.geckoterminal.com/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+   },
+   {
+    "en": "Top 10 holders' share now",
+    "pt": "Fatia dos 10 maiores agora",
+    "value": "42.9%",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/info",
+     "doc": "https://docs.coingecko.com/reference/token-info-contract-address",
+     "page": "https://www.geckoterminal.com/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · USDC: a few wallets now hold much more\n\nThe top 10 holders went from 32.9% to 42.9% of the supply. If they sell, the price can fall hard.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxf9sbun-usdc-concentrationup",
+    "pt": "🛡️ SolSentry · USDC: poucas carteiras agora concentram muito mais\n\nOs 10 maiores donos foram de 32.9% para 42.9% da oferta. Se eles venderem, o preço pode despencar.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxf9sbun-usdc-concentrationup"
+   },
+   "telegram": {
+    "en": "*SolSentry · USDC: a few wallets now hold much more*\nThe top 10 holders went from 32.9% to 42.9% of the supply. If they sell, the price can fall hard.\n\n• Top 10 holders' share at start: 32.9% — https://www.geckoterminal.com/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• Top 10 holders' share now: 42.9% — https://www.geckoterminal.com/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · USDC: poucas carteiras agora concentram muito mais*\nOs 10 maiores donos foram de 32.9% para 42.9% da oferta. Se eles venderem, o preço pode despencar.\n\n• Fatia dos 10 maiores no início: 32.9% — https://www.geckoterminal.com/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• Fatia dos 10 maiores agora: 42.9% — https://www.geckoterminal.com/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-mxf9sbun-usdc-supplyminted",
+  "t": 1796768858111,
+  "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "symbol": "USDC",
+  "name": "USD Coin",
+  "image": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+  "type": "supply_minted",
+  "severity": "high",
+  "status": "event",
+  "wallet": null,
+  "headline": {
+   "en": "USDC: new tokens were created",
+   "pt": "USDC: tokens novos foram criados"
+  },
+  "body": {
+   "en": "USDC supply increased from 8,664,887,165 to 8,872,824,531 between patrols, with 2.40% new tokens created. New supply dilutes what you hold.",
+   "pt": "A oferta de USDC aumentou de 8,664,887,165 para 8,872,824,531 entre as patrulhas, com a criação de 2.40% em novos tokens. A nova oferta dilui o que você possui."
+  },
+  "narrator": "AI (openai-fast), checked against the facts",
+  "facts": [
+   {
+    "en": "Supply at the previous patrol",
+    "pt": "Oferta na ronda anterior",
+    "value": "8,664,887,165",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+   },
+   {
+    "en": "Supply now",
+    "pt": "Oferta agora",
+    "value": "8,872,824,531",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+   },
+   {
+    "en": "New tokens created",
+    "pt": "Tokens novos criados",
+    "value": "2.40%",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · USDC: new tokens were created\n\nUSDC supply increased from 8,664,887,165 to 8,872,824,531 between patrols, with 2.40% new tokens created. New supply dilutes what you hold.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxf9sbun-usdc-supplyminted",
+    "pt": "🛡️ SolSentry · USDC: tokens novos foram criados\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxf9sbun-usdc-supplyminted"
+   },
+   "telegram": {
+    "en": "*SolSentry · USDC: new tokens were created*\nUSDC supply increased from 8,664,887,165 to 8,872,824,531 between patrols, with 2.40% new tokens created. New supply dilutes what you hold.\n\n• Supply at the previous patrol: 8,664,887,165 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• Supply now: 8,872,824,531 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• New tokens created: 2.40% — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · USDC: tokens novos foram criados*\nA oferta de USDC aumentou de 8,664,887,165 para 8,872,824,531 entre as patrulhas, com a criação de 2.40% em novos tokens. A nova oferta dilui o que você possui.\n\n• Oferta na ronda anterior: 8,664,887,165 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• Oferta agora: 8,872,824,531 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• Tokens novos criados: 2.40% — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
   "id": "a-mxdyw96f-qrl-marketsilent",
   "t": 1796690099319,
   "mint": "GQHrmnKASRVm1uxPt4CZq9vQ8KcBAS8Lhg38GjgRZnm",
