@@ -1,5 +1,68 @@
 [
  {
+  "id": "a-mxfto0k5-pyusd-supplyminted",
+  "t": 1796802249173,
+  "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+  "symbol": "PYUSD",
+  "name": "PayPal USD",
+  "image": "https://coin-images.coingecko.com/coins/images/31212/large/PYUSD_Token_Logo_2x.png?1765987788",
+  "type": "supply_minted",
+  "severity": "high",
+  "status": "event",
+  "wallet": null,
+  "headline": {
+   "en": "PYUSD: new tokens were created",
+   "pt": "PYUSD: tokens novos foram criados"
+  },
+  "body": {
+   "en": "PYUSD supply increased from 687,111,121 to 691,703,322 between patrols (0.67% more). New supply dilutes what you hold.",
+   "pt": "A oferta de PYUSD aumentou de 687,111,121 para 691,703,322 entre as patrulhas (0.67% a mais). A nova oferta dilui o que você possui."
+  },
+  "narrator": "AI (openai-fast), checked against the facts",
+  "facts": [
+   {
+    "en": "Supply at the previous patrol",
+    "pt": "Oferta na ronda anterior",
+    "value": "687,111,121",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo"
+    }
+   },
+   {
+    "en": "Supply now",
+    "pt": "Oferta agora",
+    "value": "691,703,322",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo"
+    }
+   },
+   {
+    "en": "New tokens created",
+    "pt": "Tokens novos criados",
+    "value": "0.67%",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · PYUSD: new tokens were created\n\nPYUSD supply increased from 687,111,121 to 691,703,322 between patrols (0.67% more). New supply dilutes what you hold.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxfto0k5-pyusd-supplyminted",
+    "pt": "🛡️ SolSentry · PYUSD: tokens novos foram criados\n\nA oferta de PYUSD aumentou de 687,111,121 para 691,703,322 entre as patrulhas (0.67% a mais). A nova oferta dilui o que você possui.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxfto0k5-pyusd-supplyminted"
+   },
+   "telegram": {
+    "en": "*SolSentry · PYUSD: new tokens were created*\nPYUSD supply increased from 687,111,121 to 691,703,322 between patrols (0.67% more). New supply dilutes what you hold.\n\n• Supply at the previous patrol: 687,111,121 — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n• Supply now: 691,703,322 — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n• New tokens created: 0.67% — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · PYUSD: tokens novos foram criados*\nA oferta de PYUSD aumentou de 687,111,121 para 691,703,322 entre as patrulhas (0.67% a mais). A nova oferta dilui o que você possui.\n\n• Oferta na ronda anterior: 687,111,121 — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n• Oferta agora: 691,703,322 — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n• Tokens novos criados: 0.67% — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
   "id": "a-mxf9sbun-usdt-depeg",
   "t": 1796768858111,
   "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
@@ -8,7 +71,7 @@
   "image": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
   "type": "depeg",
   "severity": "medium",
-  "status": "open",
+  "status": "resolved",
   "wallet": null,
   "headline": {
    "en": "USDT: off its $1 peg",
@@ -50,7 +113,8 @@
     "en": "*SolSentry · USDT: off its $1 peg*\nUSDT trades at $0.9944, 0.56% away from $1. A stablecoin should stay at $1.\n\n• Price: $0.9944 — https://www.geckoterminal.com/solana/tokens/Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB\n• Distance from $1: 0.56% — https://www.geckoterminal.com/solana/tokens/Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB\n\nData by CoinGecko API and Solana RPC",
     "pt": "*SolSentry · USDT: fora da paridade de US$ 1*\nUSDT está sendo negociado a $0.9944, 0.56% longe de US$ 1. Uma stablecoin deveria ficar em US$ 1.\n\n• Preço: $0.9944 — https://www.geckoterminal.com/solana/tokens/Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB\n• Distância de US$ 1: 0.56% — https://www.geckoterminal.com/solana/tokens/Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB\n\nDados da CoinGecko API e da rede Solana"
    }
-  }
+  },
+  "resolvedAt": 1796802249173
  },
  {
   "id": "a-mxf9sbun-usdc-concentrationup",

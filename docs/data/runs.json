@@ -1,5 +1,29 @@
 [
  {
+  "t": 1796802249173,
+  "trigger": "schedule",
+  "ms": 10168,
+  "tokens": 16,
+  "wallets": 0,
+  "coingeckoCalls": 34,
+  "coingeckoErrors": 0,
+  "rpcCalls": 2,
+  "rpcErrors": 0,
+  "opened": [
+   "a-mxfto0k5-pyusd-supplyminted"
+  ],
+  "resolved": [
+   "a-mxf9sbun-usdt-depeg"
+  ],
+  "llm": {
+   "used": 1,
+   "rejected": 0,
+   "failed": 0,
+   "model": "openai-fast"
+  },
+  "errors": []
+ },
+ {
   "t": 1796768858111,
   "trigger": "schedule",
   "ms": 15016,
