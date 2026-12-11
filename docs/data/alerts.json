@@ -1,5 +1,509 @@
 [
  {
+  "id": "a-mxihky8l-pons-marketsilent",
+  "t": 1796963349333,
+  "mint": "G3ebQWhTxFcKCT3vDQ9CwwJDeDMbo4ekvkk4pxkcnMKn",
+  "symbol": "PONS",
+  "name": "Pons",
+  "image": "https://assets.geckoterminal.com/orw8q06k9z7ut7wcoggaif5hd3vx",
+  "type": "market_silent",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "PONS: the market went silent",
+   "pt": "PONS: o mercado ficou em silêncio"
+  },
+  "body": {
+   "en": "It had 26,472 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.",
+   "pt": "Tinha 26,472 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Trades in 24 h when watching started",
+    "pt": "Negociações em 24 h no início",
+    "value": "26,472",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/3wAQSmqMPmfY7zTsCKfFGvnxxF1j1phpyg7PDFcRpwCW"
+    }
+   },
+   {
+    "en": "Trades in the last 24 h",
+    "pt": "Negociações nas últimas 24 h",
+    "value": "0",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/3wAQSmqMPmfY7zTsCKfFGvnxxF1j1phpyg7PDFcRpwCW"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · PONS: the market went silent\n\nIt had 26,472 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxihky8l-pons-marketsilent",
+    "pt": "🛡️ SolSentry · PONS: o mercado ficou em silêncio\n\nTinha 26,472 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxihky8l-pons-marketsilent"
+   },
+   "telegram": {
+    "en": "*SolSentry · PONS: the market went silent*\nIt had 26,472 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\n• Trades in 24 h when watching started: 26,472 — https://www.geckoterminal.com/solana/pools/3wAQSmqMPmfY7zTsCKfFGvnxxF1j1phpyg7PDFcRpwCW\n• Trades in the last 24 h: 0 — https://www.geckoterminal.com/solana/pools/3wAQSmqMPmfY7zTsCKfFGvnxxF1j1phpyg7PDFcRpwCW\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · PONS: o mercado ficou em silêncio*\nTinha 26,472 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\n• Negociações em 24 h no início: 26,472 — https://www.geckoterminal.com/solana/pools/3wAQSmqMPmfY7zTsCKfFGvnxxF1j1phpyg7PDFcRpwCW\n• Negociações nas últimas 24 h: 0 — https://www.geckoterminal.com/solana/pools/3wAQSmqMPmfY7zTsCKfFGvnxxF1j1phpyg7PDFcRpwCW\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-mxihky8l-babydoge-liquiditypulled",
+  "t": 1796963349333,
+  "mint": "6NK755YJmw5AKf7ymr1NmD9JpvxqpoVaNJRoUQfacuUF",
+  "symbol": "BABYDOGE",
+  "name": "Baby Doge Coin",
+  "image": "https://assets.geckoterminal.com/5zczgqs104zqo4of1gdwcgmuqmst",
+  "type": "liquidity_pulled",
+  "severity": "high",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "BABYDOGE: liquidity pulled from the exit pool",
+   "pt": "BABYDOGE: liquidez retirada do pool de saída"
+  },
+  "body": {
+   "en": "The pool you would sell into went from $47,007 to $0.00707 (100% down). With less money in the pool, selling now costs more, or may not be possible.",
+   "pt": "O pool onde você venderia caiu de $47,007 para $0.00707 (queda de 100%). Com menos dinheiro no pool, vender agora custa mais caro, ou pode nem ser possível."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Exit pool liquidity at the previous patrol",
+    "pt": "Liquidez do pool de saída na ronda anterior",
+    "value": "$47,007",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P"
+    }
+   },
+   {
+    "en": "Exit pool liquidity now",
+    "pt": "Liquidez do pool de saída agora",
+    "value": "$0.00707",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P"
+    }
+   },
+   {
+    "en": "Drop",
+    "pt": "Queda",
+    "value": "100%",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P"
+    }
+   },
+   {
+    "en": "Pool",
+    "pt": "Pool",
+    "value": "BABYDOGE / SOL",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · BABYDOGE: liquidity pulled from the exit pool\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxihky8l-babydoge-liquiditypulled",
+    "pt": "🛡️ SolSentry · BABYDOGE: liquidez retirada do pool de saída\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxihky8l-babydoge-liquiditypulled"
+   },
+   "telegram": {
+    "en": "*SolSentry · BABYDOGE: liquidity pulled from the exit pool*\nThe pool you would sell into went from $47,007 to $0.00707 (100% down). With less money in the pool, selling now costs more, or may not be possible.\n\n• Exit pool liquidity at the previous patrol: $47,007 — https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P\n• Exit pool liquidity now: $0.00707 — https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P\n• Drop: 100% — https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P\n• Pool: BABYDOGE / SOL — https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · BABYDOGE: liquidez retirada do pool de saída*\nO pool onde você venderia caiu de $47,007 para $0.00707 (queda de 100%). Com menos dinheiro no pool, vender agora custa mais caro, ou pode nem ser possível.\n\n• Liquidez do pool de saída na ronda anterior: $47,007 — https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P\n• Liquidez do pool de saída agora: $0.00707 — https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P\n• Queda: 100% — https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P\n• Pool: BABYDOGE / SOL — https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-mxihky8l-soq-marketsilent",
+  "t": 1796963349333,
+  "mint": "BvPk7wAri6Q1oKj7XQukpfqMJDsGQEba4Vz4UMJ2Jhx2",
+  "symbol": "SOQ",
+  "name": "Soqucoin",
+  "image": "https://assets.geckoterminal.com/0mcdgyaah9hv79p99x34617jvzsd",
+  "type": "market_silent",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "SOQ: the market went silent",
+   "pt": "SOQ: o mercado ficou em silêncio"
+  },
+  "body": {
+   "en": "It had 14,298 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.",
+   "pt": "Tinha 14,298 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Trades in 24 h when watching started",
+    "pt": "Negociações em 24 h no início",
+    "value": "14,298",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon"
+    }
+   },
+   {
+    "en": "Trades in the last 24 h",
+    "pt": "Negociações nas últimas 24 h",
+    "value": "0",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · SOQ: the market went silent\n\nIt had 14,298 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxihky8l-soq-marketsilent",
+    "pt": "🛡️ SolSentry · SOQ: o mercado ficou em silêncio\n\nTinha 14,298 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxihky8l-soq-marketsilent"
+   },
+   "telegram": {
+    "en": "*SolSentry · SOQ: the market went silent*\nIt had 14,298 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\n• Trades in 24 h when watching started: 14,298 — https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon\n• Trades in the last 24 h: 0 — https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · SOQ: o mercado ficou em silêncio*\nTinha 14,298 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\n• Negociações em 24 h no início: 14,298 — https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon\n• Negociações nas últimas 24 h: 0 — https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-mxihky8l-soq-liquiditypulled",
+  "t": 1796963349333,
+  "mint": "BvPk7wAri6Q1oKj7XQukpfqMJDsGQEba4Vz4UMJ2Jhx2",
+  "symbol": "SOQ",
+  "name": "Soqucoin",
+  "image": "https://assets.geckoterminal.com/0mcdgyaah9hv79p99x34617jvzsd",
+  "type": "liquidity_pulled",
+  "severity": "high",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "SOQ: liquidity pulled from the exit pool",
+   "pt": "SOQ: liquidez retirada do pool de saída"
+  },
+  "body": {
+   "en": "The pool you would sell into went from $60,962 to $0.00000122 (100% down). With less money in the pool, selling now costs more, or may not be possible.",
+   "pt": "O pool onde você venderia caiu de $60,962 para $0.00000122 (queda de 100%). Com menos dinheiro no pool, vender agora custa mais caro, ou pode nem ser possível."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Exit pool liquidity at the previous patrol",
+    "pt": "Liquidez do pool de saída na ronda anterior",
+    "value": "$60,962",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon"
+    }
+   },
+   {
+    "en": "Exit pool liquidity now",
+    "pt": "Liquidez do pool de saída agora",
+    "value": "$0.00000122",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon"
+    }
+   },
+   {
+    "en": "Drop",
+    "pt": "Queda",
+    "value": "100%",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon"
+    }
+   },
+   {
+    "en": "Pool",
+    "pt": "Pool",
+    "value": "SOQ / SOL",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · SOQ: liquidity pulled from the exit pool\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxihky8l-soq-liquiditypulled",
+    "pt": "🛡️ SolSentry · SOQ: liquidez retirada do pool de saída\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxihky8l-soq-liquiditypulled"
+   },
+   "telegram": {
+    "en": "*SolSentry · SOQ: liquidity pulled from the exit pool*\nThe pool you would sell into went from $60,962 to $0.00000122 (100% down). With less money in the pool, selling now costs more, or may not be possible.\n\n• Exit pool liquidity at the previous patrol: $60,962 — https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon\n• Exit pool liquidity now: $0.00000122 — https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon\n• Drop: 100% — https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon\n• Pool: SOQ / SOL — https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · SOQ: liquidez retirada do pool de saída*\nO pool onde você venderia caiu de $60,962 para $0.00000122 (queda de 100%). Com menos dinheiro no pool, vender agora custa mais caro, ou pode nem ser possível.\n\n• Liquidez do pool de saída na ronda anterior: $60,962 — https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon\n• Liquidez do pool de saída agora: $0.00000122 — https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon\n• Queda: 100% — https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon\n• Pool: SOQ / SOL — https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-mxihky8l-zeta-marketsilent",
+  "t": 1796963349333,
+  "mint": "Fzbf5oJSyDgpv8dTCPjjRsi8V3xemNQetBY3fxpu8Hz1",
+  "symbol": "ZETA",
+  "name": "ZetaChain",
+  "image": "https://assets.geckoterminal.com/w0nw75pa523x6au9udm2bwytaxoy",
+  "type": "market_silent",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "ZETA: the market went silent",
+   "pt": "ZETA: o mercado ficou em silêncio"
+  },
+  "body": {
+   "en": "It had 18,080 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.",
+   "pt": "Tinha 18,080 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Trades in 24 h when watching started",
+    "pt": "Negociações em 24 h no início",
+    "value": "18,080",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq"
+    }
+   },
+   {
+    "en": "Trades in the last 24 h",
+    "pt": "Negociações nas últimas 24 h",
+    "value": "0",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · ZETA: the market went silent\n\nIt had 18,080 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxihky8l-zeta-marketsilent",
+    "pt": "🛡️ SolSentry · ZETA: o mercado ficou em silêncio\n\nTinha 18,080 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxihky8l-zeta-marketsilent"
+   },
+   "telegram": {
+    "en": "*SolSentry · ZETA: the market went silent*\nIt had 18,080 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\n• Trades in 24 h when watching started: 18,080 — https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq\n• Trades in the last 24 h: 0 — https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · ZETA: o mercado ficou em silêncio*\nTinha 18,080 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\n• Negociações em 24 h no início: 18,080 — https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq\n• Negociações nas últimas 24 h: 0 — https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-mxihky8l-zeta-liquiditypulled",
+  "t": 1796963349333,
+  "mint": "Fzbf5oJSyDgpv8dTCPjjRsi8V3xemNQetBY3fxpu8Hz1",
+  "symbol": "ZETA",
+  "name": "ZetaChain",
+  "image": "https://assets.geckoterminal.com/w0nw75pa523x6au9udm2bwytaxoy",
+  "type": "liquidity_pulled",
+  "severity": "high",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "ZETA: liquidity pulled from the exit pool",
+   "pt": "ZETA: liquidez retirada do pool de saída"
+  },
+  "body": {
+   "en": "The pool you would sell into went from $85,826 to $0.00000121 (100% down). With less money in the pool, selling now costs more, or may not be possible.",
+   "pt": "O pool onde você venderia caiu de $85,826 para $0.00000121 (queda de 100%). Com menos dinheiro no pool, vender agora custa mais caro, ou pode nem ser possível."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Exit pool liquidity at the previous patrol",
+    "pt": "Liquidez do pool de saída na ronda anterior",
+    "value": "$85,826",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq"
+    }
+   },
+   {
+    "en": "Exit pool liquidity now",
+    "pt": "Liquidez do pool de saída agora",
+    "value": "$0.00000121",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq"
+    }
+   },
+   {
+    "en": "Drop",
+    "pt": "Queda",
+    "value": "100%",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq"
+    }
+   },
+   {
+    "en": "Pool",
+    "pt": "Pool",
+    "value": "ZETA / SOL",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · ZETA: liquidity pulled from the exit pool\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxihky8l-zeta-liquiditypulled",
+    "pt": "🛡️ SolSentry · ZETA: liquidez retirada do pool de saída\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxihky8l-zeta-liquiditypulled"
+   },
+   "telegram": {
+    "en": "*SolSentry · ZETA: liquidity pulled from the exit pool*\nThe pool you would sell into went from $85,826 to $0.00000121 (100% down). With less money in the pool, selling now costs more, or may not be possible.\n\n• Exit pool liquidity at the previous patrol: $85,826 — https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq\n• Exit pool liquidity now: $0.00000121 — https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq\n• Drop: 100% — https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq\n• Pool: ZETA / SOL — https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · ZETA: liquidez retirada do pool de saída*\nO pool onde você venderia caiu de $85,826 para $0.00000121 (queda de 100%). Com menos dinheiro no pool, vender agora custa mais caro, ou pode nem ser possível.\n\n• Liquidez do pool de saída na ronda anterior: $85,826 — https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq\n• Liquidez do pool de saída agora: $0.00000121 — https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq\n• Queda: 100% — https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq\n• Pool: ZETA / SOL — https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-mxihky8l-starknet-concentrationup",
+  "t": 1796963349333,
+  "mint": "3TGn9f96ebkZ4URBSt3gZX5X6wLn1ARZarE4qsZYRiDH",
+  "symbol": "Starknet",
+  "name": "Starknet",
+  "image": "https://assets.geckoterminal.com/p494qrl0fsp6umwpi2hmgc585kko",
+  "type": "concentration_up",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "Starknet: a few wallets now hold much more",
+   "pt": "Starknet: poucas carteiras agora concentram muito mais"
+  },
+  "body": {
+   "en": "The top 10 holders went from 83.2% to 97.2% of the supply. If they sell, the price can fall hard.",
+   "pt": "Os 10 maiores donos foram de 83.2% para 97.2% da oferta. Se eles venderem, o preço pode despencar."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Top 10 holders' share at start",
+    "pt": "Fatia dos 10 maiores no início",
+    "value": "83.2%",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/info",
+     "doc": "https://docs.coingecko.com/reference/token-info-contract-address",
+     "page": "https://www.geckoterminal.com/solana/tokens/3TGn9f96ebkZ4URBSt3gZX5X6wLn1ARZarE4qsZYRiDH"
+    }
+   },
+   {
+    "en": "Top 10 holders' share now",
+    "pt": "Fatia dos 10 maiores agora",
+    "value": "97.2%",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/info",
+     "doc": "https://docs.coingecko.com/reference/token-info-contract-address",
+     "page": "https://www.geckoterminal.com/solana/tokens/3TGn9f96ebkZ4URBSt3gZX5X6wLn1ARZarE4qsZYRiDH"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · Starknet: a few wallets now hold much more\n\nThe top 10 holders went from 83.2% to 97.2% of the supply. If they sell, the price can fall hard.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxihky8l-starknet-concentrationup",
+    "pt": "🛡️ SolSentry · Starknet: poucas carteiras agora concentram muito mais\n\nOs 10 maiores donos foram de 83.2% para 97.2% da oferta. Se eles venderem, o preço pode despencar.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxihky8l-starknet-concentrationup"
+   },
+   "telegram": {
+    "en": "*SolSentry · Starknet: a few wallets now hold much more*\nThe top 10 holders went from 83.2% to 97.2% of the supply. If they sell, the price can fall hard.\n\n• Top 10 holders' share at start: 83.2% — https://www.geckoterminal.com/solana/tokens/3TGn9f96ebkZ4URBSt3gZX5X6wLn1ARZarE4qsZYRiDH\n• Top 10 holders' share now: 97.2% — https://www.geckoterminal.com/solana/tokens/3TGn9f96ebkZ4URBSt3gZX5X6wLn1ARZarE4qsZYRiDH\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · Starknet: poucas carteiras agora concentram muito mais*\nOs 10 maiores donos foram de 83.2% para 97.2% da oferta. Se eles venderem, o preço pode despencar.\n\n• Fatia dos 10 maiores no início: 83.2% — https://www.geckoterminal.com/solana/tokens/3TGn9f96ebkZ4URBSt3gZX5X6wLn1ARZarE4qsZYRiDH\n• Fatia dos 10 maiores agora: 97.2% — https://www.geckoterminal.com/solana/tokens/3TGn9f96ebkZ4URBSt3gZX5X6wLn1ARZarE4qsZYRiDH\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-mxihky8l-starknet-liquiditypulled",
+  "t": 1796963349333,
+  "mint": "3TGn9f96ebkZ4URBSt3gZX5X6wLn1ARZarE4qsZYRiDH",
+  "symbol": "Starknet",
+  "name": "Starknet",
+  "image": "https://assets.geckoterminal.com/p494qrl0fsp6umwpi2hmgc585kko",
+  "type": "liquidity_pulled",
+  "severity": "high",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "Starknet: liquidity pulled from the exit pool",
+   "pt": "Starknet: liquidez retirada do pool de saída"
+  },
+  "body": {
+   "en": "The Starknet / SOL exit pool fell from $93,631 to $0.0246, a 100% drop. With so little liquidity, selling may cost more or may not be possible.",
+   "pt": "O pool de saída Starknet / SOL caiu de $93,631 para $0.0246, uma queda de 100%. Com tão pouca liquidez, vender pode custar mais ou talvez não seja possível."
+  },
+  "narrator": "AI (openai-fast), checked against the facts",
+  "facts": [
+   {
+    "en": "Exit pool liquidity at the previous patrol",
+    "pt": "Liquidez do pool de saída na ronda anterior",
+    "value": "$93,631",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/6NLvbom9TGFp4yPJDtArLszjxXG1Kf3sNvYUPcmXqaB9"
+    }
+   },
+   {
+    "en": "Exit pool liquidity now",
+    "pt": "Liquidez do pool de saída agora",
+    "value": "$0.0246",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/6NLvbom9TGFp4yPJDtArLszjxXG1Kf3sNvYUPcmXqaB9"
+    }
+   },
+   {
+    "en": "Drop",
+    "pt": "Queda",
+    "value": "100%",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/6NLvbom9TGFp4yPJDtArLszjxXG1Kf3sNvYUPcmXqaB9"
+    }
+   },
+   {
+    "en": "Pool",
+    "pt": "Pool",
+    "value": "Starknet / SOL",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/6NLvbom9TGFp4yPJDtArLszjxXG1Kf3sNvYUPcmXqaB9"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · Starknet: liquidity pulled from the exit pool\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxihky8l-starknet-liquiditypulled",
+    "pt": "🛡️ SolSentry · Starknet: liquidez retirada do pool de saída\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxihky8l-starknet-liquiditypulled"
+   },
+   "telegram": {
+    "en": "*SolSentry · Starknet: liquidity pulled from the exit pool*\nThe Starknet / SOL exit pool fell from $93,631 to $0.0246, a 100% drop. With so little liquidity, selling may cost more or may not be possible.\n\n• Exit pool liquidity at the previous patrol: $93,631 — https://www.geckoterminal.com/solana/pools/6NLvbom9TGFp4yPJDtArLszjxXG1Kf3sNvYUPcmXqaB9\n• Exit pool liquidity now: $0.0246 — https://www.geckoterminal.com/solana/pools/6NLvbom9TGFp4yPJDtArLszjxXG1Kf3sNvYUPcmXqaB9\n• Drop: 100% — https://www.geckoterminal.com/solana/pools/6NLvbom9TGFp4yPJDtArLszjxXG1Kf3sNvYUPcmXqaB9\n• Pool: Starknet / SOL — https://www.geckoterminal.com/solana/pools/6NLvbom9TGFp4yPJDtArLszjxXG1Kf3sNvYUPcmXqaB9\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · Starknet: liquidez retirada do pool de saída*\nO pool de saída Starknet / SOL caiu de $93,631 para $0.0246, uma queda de 100%. Com tão pouca liquidez, vender pode custar mais ou talvez não seja possível.\n\n• Liquidez do pool de saída na ronda anterior: $93,631 — https://www.geckoterminal.com/solana/pools/6NLvbom9TGFp4yPJDtArLszjxXG1Kf3sNvYUPcmXqaB9\n• Liquidez do pool de saída agora: $0.0246 — https://www.geckoterminal.com/solana/pools/6NLvbom9TGFp4yPJDtArLszjxXG1Kf3sNvYUPcmXqaB9\n• Queda: 100% — https://www.geckoterminal.com/solana/pools/6NLvbom9TGFp4yPJDtArLszjxXG1Kf3sNvYUPcmXqaB9\n• Pool: Starknet / SOL — https://www.geckoterminal.com/solana/pools/6NLvbom9TGFp4yPJDtArLszjxXG1Kf3sNvYUPcmXqaB9\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
   "id": "a-mxgvwjtz-babydoge-sellersscarce",
   "t": 1796866472807,
   "mint": "6NK755YJmw5AKf7ymr1NmD9JpvxqpoVaNJRoUQfacuUF",
@@ -8,7 +512,7 @@
   "image": "https://assets.geckoterminal.com/5zczgqs104zqo4of1gdwcgmuqmst",
   "type": "sellers_scarce",
   "severity": "medium",
-  "status": "open",
+  "status": "resolved",
   "wallet": null,
   "headline": {
    "en": "BABYDOGE: many buyers, very few sellers",
@@ -60,7 +564,8 @@
     "en": "*SolSentry · BABYDOGE: many buyers, very few sellers*\n1,954 different wallets bought in the last 6 hours, but only 12 wallets sold (3,769 sell transactions). Selling is concentrated in a handful of wallets.\n\n• Wallets that bought in 6 h: 1,954 — https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P\n• Wallets that sold in 6 h: 12 — https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P\n• Sell transactions in 6 h: 3,769 — https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P\n\nData by CoinGecko API and Solana RPC",
     "pt": "*SolSentry · BABYDOGE: muitos compram, quase ninguém vende*\n1,954 carteiras diferentes compraram nas últimas 6 horas, mas só 12 carteiras venderam (3,769 vendas). As vendas estão concentradas em poucas carteiras.\n\n• Carteiras que compraram em 6 h: 1,954 — https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P\n• Carteiras que venderam em 6 h: 12 — https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P\n• Transações de venda em 6 h: 3,769 — https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P\n\nDados da CoinGecko API e da rede Solana"
    }
-  }
+  },
+  "resolvedAt": 1796963349333
  },
  {
   "id": "a-mxgvwjtz-soq-sellersscarce",
@@ -71,7 +576,7 @@
   "image": "https://assets.geckoterminal.com/0mcdgyaah9hv79p99x34617jvzsd",
   "type": "sellers_scarce",
   "severity": "medium",
-  "status": "open",
+  "status": "resolved",
   "wallet": null,
   "headline": {
    "en": "SOQ: many buyers, very few sellers",
@@ -123,7 +628,8 @@
     "en": "*SolSentry · SOQ: many buyers, very few sellers*\n2,019 different wallets bought in the last 6 hours, but only 12 wallets sold (4,797 sell transactions). Selling is concentrated in a handful of wallets.\n\n• Wallets that bought in 6 h: 2,019 — https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon\n• Wallets that sold in 6 h: 12 — https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon\n• Sell transactions in 6 h: 4,797 — https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon\n\nData by CoinGecko API and Solana RPC",
     "pt": "*SolSentry · SOQ: muitos compram, quase ninguém vende*\n2,019 carteiras diferentes compraram nas últimas 6 horas, mas só 12 carteiras venderam (4,797 vendas). As vendas estão concentradas em poucas carteiras.\n\n• Carteiras que compraram em 6 h: 2,019 — https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon\n• Carteiras que venderam em 6 h: 12 — https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon\n• Transações de venda em 6 h: 4,797 — https://www.geckoterminal.com/solana/pools/GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon\n\nDados da CoinGecko API e da rede Solana"
    }
-  }
+  },
+  "resolvedAt": 1796963349333
  },
  {
   "id": "a-mxgvwjtz-zeta-sellersscarce",
@@ -134,7 +640,7 @@
   "image": "https://assets.geckoterminal.com/w0nw75pa523x6au9udm2bwytaxoy",
   "type": "sellers_scarce",
   "severity": "medium",
-  "status": "open",
+  "status": "resolved",
   "wallet": null,
   "headline": {
    "en": "ZETA: many buyers, very few sellers",
@@ -186,7 +692,8 @@
     "en": "*SolSentry · ZETA: many buyers, very few sellers*\n1,950 different wallets bought in the last 6 hours, but only 24 wallets sold (7,398 sell transactions). Selling is concentrated in a handful of wallets.\n\n• Wallets that bought in 6 h: 1,950 — https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq\n• Wallets that sold in 6 h: 24 — https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq\n• Sell transactions in 6 h: 7,398 — https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq\n\nData by CoinGecko API and Solana RPC",
     "pt": "*SolSentry · ZETA: muitos compram, quase ninguém vende*\n1,950 carteiras diferentes compraram nas últimas 6 horas, mas só 24 carteiras venderam (7,398 vendas). As vendas estão concentradas em poucas carteiras.\n\n• Carteiras que compraram em 6 h: 1,950 — https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq\n• Carteiras que venderam em 6 h: 24 — https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq\n• Transações de venda em 6 h: 7,398 — https://www.geckoterminal.com/solana/pools/CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq\n\nDados da CoinGecko API e da rede Solana"
    }
-  }
+  },
+  "resolvedAt": 1796963349333
  },
  {
   "id": "a-mxgvwjtz-usdc-supplyminted",
