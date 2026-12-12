@@ -1,5 +1,237 @@
 [
  {
+  "id": "a-mxjwnqtb-babydoge-marketsilent",
+  "t": 1797049140095,
+  "mint": "6NK755YJmw5AKf7ymr1NmD9JpvxqpoVaNJRoUQfacuUF",
+  "symbol": "BABYDOGE",
+  "name": "Baby Doge Coin",
+  "image": "https://assets.geckoterminal.com/5zczgqs104zqo4of1gdwcgmuqmst",
+  "type": "market_silent",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "BABYDOGE: the market went silent",
+   "pt": "BABYDOGE: o mercado ficou em silêncio"
+  },
+  "body": {
+   "en": "It had 9,487 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.",
+   "pt": "Tinha 9,487 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Trades in 24 h when watching started",
+    "pt": "Negociações em 24 h no início",
+    "value": "9,487",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P"
+    }
+   },
+   {
+    "en": "Trades in the last 24 h",
+    "pt": "Negociações nas últimas 24 h",
+    "value": "0",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · BABYDOGE: the market went silent\n\nIt had 9,487 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxjwnqtb-babydoge-marketsilent",
+    "pt": "🛡️ SolSentry · BABYDOGE: o mercado ficou em silêncio\n\nTinha 9,487 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxjwnqtb-babydoge-marketsilent"
+   },
+   "telegram": {
+    "en": "*SolSentry · BABYDOGE: the market went silent*\nIt had 9,487 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\n• Trades in 24 h when watching started: 9,487 — https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P\n• Trades in the last 24 h: 0 — https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · BABYDOGE: o mercado ficou em silêncio*\nTinha 9,487 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\n• Negociações em 24 h no início: 9,487 — https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P\n• Negociações nas últimas 24 h: 0 — https://www.geckoterminal.com/solana/pools/8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-mxjwnqtb-starknet-marketsilent",
+  "t": 1797049140095,
+  "mint": "3TGn9f96ebkZ4URBSt3gZX5X6wLn1ARZarE4qsZYRiDH",
+  "symbol": "Starknet",
+  "name": "Starknet",
+  "image": "https://assets.geckoterminal.com/p494qrl0fsp6umwpi2hmgc585kko",
+  "type": "market_silent",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "Starknet: the market went silent",
+   "pt": "Starknet: o mercado ficou em silêncio"
+  },
+  "body": {
+   "en": "It had 27,863 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.",
+   "pt": "Tinha 27,863 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Trades in 24 h when watching started",
+    "pt": "Negociações em 24 h no início",
+    "value": "27,863",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/6NLvbom9TGFp4yPJDtArLszjxXG1Kf3sNvYUPcmXqaB9"
+    }
+   },
+   {
+    "en": "Trades in the last 24 h",
+    "pt": "Negociações nas últimas 24 h",
+    "value": "0",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/6NLvbom9TGFp4yPJDtArLszjxXG1Kf3sNvYUPcmXqaB9"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · Starknet: the market went silent\n\nIt had 27,863 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxjwnqtb-starknet-marketsilent",
+    "pt": "🛡️ SolSentry · Starknet: o mercado ficou em silêncio\n\nTinha 27,863 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxjwnqtb-starknet-marketsilent"
+   },
+   "telegram": {
+    "en": "*SolSentry · Starknet: the market went silent*\nIt had 27,863 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\n• Trades in 24 h when watching started: 27,863 — https://www.geckoterminal.com/solana/pools/6NLvbom9TGFp4yPJDtArLszjxXG1Kf3sNvYUPcmXqaB9\n• Trades in the last 24 h: 0 — https://www.geckoterminal.com/solana/pools/6NLvbom9TGFp4yPJDtArLszjxXG1Kf3sNvYUPcmXqaB9\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · Starknet: o mercado ficou em silêncio*\nTinha 27,863 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\n• Negociações em 24 h no início: 27,863 — https://www.geckoterminal.com/solana/pools/6NLvbom9TGFp4yPJDtArLszjxXG1Kf3sNvYUPcmXqaB9\n• Negociações nas últimas 24 h: 0 — https://www.geckoterminal.com/solana/pools/6NLvbom9TGFp4yPJDtArLszjxXG1Kf3sNvYUPcmXqaB9\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-mxjwnqtb-usdc-supplyminted",
+  "t": 1797049140095,
+  "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "symbol": "USDC",
+  "name": "USD Coin",
+  "image": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+  "type": "supply_minted",
+  "severity": "high",
+  "status": "event",
+  "wallet": null,
+  "headline": {
+   "en": "USDC: new tokens were created",
+   "pt": "USDC: tokens novos foram criados"
+  },
+  "body": {
+   "en": "Supply went from 8,393,304,520 to 8,498,455,209 between two patrols (1.25% more). New supply dilutes what you hold.",
+   "pt": "A oferta foi de 8,393,304,520 para 8,498,455,209 entre duas rondas (1.25% a mais). Oferta nova dilui o que você tem."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Supply at the previous patrol",
+    "pt": "Oferta na ronda anterior",
+    "value": "8,393,304,520",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+   },
+   {
+    "en": "Supply now",
+    "pt": "Oferta agora",
+    "value": "8,498,455,209",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+   },
+   {
+    "en": "New tokens created",
+    "pt": "Tokens novos criados",
+    "value": "1.25%",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · USDC: new tokens were created\n\nSupply went from 8,393,304,520 to 8,498,455,209 between two patrols (1.25% more). New supply dilutes what you hold.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxjwnqtb-usdc-supplyminted",
+    "pt": "🛡️ SolSentry · USDC: tokens novos foram criados\n\nA oferta foi de 8,393,304,520 para 8,498,455,209 entre duas rondas (1.25% a mais). Oferta nova dilui o que você tem.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxjwnqtb-usdc-supplyminted"
+   },
+   "telegram": {
+    "en": "*SolSentry · USDC: new tokens were created*\nSupply went from 8,393,304,520 to 8,498,455,209 between two patrols (1.25% more). New supply dilutes what you hold.\n\n• Supply at the previous patrol: 8,393,304,520 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• Supply now: 8,498,455,209 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• New tokens created: 1.25% — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · USDC: tokens novos foram criados*\nA oferta foi de 8,393,304,520 para 8,498,455,209 entre duas rondas (1.25% a mais). Oferta nova dilui o que você tem.\n\n• Oferta na ronda anterior: 8,393,304,520 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• Oferta agora: 8,498,455,209 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• Tokens novos criados: 1.25% — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-mxjwnqtb-pyusd-supplyminted",
+  "t": 1797049140095,
+  "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+  "symbol": "PYUSD",
+  "name": "PayPal USD",
+  "image": "https://coin-images.coingecko.com/coins/images/31212/large/PYUSD_Token_Logo_2x.png?1765987788",
+  "type": "supply_minted",
+  "severity": "high",
+  "status": "event",
+  "wallet": null,
+  "headline": {
+   "en": "PYUSD: new tokens were created",
+   "pt": "PYUSD: tokens novos foram criados"
+  },
+  "body": {
+   "en": "PYUSD supply increased from 670,740,080 to 684,214,909 between patrols, with 2.01% in new tokens created. More supply can dilute what you hold.",
+   "pt": "A oferta de PYUSD aumentou de 670,740,080 para 684,214,909 entre as patrulhas, com 2.01% em novos tokens criados. Mais oferta pode diluir o que você possui."
+  },
+  "narrator": "AI (openai-fast), checked against the facts",
+  "facts": [
+   {
+    "en": "Supply at the previous patrol",
+    "pt": "Oferta na ronda anterior",
+    "value": "670,740,080",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo"
+    }
+   },
+   {
+    "en": "Supply now",
+    "pt": "Oferta agora",
+    "value": "684,214,909",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo"
+    }
+   },
+   {
+    "en": "New tokens created",
+    "pt": "Tokens novos criados",
+    "value": "2.01%",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · PYUSD: new tokens were created\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxjwnqtb-pyusd-supplyminted",
+    "pt": "🛡️ SolSentry · PYUSD: tokens novos foram criados\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxjwnqtb-pyusd-supplyminted"
+   },
+   "telegram": {
+    "en": "*SolSentry · PYUSD: new tokens were created*\nPYUSD supply increased from 670,740,080 to 684,214,909 between patrols, with 2.01% in new tokens created. More supply can dilute what you hold.\n\n• Supply at the previous patrol: 670,740,080 — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n• Supply now: 684,214,909 — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n• New tokens created: 2.01% — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · PYUSD: tokens novos foram criados*\nA oferta de PYUSD aumentou de 670,740,080 para 684,214,909 entre as patrulhas, com 2.01% em novos tokens criados. Mais oferta pode diluir o que você possui.\n\n• Oferta na ronda anterior: 670,740,080 — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n• Oferta agora: 684,214,909 — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n• Tokens novos criados: 2.01% — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
   "id": "a-mxihky8l-pons-marketsilent",
   "t": 1796963349333,
   "mint": "G3ebQWhTxFcKCT3vDQ9CwwJDeDMbo4ekvkk4pxkcnMKn",
