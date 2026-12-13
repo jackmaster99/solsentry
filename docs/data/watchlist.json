@@ -62,52 +62,52 @@
    "expiresAt": 1797188679914
   },
   {
-   "mint": "3TGn9f96ebkZ4URBSt3gZX5X6wLn1ARZarE4qsZYRiDH",
+   "mint": "AkCACaiHxhgNS8B14KkduU59EC732T6mLBhJ8zagE8QP",
    "kind": "scout",
    "source": "scout: PumpSwap graduate",
-   "pool": "6NLvbom9TGFp4yPJDtArLszjxXG1Kf3sNvYUPcmXqaB9",
-   "addedAt": 1796866472807,
-   "expiresAt": 1797125672807
+   "pool": "2jWc4xz9YVqB6hv4YUsVrRWar9vryknRnuDGrWFrudzU",
+   "addedAt": 1797130802211,
+   "expiresAt": 1797390002211
   },
   {
-   "mint": "Fzbf5oJSyDgpv8dTCPjjRsi8V3xemNQetBY3fxpu8Hz1",
+   "mint": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
    "kind": "scout",
    "source": "scout: PumpSwap graduate",
-   "pool": "CmHbPyMuT2NhSuC3pGFTnqfVdQCUeiBHSGXf8MyKMdcq",
-   "addedAt": 1796866472807,
-   "expiresAt": 1797125672807
+   "pool": "5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4",
+   "addedAt": 1797130802211,
+   "expiresAt": 1797390002211
   },
   {
-   "mint": "BvPk7wAri6Q1oKj7XQukpfqMJDsGQEba4Vz4UMJ2Jhx2",
+   "mint": "3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump",
    "kind": "scout",
    "source": "scout: PumpSwap graduate",
-   "pool": "GmHwWrno1vibhUAhvF1LGK1acJviqRmcQSwSVHJ4woon",
-   "addedAt": 1796866472807,
-   "expiresAt": 1797125672807
+   "pool": "AoDhuwdX8SuoN4UjzLtiwT6PWhWGkd2AbmF2U2KkqcQQ",
+   "addedAt": 1797130802211,
+   "expiresAt": 1797390002211
   },
   {
-   "mint": "6NK755YJmw5AKf7ymr1NmD9JpvxqpoVaNJRoUQfacuUF",
+   "mint": "DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump",
    "kind": "scout",
    "source": "scout: PumpSwap graduate",
-   "pool": "8RpfcU89zFykEzZRaXtVL7KDA6v2wkKQGWaZbEE1T35P",
-   "addedAt": 1796866472807,
-   "expiresAt": 1797125672807
+   "pool": "AicRYAKeHjwCWUW2ihrSZkpafqoQ83AhBGLwXzw7NzYY",
+   "addedAt": 1797130802211,
+   "expiresAt": 1797390002211
   },
   {
-   "mint": "G3ebQWhTxFcKCT3vDQ9CwwJDeDMbo4ekvkk4pxkcnMKn",
+   "mint": "C2muMLpuXAP7tTsuXnUypG41bPHvrNrmZDKFn79Xpump",
    "kind": "scout",
    "source": "scout: PumpSwap graduate",
-   "pool": "3wAQSmqMPmfY7zTsCKfFGvnxxF1j1phpyg7PDFcRpwCW",
-   "addedAt": 1796866472807,
-   "expiresAt": 1797125672807
+   "pool": "3HhjPttun3Wr1DzHUKtwk6bPyniisjYf57vBXGAHay59",
+   "addedAt": 1797130802211,
+   "expiresAt": 1797390002211
   },
   {
-   "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+   "mint": "7rrUHfQ2ZfDpHom65wDecGn2FZGUsZ4EZRPt5Jynpump",
    "kind": "scout",
    "source": "scout: PumpSwap graduate",
-   "pool": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
-   "addedAt": 1796866472807,
-   "expiresAt": 1797125672807
+   "pool": "GdF4xCdzs3Lkg5QYoVs6eJK451bVsgiCoC18FhmbNNX3",
+   "addedAt": 1797130802211,
+   "expiresAt": 1797390002211
   }
  ],
  "wallets": []

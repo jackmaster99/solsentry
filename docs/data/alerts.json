@@ -1,5 +1,68 @@
 [
  {
+  "id": "a-mxl9a1pf-teddies-sellersscarce",
+  "t": 1797130802211,
+  "mint": "AkCACaiHxhgNS8B14KkduU59EC732T6mLBhJ8zagE8QP",
+  "symbol": "TEDDIES",
+  "name": "BinanceTeddies",
+  "image": "https://assets.geckoterminal.com/fuce2le6og2tj04yo7weitho4evm",
+  "type": "sellers_scarce",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "TEDDIES: many buyers, very few sellers",
+   "pt": "TEDDIES: muitos compram, quase ninguém vende"
+  },
+  "body": {
+   "en": "For TEDDIES, 1,987 wallets bought in 6 h, while 28 wallets sold, with 6,692 sell transactions. Selling is concentrated in a handful of wallets.",
+   "pt": "Para TEDDIES, 1,987 carteiras compraram em 6 h, enquanto 28 carteiras venderam, com 6,692 transações de venda. As vendas estão concentradas em poucas carteiras."
+  },
+  "narrator": "AI (openai-fast), checked against the facts",
+  "facts": [
+   {
+    "en": "Wallets that bought in 6 h",
+    "pt": "Carteiras que compraram em 6 h",
+    "value": "1,987",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/2jWc4xz9YVqB6hv4YUsVrRWar9vryknRnuDGrWFrudzU"
+    }
+   },
+   {
+    "en": "Wallets that sold in 6 h",
+    "pt": "Carteiras que venderam em 6 h",
+    "value": "28",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/2jWc4xz9YVqB6hv4YUsVrRWar9vryknRnuDGrWFrudzU"
+    }
+   },
+   {
+    "en": "Sell transactions in 6 h",
+    "pt": "Transações de venda em 6 h",
+    "value": "6,692",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/2jWc4xz9YVqB6hv4YUsVrRWar9vryknRnuDGrWFrudzU"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · TEDDIES: many buyers, very few sellers\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxl9a1pf-teddies-sellersscarce",
+    "pt": "🛡️ SolSentry · TEDDIES: muitos compram, quase ninguém vende\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxl9a1pf-teddies-sellersscarce"
+   },
+   "telegram": {
+    "en": "*SolSentry · TEDDIES: many buyers, very few sellers*\nFor TEDDIES, 1,987 wallets bought in 6 h, while 28 wallets sold, with 6,692 sell transactions. Selling is concentrated in a handful of wallets.\n\n• Wallets that bought in 6 h: 1,987 — https://www.geckoterminal.com/solana/pools/2jWc4xz9YVqB6hv4YUsVrRWar9vryknRnuDGrWFrudzU\n• Wallets that sold in 6 h: 28 — https://www.geckoterminal.com/solana/pools/2jWc4xz9YVqB6hv4YUsVrRWar9vryknRnuDGrWFrudzU\n• Sell transactions in 6 h: 6,692 — https://www.geckoterminal.com/solana/pools/2jWc4xz9YVqB6hv4YUsVrRWar9vryknRnuDGrWFrudzU\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · TEDDIES: muitos compram, quase ninguém vende*\nPara TEDDIES, 1,987 carteiras compraram em 6 h, enquanto 28 carteiras venderam, com 6,692 transações de venda. As vendas estão concentradas em poucas carteiras.\n\n• Carteiras que compraram em 6 h: 1,987 — https://www.geckoterminal.com/solana/pools/2jWc4xz9YVqB6hv4YUsVrRWar9vryknRnuDGrWFrudzU\n• Carteiras que venderam em 6 h: 28 — https://www.geckoterminal.com/solana/pools/2jWc4xz9YVqB6hv4YUsVrRWar9vryknRnuDGrWFrudzU\n• Transações de venda em 6 h: 6,692 — https://www.geckoterminal.com/solana/pools/2jWc4xz9YVqB6hv4YUsVrRWar9vryknRnuDGrWFrudzU\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
   "id": "a-mxjwnqtb-babydoge-marketsilent",
   "t": 1797049140095,
   "mint": "6NK755YJmw5AKf7ymr1NmD9JpvxqpoVaNJRoUQfacuUF",
