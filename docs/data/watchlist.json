@@ -55,13 +55,6 @@
    "addedAt": 1796322846388
   },
   {
-   "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
-   "kind": "user",
-   "source": "issue #1",
-   "addedAt": 1796324679914,
-   "expiresAt": 1797188679914
-  },
-  {
    "mint": "AkCACaiHxhgNS8B14KkduU59EC732T6mLBhJ8zagE8QP",
    "kind": "scout",
    "source": "scout: PumpSwap graduate",
