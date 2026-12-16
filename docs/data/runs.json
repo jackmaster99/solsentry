@@ -1,5 +1,42 @@
 [
  {
+  "t": 1797452451805,
+  "trigger": "schedule",
+  "ms": 12110,
+  "tokens": 15,
+  "wallets": 0,
+  "coingeckoCalls": 32,
+  "coingeckoErrors": 0,
+  "rpcCalls": 2,
+  "rpcErrors": 0,
+  "opened": [
+   "a-mxqks44d-teneo-liquiditypulled",
+   "a-mxqks44d-teneo-liquiditypulled",
+   "a-mxqks44d-freefall-liquiditypulled",
+   "a-mxqks44d-freefall-concentrationup",
+   "a-mxqks44d-bitballs-liquiditypulled",
+   "a-mxqks44d-bitballs-concentrationup",
+   "a-mxqks44d-vader-liquiditypulled",
+   "a-mxqks44d-vader-concentrationup",
+   "a-mxqks44d-folio-liquiditypulled",
+   "a-mxqks44d-folio-concentrationup"
+  ],
+  "resolved": [
+   "a-mxpo1wlx-teneo-sellersscarce",
+   "a-mxpo1wlx-teneo-sellersscarce",
+   "a-mxpo1wlx-freefall-sellersscarce",
+   "a-mxpo1wlx-vader-crash"
+  ],
+  "llm": {
+   "used": 0,
+   "rejected": 0,
+   "failed": 8,
+   "model": "openai-fast",
+   "lastError": "HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 reply every 45 seconds per network. Retry after 42s, or get unlimited replies with a Pollinations API key at"
+  },
+  "errors": []
+ },
+ {
   "t": 1797397481301,
   "trigger": "schedule",
   "ms": 9985,
