@@ -1,5 +1,28 @@
 [
  {
+  "t": 1797477542372,
+  "trigger": "schedule",
+  "ms": 8616,
+  "tokens": 15,
+  "wallets": 0,
+  "coingeckoCalls": 32,
+  "coingeckoErrors": 0,
+  "rpcCalls": 2,
+  "rpcErrors": 0,
+  "opened": [
+   "a-mxqzpw4k-pyusd-supplyminted"
+  ],
+  "resolved": [],
+  "llm": {
+   "used": 0,
+   "rejected": 0,
+   "failed": 1,
+   "model": "openai-fast",
+   "lastError": "HTTP 400: {\"success\":false,\"error\":{\"message\":\"Invalid model or alias: \\\"openai/gpt-6-luna:classic\\\". Must be a valid model name or alias.\",\"code\":\"BAD_REQUEST\",\"timestamp\":\"2026-12-17T03:19:10.229Z\"},\"status\":"
+  },
+  "errors": []
+ },
+ {
   "t": 1797452451805,
   "trigger": "schedule",
   "ms": 12110,
