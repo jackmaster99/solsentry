@@ -1,5 +1,164 @@
 [
  {
+  "id": "a-mxrtkkac-freefall-marketsilent",
+  "t": 1797527682228,
+  "mint": "12e7665M9zqPMxito4ekpEam7tvVeLZqHNRuMtjk82j8",
+  "symbol": "Freefall",
+  "name": "Freefall",
+  "image": "https://assets.geckoterminal.com/jcyhlpcdf8dkjhhzvbvpe4ht03jg",
+  "type": "market_silent",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "Freefall: the market went silent",
+   "pt": "Freefall: o mercado ficou em silêncio"
+  },
+  "body": {
+   "en": "It had 12,307 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.",
+   "pt": "Tinha 12,307 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Trades in 24 h when watching started",
+    "pt": "Negociações em 24 h no início",
+    "value": "12,307",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/Gw3KkXGcJCmtztuU74KFijmnrP9tbrFgAyoiyRLXSGP9"
+    }
+   },
+   {
+    "en": "Trades in the last 24 h",
+    "pt": "Negociações nas últimas 24 h",
+    "value": "0",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/Gw3KkXGcJCmtztuU74KFijmnrP9tbrFgAyoiyRLXSGP9"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · Freefall: the market went silent\n\nIt had 12,307 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxrtkkac-freefall-marketsilent",
+    "pt": "🛡️ SolSentry · Freefall: o mercado ficou em silêncio\n\nTinha 12,307 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxrtkkac-freefall-marketsilent"
+   },
+   "telegram": {
+    "en": "*SolSentry · Freefall: the market went silent*\nIt had 12,307 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\n• Trades in 24 h when watching started: 12,307 — https://www.geckoterminal.com/solana/pools/Gw3KkXGcJCmtztuU74KFijmnrP9tbrFgAyoiyRLXSGP9\n• Trades in the last 24 h: 0 — https://www.geckoterminal.com/solana/pools/Gw3KkXGcJCmtztuU74KFijmnrP9tbrFgAyoiyRLXSGP9\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · Freefall: o mercado ficou em silêncio*\nTinha 12,307 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\n• Negociações em 24 h no início: 12,307 — https://www.geckoterminal.com/solana/pools/Gw3KkXGcJCmtztuU74KFijmnrP9tbrFgAyoiyRLXSGP9\n• Negociações nas últimas 24 h: 0 — https://www.geckoterminal.com/solana/pools/Gw3KkXGcJCmtztuU74KFijmnrP9tbrFgAyoiyRLXSGP9\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-mxrtkkac-teneo-marketsilent",
+  "t": 1797527682228,
+  "mint": "3EBjbDhAVztZU4cRMb45ESRVYk46UswtdSjrdEAp9C5W",
+  "symbol": "TENEO",
+  "name": "Teneo Protocol",
+  "image": "https://assets.geckoterminal.com/l5kozjumuznhl8wanmlz17np2iky",
+  "type": "market_silent",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "TENEO: the market went silent",
+   "pt": "TENEO: o mercado ficou em silêncio"
+  },
+  "body": {
+   "en": "It had 15,537 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.",
+   "pt": "Tinha 15,537 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Trades in 24 h when watching started",
+    "pt": "Negociações em 24 h no início",
+    "value": "15,537",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/4PNhz3EfrGbrRssyDaRye7WsSddHp4JcAn5dekyAbWnk"
+    }
+   },
+   {
+    "en": "Trades in the last 24 h",
+    "pt": "Negociações nas últimas 24 h",
+    "value": "0",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/4PNhz3EfrGbrRssyDaRye7WsSddHp4JcAn5dekyAbWnk"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · TENEO: the market went silent\n\nIt had 15,537 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxrtkkac-teneo-marketsilent",
+    "pt": "🛡️ SolSentry · TENEO: o mercado ficou em silêncio\n\nTinha 15,537 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxrtkkac-teneo-marketsilent"
+   },
+   "telegram": {
+    "en": "*SolSentry · TENEO: the market went silent*\nIt had 15,537 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\n• Trades in 24 h when watching started: 15,537 — https://www.geckoterminal.com/solana/pools/4PNhz3EfrGbrRssyDaRye7WsSddHp4JcAn5dekyAbWnk\n• Trades in the last 24 h: 0 — https://www.geckoterminal.com/solana/pools/4PNhz3EfrGbrRssyDaRye7WsSddHp4JcAn5dekyAbWnk\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · TENEO: o mercado ficou em silêncio*\nTinha 15,537 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\n• Negociações em 24 h no início: 15,537 — https://www.geckoterminal.com/solana/pools/4PNhz3EfrGbrRssyDaRye7WsSddHp4JcAn5dekyAbWnk\n• Negociações nas últimas 24 h: 0 — https://www.geckoterminal.com/solana/pools/4PNhz3EfrGbrRssyDaRye7WsSddHp4JcAn5dekyAbWnk\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-mxrtkkac-teneo-marketsilent",
+  "t": 1797527682228,
+  "mint": "9gfWp8yyJBm3RXRFcVn6JsJRA5JAvdNnUyq3prnQt7Lz",
+  "symbol": "TENEO",
+  "name": "Teneo Protocol",
+  "image": "https://assets.geckoterminal.com/h7ou45dv619pb0oav8fpqyvk0jhp",
+  "type": "market_silent",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "TENEO: the market went silent",
+   "pt": "TENEO: o mercado ficou em silêncio"
+  },
+  "body": {
+   "en": "It had 19,344 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.",
+   "pt": "Tinha 19,344 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Trades in 24 h when watching started",
+    "pt": "Negociações em 24 h no início",
+    "value": "19,344",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/6WbJqGLqiebCjMJfCptcEZvCrNMxmVgd2FxKuJJw2btv"
+    }
+   },
+   {
+    "en": "Trades in the last 24 h",
+    "pt": "Negociações nas últimas 24 h",
+    "value": "0",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/6WbJqGLqiebCjMJfCptcEZvCrNMxmVgd2FxKuJJw2btv"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · TENEO: the market went silent\n\nIt had 19,344 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxrtkkac-teneo-marketsilent",
+    "pt": "🛡️ SolSentry · TENEO: o mercado ficou em silêncio\n\nTinha 19,344 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxrtkkac-teneo-marketsilent"
+   },
+   "telegram": {
+    "en": "*SolSentry · TENEO: the market went silent*\nIt had 19,344 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\n• Trades in 24 h when watching started: 19,344 — https://www.geckoterminal.com/solana/pools/6WbJqGLqiebCjMJfCptcEZvCrNMxmVgd2FxKuJJw2btv\n• Trades in the last 24 h: 0 — https://www.geckoterminal.com/solana/pools/6WbJqGLqiebCjMJfCptcEZvCrNMxmVgd2FxKuJJw2btv\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · TENEO: o mercado ficou em silêncio*\nTinha 19,344 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\n• Negociações em 24 h no início: 19,344 — https://www.geckoterminal.com/solana/pools/6WbJqGLqiebCjMJfCptcEZvCrNMxmVgd2FxKuJJw2btv\n• Negociações nas últimas 24 h: 0 — https://www.geckoterminal.com/solana/pools/6WbJqGLqiebCjMJfCptcEZvCrNMxmVgd2FxKuJJw2btv\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
   "id": "a-mxqzpw4k-pyusd-supplyminted",
   "t": 1797477542372,
   "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
@@ -124,7 +283,7 @@
   "image": "https://assets.geckoterminal.com/lwhvjhbexyj0n9qhmoj6m0brnq5x",
   "type": "liquidity_pulled",
   "severity": "high",
-  "status": "open",
+  "status": "resolved",
   "wallet": null,
   "headline": {
    "en": "FOLIO: liquidity pulled from the exit pool",
@@ -186,7 +345,8 @@
     "en": "*SolSentry · FOLIO: liquidity pulled from the exit pool*\nThe pool you would sell into went from $26,815 to $0.00166 (100% down). With less money in the pool, selling now costs more, or may not be possible.\n\n• Exit pool liquidity at the previous patrol: $26,815 — https://www.geckoterminal.com/solana/pools/2PmSvCENjzuz59GWtranYdfwW91Geu8qrfTmGWic1W4s\n• Exit pool liquidity now: $0.00166 — https://www.geckoterminal.com/solana/pools/2PmSvCENjzuz59GWtranYdfwW91Geu8qrfTmGWic1W4s\n• Drop: 100% — https://www.geckoterminal.com/solana/pools/2PmSvCENjzuz59GWtranYdfwW91Geu8qrfTmGWic1W4s\n• Pool: FOLIO / SOL — https://www.geckoterminal.com/solana/pools/2PmSvCENjzuz59GWtranYdfwW91Geu8qrfTmGWic1W4s\n\nData by CoinGecko API and Solana RPC",
     "pt": "*SolSentry · FOLIO: liquidez retirada do pool de saída*\nO pool onde você venderia caiu de $26,815 para $0.00166 (queda de 100%). Com menos dinheiro no pool, vender agora custa mais caro, ou pode nem ser possível.\n\n• Liquidez do pool de saída na ronda anterior: $26,815 — https://www.geckoterminal.com/solana/pools/2PmSvCENjzuz59GWtranYdfwW91Geu8qrfTmGWic1W4s\n• Liquidez do pool de saída agora: $0.00166 — https://www.geckoterminal.com/solana/pools/2PmSvCENjzuz59GWtranYdfwW91Geu8qrfTmGWic1W4s\n• Queda: 100% — https://www.geckoterminal.com/solana/pools/2PmSvCENjzuz59GWtranYdfwW91Geu8qrfTmGWic1W4s\n• Pool: FOLIO / SOL — https://www.geckoterminal.com/solana/pools/2PmSvCENjzuz59GWtranYdfwW91Geu8qrfTmGWic1W4s\n\nDados da CoinGecko API e da rede Solana"
    }
-  }
+  },
+  "resolvedAt": 1797527682228
  },
  {
   "id": "a-mxqks44d-vader-concentrationup",
