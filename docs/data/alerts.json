@@ -1,5 +1,131 @@
 [
  {
+  "id": "a-mxtse3kk-usdc-supplyminted",
+  "t": 1797646633364,
+  "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "symbol": "USDC",
+  "name": "USD Coin",
+  "image": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+  "type": "supply_minted",
+  "severity": "high",
+  "status": "event",
+  "wallet": null,
+  "headline": {
+   "en": "USDC: new tokens were created",
+   "pt": "USDC: tokens novos foram criados"
+  },
+  "body": {
+   "en": "Supply went from 7,773,048,741 to 8,219,730,096 between two patrols (5.75% more). New supply dilutes what you hold.",
+   "pt": "A oferta foi de 7,773,048,741 para 8,219,730,096 entre duas rondas (5.75% a mais). Oferta nova dilui o que você tem."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Supply at the previous patrol",
+    "pt": "Oferta na ronda anterior",
+    "value": "7,773,048,741",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+   },
+   {
+    "en": "Supply now",
+    "pt": "Oferta agora",
+    "value": "8,219,730,096",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+   },
+   {
+    "en": "New tokens created",
+    "pt": "Tokens novos criados",
+    "value": "5.75%",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · USDC: new tokens were created\n\nSupply went from 7,773,048,741 to 8,219,730,096 between two patrols (5.75% more). New supply dilutes what you hold.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxtse3kk-usdc-supplyminted",
+    "pt": "🛡️ SolSentry · USDC: tokens novos foram criados\n\nA oferta foi de 7,773,048,741 para 8,219,730,096 entre duas rondas (5.75% a mais). Oferta nova dilui o que você tem.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxtse3kk-usdc-supplyminted"
+   },
+   "telegram": {
+    "en": "*SolSentry · USDC: new tokens were created*\nSupply went from 7,773,048,741 to 8,219,730,096 between two patrols (5.75% more). New supply dilutes what you hold.\n\n• Supply at the previous patrol: 7,773,048,741 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• Supply now: 8,219,730,096 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• New tokens created: 5.75% — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · USDC: tokens novos foram criados*\nA oferta foi de 7,773,048,741 para 8,219,730,096 entre duas rondas (5.75% a mais). Oferta nova dilui o que você tem.\n\n• Oferta na ronda anterior: 7,773,048,741 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• Oferta agora: 8,219,730,096 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• Tokens novos criados: 5.75% — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-mxtse3kk-pyusd-supplyminted",
+  "t": 1797646633364,
+  "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+  "symbol": "PYUSD",
+  "name": "PayPal USD",
+  "image": "https://coin-images.coingecko.com/coins/images/31212/large/PYUSD_Token_Logo_2x.png?1765987788",
+  "type": "supply_minted",
+  "severity": "high",
+  "status": "event",
+  "wallet": null,
+  "headline": {
+   "en": "PYUSD: new tokens were created",
+   "pt": "PYUSD: tokens novos foram criados"
+  },
+  "body": {
+   "en": "Supply went from 656,673,179 to 701,704,104 between two patrols (6.86% more). New supply dilutes what you hold.",
+   "pt": "A oferta foi de 656,673,179 para 701,704,104 entre duas rondas (6.86% a mais). Oferta nova dilui o que você tem."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Supply at the previous patrol",
+    "pt": "Oferta na ronda anterior",
+    "value": "656,673,179",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo"
+    }
+   },
+   {
+    "en": "Supply now",
+    "pt": "Oferta agora",
+    "value": "701,704,104",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo"
+    }
+   },
+   {
+    "en": "New tokens created",
+    "pt": "Tokens novos criados",
+    "value": "6.86%",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · PYUSD: new tokens were created\n\nSupply went from 656,673,179 to 701,704,104 between two patrols (6.86% more). New supply dilutes what you hold.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxtse3kk-pyusd-supplyminted",
+    "pt": "🛡️ SolSentry · PYUSD: tokens novos foram criados\n\nA oferta foi de 656,673,179 para 701,704,104 entre duas rondas (6.86% a mais). Oferta nova dilui o que você tem.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxtse3kk-pyusd-supplyminted"
+   },
+   "telegram": {
+    "en": "*SolSentry · PYUSD: new tokens were created*\nSupply went from 656,673,179 to 701,704,104 between two patrols (6.86% more). New supply dilutes what you hold.\n\n• Supply at the previous patrol: 656,673,179 — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n• Supply now: 701,704,104 — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n• New tokens created: 6.86% — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · PYUSD: tokens novos foram criados*\nA oferta foi de 656,673,179 para 701,704,104 entre duas rondas (6.86% a mais). Oferta nova dilui o que você tem.\n\n• Oferta na ronda anterior: 656,673,179 — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n• Oferta agora: 701,704,104 — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n• Tokens novos criados: 6.86% — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
   "id": "a-mxsdcl99-usdc-supplyminted",
   "t": 1797560902557,
   "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",

@@ -4,10 +4,10 @@
    "mainPool": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
    "mainPoolName": "JUP / SOL",
    "mainPoolDex": "meteora",
-   "mainPoolAt": 1797612598801,
+   "mainPoolAt": 1797646633364,
    "info": {
     "gtScore": 89.6103896103896,
-    "holders": 824143,
+    "holders": 824157,
     "top10Pct": 64.7354,
     "devHoldingPct": 0,
     "honeypot": "unknown",
@@ -15,7 +15,7 @@
      "Perpetuals Platforms"
     ]
    },
-   "infoAt": 1797612598801,
+   "infoAt": 1797646633364,
    "base": {
     "t": 1796322874951,
     "name": "Jupiter",
@@ -85,49 +85,49 @@
    "peakLiq": 1553194.4028,
    "peakPool": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
    "prev": {
-    "t": 1797612598801,
+    "t": 1797646633364,
     "name": "Jupiter",
     "symbol": "JUP",
     "image": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
     "coingeckoId": "jupiter-exchange-solana",
-    "priceUsd": 0.2000284206,
-    "fdvUsd": 1372492070.8931,
-    "totalReserveUsd": 2920515.5177776664,
+    "priceUsd": 0.2054263793,
+    "fdvUsd": 1409530085.5894,
+    "totalReserveUsd": 3035879.6323449234,
     "pool": {
      "address": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
      "name": "JUP / SOL",
      "base": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
-     "reserveUsd": 1352171.0813,
-     "basePriceUsd": 0.20002842055723027,
-     "quotePriceUsd": 56.885351119943266,
+     "reserveUsd": 1407779.9147,
+     "basePriceUsd": 0.205426379311912,
+     "quotePriceUsd": 59.83354189944446,
      "h1": {
-      "buys": 4,
-      "sells": 4,
-      "sellers": 4,
-      "buyers": 3
+      "buys": 15,
+      "sells": 23,
+      "sellers": 9,
+      "buyers": 10
      },
      "h6": {
-      "buys": 77,
-      "sells": 76,
-      "sellers": 32,
-      "buyers": 17
+      "buys": 54,
+      "sells": 62,
+      "sellers": 25,
+      "buyers": 21
      },
      "h24": {
-      "buys": 416,
-      "sells": 299,
-      "sellers": 72,
-      "buyers": 65
+      "buys": 506,
+      "sells": 545,
+      "sellers": 129,
+      "buyers": 135
      },
-     "change1h": 1.756,
-     "change24h": -0.985,
-     "vol24": 580346.292461025,
+     "change1h": 1.061,
+     "change24h": 5.395,
+     "vol24": 788192.218375072,
      "side": "base",
-     "priceUsd": 0.20002842055723027,
+     "priceUsd": 0.205426379311912,
      "dex": "meteora"
     },
     "info": {
      "gtScore": 89.6103896103896,
-     "holders": 824143,
+     "holders": 824157,
      "top10Pct": 64.7354,
      "devHoldingPct": 0,
      "honeypot": "unknown",
@@ -135,12 +135,12 @@
       "Perpetuals Platforms"
      ]
     },
-    "infoAt": 1797612598801,
+    "infoAt": 1797646633364,
     "mint": {
      "program": "spl-token",
      "mintAuthority": null,
      "freezeAuthority": null,
-     "supply": 6861485318.256096,
+     "supply": 6861485318.05266,
      "decimals": 6,
      "feeBps": 0,
      "pendingFee": null,
@@ -290,6 +290,11 @@
      "t": 1797612598801,
      "liq": 1352171.0813,
      "p": 0.2000284206
+    },
+    {
+     "t": 1797646633364,
+     "liq": 1407779.9147,
+     "p": 0.2054263793
     }
    ]
   },
@@ -297,11 +302,11 @@
    "mainPool": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
    "mainPoolName": "Bonk / SOL",
    "mainPoolDex": "orca",
-   "mainPoolAt": 1797612598801,
+   "mainPoolAt": 1797646633364,
    "info": {
-    "gtScore": 78.70129870129871,
-    "holders": 1014478,
-    "top10Pct": 40.5996,
+    "gtScore": 75.58441558441558,
+    "holders": 1014576,
+    "top10Pct": 40.5789,
     "devHoldingPct": 0,
     "honeypot": "unknown",
     "categories": [
@@ -309,7 +314,7 @@
      "Charms Character"
     ]
    },
-   "infoAt": 1797612598801,
+   "infoAt": 1797646633364,
    "base": {
     "t": 1796322874951,
     "name": "Bonk",
@@ -377,53 +382,53 @@
     "epoch": 1104
    },
    "baseAt": 1796322874951,
-   "peakLiq": 211444.464,
+   "peakLiq": 216471.9202,
    "peakPool": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
    "prev": {
-    "t": 1797612598801,
+    "t": 1797646633364,
     "name": "Bonk",
     "symbol": "Bonk",
     "image": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
     "coingeckoId": "bonk",
-    "priceUsd": 0.000001949917935,
-    "fdvUsd": 171581568.336711,
-    "totalReserveUsd": 1261702.4321427506,
+    "priceUsd": 0.000002019530964,
+    "fdvUsd": 177707114.583436,
+    "totalReserveUsd": 1267687.389550789,
     "pool": {
      "address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
      "name": "Bonk / SOL",
      "base": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
-     "reserveUsd": 204748.4258,
-     "basePriceUsd": 0.000001949917935254543,
-     "quotePriceUsd": 57.13663047024158,
+     "reserveUsd": 216471.9202,
+     "basePriceUsd": 0.0000020195309637501414,
+     "quotePriceUsd": 59.78742981584907,
      "h1": {
-      "buys": 181,
-      "sells": 327,
-      "sellers": 159,
-      "buyers": 74
+      "buys": 265,
+      "sells": 453,
+      "sellers": 205,
+      "buyers": 124
      },
      "h6": {
-      "buys": 1375,
-      "sells": 1088,
-      "sellers": 396,
-      "buyers": 446
+      "buys": 3507,
+      "sells": 3619,
+      "sellers": 1618,
+      "buyers": 1446
      },
      "h24": {
-      "buys": 20562,
-      "sells": 19357,
-      "sellers": 6026,
-      "buyers": 5867
+      "buys": 7706,
+      "sells": 7814,
+      "sellers": 2797,
+      "buyers": 2526
      },
-     "change1h": 1.405,
-     "change24h": 0.596,
-     "vol24": 1404021.76567007,
+     "change1h": 1.011,
+     "change24h": 4.529,
+     "vol24": 412124.553899998,
      "side": "base",
-     "priceUsd": 0.000001949917935254543,
+     "priceUsd": 0.0000020195309637501414,
      "dex": "orca"
     },
     "info": {
-     "gtScore": 78.70129870129871,
-     "holders": 1014478,
-     "top10Pct": 40.5996,
+     "gtScore": 75.58441558441558,
+     "holders": 1014576,
+     "top10Pct": 40.5789,
      "devHoldingPct": 0,
      "honeypot": "unknown",
      "categories": [
@@ -431,12 +436,12 @@
       "Charms Character"
      ]
     },
-    "infoAt": 1797612598801,
+    "infoAt": 1797646633364,
     "mint": {
      "program": "spl-token",
      "mintAuthority": null,
      "freezeAuthority": null,
-     "supply": 87994251052557.61,
+     "supply": 87994251028191.88,
      "decimals": 5,
      "feeBps": 0,
      "pendingFee": null,
@@ -586,6 +591,11 @@
      "t": 1797612598801,
      "liq": 204748.4258,
      "p": 0.000001949917935
+    },
+    {
+     "t": 1797646633364,
+     "liq": 216471.9202,
+     "p": 0.000002019530964
     }
    ],
    "mainPoolChangedAt": 1797130802211
@@ -594,11 +604,11 @@
    "mainPool": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
    "mainPoolName": "$WIF / SOL",
    "mainPoolDex": "raydium",
-   "mainPoolAt": 1797612598801,
+   "mainPoolAt": 1797646633364,
    "info": {
     "gtScore": 84.00000000000001,
-    "holders": 264915,
-    "top10Pct": 45.5831,
+    "holders": 264933,
+    "top10Pct": 45.09,
     "devHoldingPct": 0,
     "honeypot": "unknown",
     "categories": [
@@ -607,7 +617,7 @@
      "Animal"
     ]
    },
-   "infoAt": 1797612598801,
+   "infoAt": 1797646633364,
    "base": {
     "t": 1796322874951,
     "name": "dogwifhat",
@@ -679,50 +689,50 @@
    "peakLiq": 2597523.4405491287,
    "peakPool": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
    "prev": {
-    "t": 1797612598801,
+    "t": 1797646633364,
     "name": "dogwifhat",
     "symbol": "$WIF",
     "image": "https://coin-images.coingecko.com/coins/images/33566/large/dogwifhat.jpg?1702499428",
     "coingeckoId": "dogwifcoin",
-    "priceUsd": 0.1139721618,
-    "fdvUsd": 113839521.548219,
-    "totalReserveUsd": 2313669.227727533,
+    "priceUsd": 0.1213736652,
+    "fdvUsd": 121232411.048685,
+    "totalReserveUsd": 2407711.3662845283,
     "pool": {
      "address": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
      "name": "$WIF / SOL",
      "base": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
-     "reserveUsd": 2313669.227727533,
-     "basePriceUsd": 0.11397216181524385,
-     "quotePriceUsd": 57.13569445820246,
+     "reserveUsd": 2407711.3662845283,
+     "basePriceUsd": 0.12137366522686392,
+     "quotePriceUsd": 59.73801256412866,
      "h1": {
-      "buys": 16,
-      "sells": 82,
-      "sellers": 4,
-      "buyers": 4
+      "buys": 146,
+      "sells": 28,
+      "sellers": 9,
+      "buyers": 13
      },
      "h6": {
-      "buys": 160,
-      "sells": 313,
-      "sellers": 15,
-      "buyers": 12
+      "buys": 372,
+      "sells": 237,
+      "sellers": 34,
+      "buyers": 29
      },
      "h24": {
-      "buys": 1075,
-      "sells": 1127,
-      "sellers": 90,
-      "buyers": 56
+      "buys": 1010,
+      "sells": 955,
+      "sellers": 67,
+      "buyers": 57
      },
-     "change1h": 0.963,
-     "change24h": -0.35,
-     "vol24": 327448.792201134,
+     "change1h": 3.139,
+     "change24h": 6.552,
+     "vol24": 252418.218368386,
      "side": "base",
-     "priceUsd": 0.11397216181524385,
+     "priceUsd": 0.12137366522686392,
      "dex": "raydium"
     },
     "info": {
      "gtScore": 84.00000000000001,
-     "holders": 264915,
-     "top10Pct": 45.5831,
+     "holders": 264933,
+     "top10Pct": 45.09,
      "devHoldingPct": 0,
      "honeypot": "unknown",
      "categories": [
@@ -731,12 +741,12 @@
       "Animal"
      ]
     },
-    "infoAt": 1797612598801,
+    "infoAt": 1797646633364,
     "mint": {
      "program": "spl-token",
      "mintAuthority": null,
      "freezeAuthority": null,
-     "supply": 998836204.185325,
+     "supply": 998836204.065232,
      "decimals": 6,
      "feeBps": 0,
      "pendingFee": null,
@@ -886,6 +896,11 @@
      "t": 1797612598801,
      "liq": 2313669.227727533,
      "p": 0.1139721618
+    },
+    {
+     "t": 1797646633364,
+     "liq": 2407711.3662845283,
+     "p": 0.1213736652
     }
    ]
   },
@@ -893,11 +908,11 @@
    "mainPool": "FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo",
    "mainPoolName": "POPCAT / SOL",
    "mainPoolDex": "raydium",
-   "mainPoolAt": 1797612598801,
+   "mainPoolAt": 1797646633364,
    "info": {
     "gtScore": 86.5974025974026,
-    "holders": 137011,
-    "top10Pct": 44.3073,
+    "holders": 137025,
+    "top10Pct": 43.9803,
     "devHoldingPct": 0,
     "honeypot": "unknown",
     "categories": [
@@ -906,7 +921,7 @@
      "Murad Picks"
     ]
    },
-   "infoAt": 1797612598801,
+   "infoAt": 1797646633364,
    "base": {
     "t": 1796322874951,
     "name": "POPCAT",
@@ -978,50 +993,50 @@
    "peakLiq": 2248509.5497,
    "peakPool": "FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo",
    "prev": {
-    "t": 1797612598801,
+    "t": 1797646633364,
     "name": "POPCAT",
     "symbol": "POPCAT",
     "image": "https://coin-images.coingecko.com/coins/images/33760/large/image.jpg?1702964227",
     "coingeckoId": "popcat",
-    "priceUsd": 0.02420905833,
-    "fdvUsd": 23723176.1571513,
-    "totalReserveUsd": 4032081.1447152994,
+    "priceUsd": 0.02514095728,
+    "fdvUsd": 24636371.6492784,
+    "totalReserveUsd": 4076473.9112952035,
     "pool": {
      "address": "FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo",
      "name": "POPCAT / SOL",
      "base": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
-     "reserveUsd": 1941997.0753,
-     "basePriceUsd": 0.024209058326432355,
-     "quotePriceUsd": 57.136726173288736,
+     "reserveUsd": 2019287.809,
+     "basePriceUsd": 0.025140957277764938,
+     "quotePriceUsd": 59.783178504182665,
      "h1": {
-      "buys": 52,
-      "sells": 67,
-      "sellers": 18,
-      "buyers": 24
+      "buys": 14,
+      "sells": 40,
+      "sellers": 16,
+      "buyers": 9
      },
      "h6": {
-      "buys": 177,
-      "sells": 333,
-      "sellers": 35,
-      "buyers": 49
+      "buys": 149,
+      "sells": 196,
+      "sellers": 55,
+      "buyers": 37
      },
      "h24": {
-      "buys": 759,
-      "sells": 712,
-      "sellers": 99,
-      "buyers": 110
+      "buys": 605,
+      "sells": 818,
+      "sellers": 122,
+      "buyers": 92
      },
-     "change1h": 1.614,
-     "change24h": -0.742,
-     "vol24": 133333.06038906,
+     "change1h": -0.215,
+     "change24h": 4.682,
+     "vol24": 144283.747588727,
      "side": "base",
-     "priceUsd": 0.024209058326432355,
+     "priceUsd": 0.025140957277764938,
      "dex": "raydium"
     },
     "info": {
      "gtScore": 86.5974025974026,
-     "holders": 137011,
-     "top10Pct": 44.3073,
+     "holders": 137025,
+     "top10Pct": 43.9803,
      "devHoldingPct": 0,
      "honeypot": "unknown",
      "categories": [
@@ -1030,12 +1045,12 @@
       "Murad Picks"
      ]
     },
-    "infoAt": 1797612598801,
+    "infoAt": 1797646633364,
     "mint": {
      "program": "spl-token",
      "mintAuthority": null,
      "freezeAuthority": null,
-     "supply": 979929736.8514272,
+     "supply": 979929736.8468639,
      "decimals": 9,
      "feeBps": 0,
      "pendingFee": null,
@@ -1185,6 +1200,11 @@
      "t": 1797612598801,
      "liq": 1941997.0753,
      "p": 0.02420905833
+    },
+    {
+     "t": 1797646633364,
+     "liq": 2019287.809,
+     "p": 0.02514095728
     }
    ]
   },
@@ -1192,11 +1212,11 @@
    "mainPool": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
    "mainPoolName": "TRUMP / USDC",
    "mainPoolDex": "meteora",
-   "mainPoolAt": 1797612598801,
+   "mainPoolAt": 1797646633364,
    "info": {
-    "gtScore": 87.01298701298701,
-    "holders": 693696,
-    "top10Pct": 87.8093,
+    "gtScore": 86.9150974025974,
+    "holders": 693670,
+    "top10Pct": 87.8294,
     "devHoldingPct": 0,
     "honeypot": "unknown",
     "categories": [
@@ -1205,7 +1225,7 @@
      "Charms Character"
     ]
    },
-   "infoAt": 1797612598801,
+   "infoAt": 1797646633364,
    "base": {
     "t": 1796322874951,
     "name": "OFFICIAL TRUMP",
@@ -1277,50 +1297,50 @@
    "peakLiq": 3705369.8528,
    "peakPool": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
    "prev": {
-    "t": 1797612598801,
+    "t": 1797646633364,
     "name": "OFFICIAL TRUMP",
     "symbol": "TRUMP",
     "image": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
     "coingeckoId": "official-trump",
-    "priceUsd": 0.7579172396,
-    "fdvUsd": 757916239.008876,
-    "totalReserveUsd": 4327815.6135559715,
+    "priceUsd": 0.7991834769,
+    "fdvUsd": 799182421.746349,
+    "totalReserveUsd": 4436264.8129144,
     "pool": {
      "address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
      "name": "TRUMP / USDC",
      "base": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
-     "reserveUsd": 3188115.6999,
-     "basePriceUsd": 0.7579172396070992,
-     "quotePriceUsd": 1.001691034866829,
+     "reserveUsd": 3325637.6647,
+     "basePriceUsd": 0.7991834768669502,
+     "quotePriceUsd": 1.0017252258267806,
      "h1": {
-      "buys": 130,
-      "sells": 107,
-      "sellers": 22,
-      "buyers": 30
+      "buys": 175,
+      "sells": 150,
+      "sellers": 43,
+      "buyers": 40
      },
      "h6": {
-      "buys": 485,
-      "sells": 429,
-      "sellers": 45,
-      "buyers": 76
+      "buys": 707,
+      "sells": 629,
+      "sellers": 102,
+      "buyers": 84
      },
      "h24": {
-      "buys": 2262,
-      "sells": 2277,
-      "sellers": 394,
-      "buyers": 381
+      "buys": 1937,
+      "sells": 1752,
+      "sellers": 193,
+      "buyers": 226
      },
-     "change1h": 1.197,
-     "change24h": -5.914,
-     "vol24": 1102244.9216829,
+     "change1h": 1.71,
+     "change24h": 4.158,
+     "vol24": 952751.441784693,
      "side": "base",
-     "priceUsd": 0.7579172396070992,
+     "priceUsd": 0.7991834768669502,
      "dex": "meteora"
     },
     "info": {
-     "gtScore": 87.01298701298701,
-     "holders": 693696,
-     "top10Pct": 87.8093,
+     "gtScore": 86.9150974025974,
+     "holders": 693670,
+     "top10Pct": 87.8294,
      "devHoldingPct": 0,
      "honeypot": "unknown",
      "categories": [
@@ -1329,12 +1349,12 @@
       "Charms Character"
      ]
     },
-    "infoAt": 1797612598801,
+    "infoAt": 1797646633364,
     "mint": {
      "program": "spl-token",
      "mintAuthority": null,
      "freezeAuthority": null,
-     "supply": 999998679.805384,
+     "supply": 999998679.751732,
      "decimals": 6,
      "feeBps": 0,
      "pendingFee": null,
@@ -1484,6 +1504,11 @@
      "t": 1797612598801,
      "liq": 3188115.6999,
      "p": 0.7579172396
+    },
+    {
+     "t": 1797646633364,
+     "liq": 3325637.6647,
+     "p": 0.7991834769
     }
    ]
   },
@@ -1491,16 +1516,16 @@
    "mainPool": "Ebbpz3PWLaQxj2oyK967RgEPbcPypjQCoZ3tpB4fwLsk",
    "mainPoolName": "BERN / SOL",
    "mainPoolDex": "fluxbeam",
-   "mainPoolAt": 1797612598801,
+   "mainPoolAt": 1797646633364,
    "info": {
     "gtScore": 70.9090909090909,
-    "holders": 57931,
-    "top10Pct": 46.1219,
+    "holders": 57929,
+    "top10Pct": 46.1202,
     "devHoldingPct": 0,
     "honeypot": "unknown",
     "categories": []
    },
-   "infoAt": 1797612598801,
+   "infoAt": 1797646633364,
    "base": {
     "t": 1796322874951,
     "name": "BonkEarn",
@@ -1568,60 +1593,60 @@
    "peakLiq": 143241.9758179947,
    "peakPool": "Ebbpz3PWLaQxj2oyK967RgEPbcPypjQCoZ3tpB4fwLsk",
    "prev": {
-    "t": 1797612598801,
+    "t": 1797646633364,
     "name": "BonkEarn",
     "symbol": "BERN",
     "image": "https://coin-images.coingecko.com/coins/images/32946/large/bonkearn.jpeg?1699927347",
     "coingeckoId": "bonkearn",
-    "priceUsd": 0.0006158001588,
-    "fdvUsd": 580596.605003428,
-    "totalReserveUsd": 111370.65872403166,
+    "priceUsd": 0.000647017767,
+    "fdvUsd": 610029.590844325,
+    "totalReserveUsd": 116939.95456885,
     "pool": {
      "address": "Ebbpz3PWLaQxj2oyK967RgEPbcPypjQCoZ3tpB4fwLsk",
      "name": "BERN / SOL",
      "base": "CKfatsPMUf8SkiURsDXs7eK6GWb4Jsd6UDbs7twMCWxo",
-     "reserveUsd": 111370.65872403166,
-     "basePriceUsd": 0.000615800158794768,
-     "quotePriceUsd": 56.81761295922478,
+     "reserveUsd": 116939.95456885,
+     "basePriceUsd": 0.000647017767024733,
+     "quotePriceUsd": 59.6876265329094,
      "h1": {
       "buys": 0,
-      "sells": 6,
+      "sells": 2,
       "sellers": 1,
       "buyers": 0
      },
      "h6": {
-      "buys": 27,
-      "sells": 12,
+      "buys": 0,
+      "sells": 3,
       "sellers": 2,
-      "buyers": 11
+      "buyers": 0
      },
      "h24": {
-      "buys": 28,
-      "sells": 16,
-      "sellers": 5,
-      "buyers": 12
+      "buys": 32,
+      "sells": 22,
+      "sellers": 4,
+      "buyers": 14
      },
-     "change1h": 0.836,
-     "change24h": -2.697,
-     "vol24": 248.9586869595,
+     "change1h": -0.022,
+     "change24h": 7.375,
+     "vol24": 259.0981319167,
      "side": "base",
-     "priceUsd": 0.000615800158794768,
+     "priceUsd": 0.000647017767024733,
      "dex": "fluxbeam"
     },
     "info": {
      "gtScore": 70.9090909090909,
-     "holders": 57931,
-     "top10Pct": 46.1219,
+     "holders": 57929,
+     "top10Pct": 46.1202,
      "devHoldingPct": 0,
      "honeypot": "unknown",
      "categories": []
     },
-    "infoAt": 1797612598801,
+    "infoAt": 1797646633364,
     "mint": {
      "program": "spl-token-2022",
      "mintAuthority": null,
      "freezeAuthority": null,
-     "supply": 942832827.68189,
+     "supply": 942832827.68185,
      "decimals": 5,
      "feeBps": 269,
      "pendingFee": null,
@@ -1771,6 +1796,11 @@
      "t": 1797612598801,
      "liq": 111370.65872403166,
      "p": 0.0006158001588
+    },
+    {
+     "t": 1797646633364,
+     "liq": 116939.95456885,
+     "p": 0.000647017767
     }
    ]
   },
@@ -1778,16 +1808,16 @@
    "mainPool": "9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B",
    "mainPoolName": "PYUSD / USDC",
    "mainPoolDex": "orca",
-   "mainPoolAt": 1797612598801,
+   "mainPoolAt": 1797646633364,
    "info": {
     "gtScore": 79.22077922077922,
-    "holders": 59401,
-    "top10Pct": 85.4882,
+    "holders": 59446,
+    "top10Pct": 83.364,
     "devHoldingPct": null,
     "honeypot": "unknown",
     "categories": []
    },
-   "infoAt": 1797612598801,
+   "infoAt": 1797646633364,
    "base": {
     "t": 1796322874951,
     "name": "PayPal USD",
@@ -1857,60 +1887,60 @@
    "peakLiq": 17978674.7703,
    "peakPool": "9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B",
    "prev": {
-    "t": 1797612598801,
+    "t": 1797646633364,
     "name": "PayPal USD",
     "symbol": "PYUSD",
     "image": "https://coin-images.coingecko.com/coins/images/31212/large/PYUSD_Token_Logo_2x.png?1765987788",
     "coingeckoId": "paypal-usd",
-    "priceUsd": 1.0004359452,
-    "fdvUsd": 654570830.374501,
-    "totalReserveUsd": 17554411.999753077,
+    "priceUsd": 1.0003890071,
+    "fdvUsd": 701977072.197977,
+    "totalReserveUsd": 17105295.619342994,
     "pool": {
      "address": "9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B",
      "name": "PYUSD / USDC",
      "base": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
-     "reserveUsd": 15831197.2889,
-     "basePriceUsd": 1.0004359452382792,
-     "quotePriceUsd": 1.0005199787652455,
+     "reserveUsd": 15818861.0899,
+     "basePriceUsd": 1.0003890070883832,
+     "quotePriceUsd": 1.0004008866410197,
      "h1": {
-      "buys": 32,
-      "sells": 83,
-      "sellers": 40,
-      "buyers": 23
+      "buys": 19,
+      "sells": 35,
+      "sellers": 12,
+      "buyers": 13
      },
      "h6": {
-      "buys": 103,
-      "sells": 300,
-      "sellers": 101,
-      "buyers": 60
+      "buys": 127,
+      "sells": 290,
+      "sellers": 92,
+      "buyers": 101
      },
      "h24": {
-      "buys": 623,
-      "sells": 754,
-      "sellers": 248,
-      "buyers": 297
+      "buys": 489,
+      "sells": 1034,
+      "sellers": 278,
+      "buyers": 242
      },
-     "change1h": 0.205,
-     "change24h": 0.297,
-     "vol24": 2237039.94982139,
+     "change1h": -0.006,
+     "change24h": -0.148,
+     "vol24": 1626387.33657796,
      "side": "base",
-     "priceUsd": 1.0004359452382792,
+     "priceUsd": 1.0003890070883832,
      "dex": "orca"
     },
     "info": {
      "gtScore": 79.22077922077922,
-     "holders": 59401,
-     "top10Pct": 85.4882,
+     "holders": 59446,
+     "top10Pct": 83.364,
      "devHoldingPct": null,
      "honeypot": "unknown",
      "categories": []
     },
-    "infoAt": 1797612598801,
+    "infoAt": 1797646633364,
     "mint": {
      "program": "spl-token-2022",
      "mintAuthority": "DRXA1H9SjZPyPCEeuAWpfwk8GqVW6dZsKFAtdfpFwApX",
      "freezeAuthority": "2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk",
-     "supply": 656673178.506125,
+     "supply": 701704104.327446,
      "decimals": 6,
      "feeBps": 0,
      "pendingFee": null,
@@ -2062,6 +2092,11 @@
      "t": 1797612598801,
      "liq": 15831197.2889,
      "p": 1.0004359452
+    },
+    {
+     "t": 1797646633364,
+     "liq": 15818861.0899,
+     "p": 1.0003890071
     }
    ]
   },
@@ -2069,16 +2104,16 @@
    "mainPool": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
    "mainPoolName": "SOL / USDC",
    "mainPoolDex": "orca",
-   "mainPoolAt": 1797612598801,
+   "mainPoolAt": 1797646633364,
    "info": {
     "gtScore": 79.22077922077922,
-    "holders": 9894711,
-    "top10Pct": 36.998,
+    "holders": 9911296,
+    "top10Pct": 40.622,
     "devHoldingPct": null,
     "honeypot": "unknown",
     "categories": []
    },
-   "infoAt": 1797612598801,
+   "infoAt": 1797646633364,
    "base": {
     "t": 1796322874951,
     "name": "USD Coin",
@@ -2143,63 +2178,63 @@
     "epoch": 1104
    },
    "baseAt": 1796322874951,
-   "peakLiq": 14206190.3079,
+   "peakLiq": 14808891.9541,
    "peakPool": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
    "prev": {
-    "t": 1797612598801,
+    "t": 1797646633364,
     "name": "USD Coin",
     "symbol": "USDC",
     "image": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
     "coingeckoId": "usd-coin",
-    "priceUsd": 1.0016889933,
-    "fdvUsd": 8064847634.4005,
-    "totalReserveUsd": 297203213.2932585,
+    "priceUsd": 0.9984900493,
+    "fdvUsd": 8208990033.23637,
+    "totalReserveUsd": 303909909.7833708,
     "pool": {
      "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
      "name": "SOL / USDC",
      "base": "So11111111111111111111111111111111111111112",
-     "reserveUsd": 14206190.3079,
-     "basePriceUsd": 57.14553049555833,
-     "quotePriceUsd": 1.0010800250565353,
+     "reserveUsd": 14808891.9541,
+     "basePriceUsd": 59.78955200092383,
+     "quotePriceUsd": 1.0010010017716442,
      "h1": {
-      "buys": 3066,
-      "sells": 2192,
-      "buyers": 541,
-      "sellers": 296
+      "buys": 2797,
+      "sells": 2164,
+      "buyers": 562,
+      "sellers": 335
      },
      "h6": {
-      "buys": 13579,
-      "sells": 9070,
-      "buyers": 1891,
-      "sellers": 1028
+      "buys": 13831,
+      "sells": 10670,
+      "buyers": 2042,
+      "sellers": 1554
      },
      "h24": {
-      "buys": 37924,
-      "sells": 32707,
-      "buyers": 5004,
-      "sellers": 4164
+      "buys": 43824,
+      "sells": 33976,
+      "buyers": 5338,
+      "sellers": 3845
      },
      "change1h": null,
      "change24h": null,
-     "vol24": 58776676.193512,
+     "vol24": 73544276.7897609,
      "side": "quote",
-     "priceUsd": 1.0010800250565353,
+     "priceUsd": 1.0010010017716442,
      "dex": "orca"
     },
     "info": {
      "gtScore": 79.22077922077922,
-     "holders": 9894711,
-     "top10Pct": 36.998,
+     "holders": 9911296,
+     "top10Pct": 40.622,
      "devHoldingPct": null,
      "honeypot": "unknown",
      "categories": []
     },
-    "infoAt": 1797612598801,
+    "infoAt": 1797646633364,
     "mint": {
      "program": "spl-token",
      "mintAuthority": "BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG",
      "freezeAuthority": "7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar",
-     "supply": 7773048740.807445,
+     "supply": 8219730095.912673,
      "decimals": 6,
      "feeBps": 0,
      "pendingFee": null,
@@ -2349,6 +2384,11 @@
      "t": 1797612598801,
      "liq": 14206190.3079,
      "p": 1.0016889933
+    },
+    {
+     "t": 1797646633364,
+     "liq": 14808891.9541,
+     "p": 0.9984900493
     }
    ],
    "mainPoolChangedAt": 1797612598801
@@ -2357,16 +2397,16 @@
    "mainPool": "54Vp27uLaw4wNLo5n7r4fcC6zLamoQc28xBARjss4EUJ",
    "mainPoolName": "ANTFUN / USDT",
    "mainPoolDex": "meteora",
-   "mainPoolAt": 1797612598801,
+   "mainPoolAt": 1797646633364,
    "info": {
     "gtScore": 79.22077922077922,
-    "holders": 3006688,
-    "top10Pct": 63.771,
+    "holders": 3008441,
+    "top10Pct": 63.975,
     "devHoldingPct": 0,
     "honeypot": "unknown",
     "categories": []
    },
-   "infoAt": 1797612598801,
+   "infoAt": 1797646633364,
    "base": {
     "t": 1796322874951,
     "name": "USDT",
@@ -2431,63 +2471,63 @@
     "epoch": 1104
    },
    "baseAt": 1796322874951,
-   "peakLiq": 7551240.0292,
+   "peakLiq": 7735364.1494,
    "peakPool": "54Vp27uLaw4wNLo5n7r4fcC6zLamoQc28xBARjss4EUJ",
    "prev": {
-    "t": 1797612598801,
+    "t": 1797646633364,
     "name": "USDT",
     "symbol": "USDT",
     "image": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
     "coingeckoId": "tether",
-    "priceUsd": 1.0020461504,
-    "fdvUsd": 3847759529.73915,
-    "totalReserveUsd": 93560238.0274014,
+    "priceUsd": 1.0022991017,
+    "fdvUsd": 3848730813.48898,
+    "totalReserveUsd": 93574022.47587775,
     "pool": {
      "address": "54Vp27uLaw4wNLo5n7r4fcC6zLamoQc28xBARjss4EUJ",
      "name": "ANTFUN / USDT",
      "base": "CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt",
-     "reserveUsd": 7551240.0292,
-     "basePriceUsd": 0.004997961140430775,
-     "quotePriceUsd": 0.9978310417795268,
+     "reserveUsd": 7735364.1494,
+     "basePriceUsd": 0.005141835709853891,
+     "quotePriceUsd": 1.0041484735406692,
      "h1": {
-      "buys": 29,
-      "sells": 108,
-      "buyers": 18,
-      "sellers": 39
+      "buys": 45,
+      "sells": 72,
+      "buyers": 28,
+      "sellers": 36
      },
      "h6": {
-      "buys": 325,
-      "sells": 481,
-      "buyers": 159,
-      "sellers": 118
+      "buys": 188,
+      "sells": 308,
+      "buyers": 71,
+      "sellers": 103
      },
      "h24": {
-      "buys": 1689,
-      "sells": 2505,
-      "buyers": 632,
-      "sellers": 498
+      "buys": 1460,
+      "sells": 2315,
+      "buyers": 530,
+      "sellers": 457
      },
      "change1h": null,
      "change24h": null,
-     "vol24": 722734.740579474,
+     "vol24": 641732.057300949,
      "side": "quote",
-     "priceUsd": 0.9978310417795268,
+     "priceUsd": 1.0041484735406692,
      "dex": "meteora"
     },
     "info": {
      "gtScore": 79.22077922077922,
-     "holders": 3006688,
-     "top10Pct": 63.771,
+     "holders": 3008441,
+     "top10Pct": 63.975,
      "devHoldingPct": 0,
      "honeypot": "unknown",
      "categories": []
     },
-    "infoAt": 1797612598801,
+    "infoAt": 1797646633364,
     "mint": {
      "program": "spl-token",
      "mintAuthority": "Q6XprfkF8RQQKoQVG33xT88H7wi8Uk1B1CC7YAs69Gi",
      "freezeAuthority": "Q6XprfkF8RQQKoQVG33xT88H7wi8Uk1B1CC7YAs69Gi",
-     "supply": 3839902488.074919,
+     "supply": 3839902487.03769,
      "decimals": 6,
      "feeBps": 0,
      "pendingFee": null,
@@ -2637,6 +2677,11 @@
      "t": 1797612598801,
      "liq": 7551240.0292,
      "p": 1.0020461504
+    },
+    {
+     "t": 1797646633364,
+     "liq": 7735364.1494,
+     "p": 1.0022991017
     }
    ],
    "mainPoolChangedAt": 1797527682228
@@ -2645,7 +2690,7 @@
    "mainPool": "6WbJqGLqiebCjMJfCptcEZvCrNMxmVgd2FxKuJJw2btv",
    "mainPoolName": "TENEO / SOL",
    "mainPoolDex": "pumpswap",
-   "mainPoolAt": 1797612598801,
+   "mainPoolAt": 1797646633364,
    "info": {
     "gtScore": 41.55844155844156,
     "holders": 22,
@@ -2654,7 +2699,7 @@
     "honeypot": "unknown",
     "categories": []
    },
-   "infoAt": 1797612598801,
+   "infoAt": 1797646633364,
    "base": {
     "t": 1797397481301,
     "name": "Teneo Protocol",
@@ -2722,7 +2767,7 @@
    "peakLiq": 83926.92616840987,
    "peakPool": "6WbJqGLqiebCjMJfCptcEZvCrNMxmVgd2FxKuJJw2btv",
    "prev": {
-    "t": 1797612598801,
+    "t": 1797646633364,
     "name": "Teneo Protocol",
     "symbol": "TENEO",
     "image": "https://assets.geckoterminal.com/h7ou45dv619pb0oav8fpqyvk0jhp",
@@ -2770,7 +2815,7 @@
      "honeypot": "unknown",
      "categories": []
     },
-    "infoAt": 1797612598801,
+    "infoAt": 1797646633364,
     "mint": {
      "program": "spl-token",
      "mintAuthority": null,
@@ -2824,6 +2869,11 @@
      "t": 1797612598801,
      "liq": 0.000005807643031167462,
      "p": 0.006903490578
+    },
+    {
+     "t": 1797646633364,
+     "liq": 0.000005807643031167462,
+     "p": 0.006903490578
     }
    ]
   },
@@ -2831,7 +2881,7 @@
    "mainPool": "4PNhz3EfrGbrRssyDaRye7WsSddHp4JcAn5dekyAbWnk",
    "mainPoolName": "TENEO / SOL",
    "mainPoolDex": "pumpswap",
-   "mainPoolAt": 1797612598801,
+   "mainPoolAt": 1797646633364,
    "info": {
     "gtScore": 38.961038961038966,
     "holders": 27,
@@ -2840,7 +2890,7 @@
     "honeypot": "unknown",
     "categories": []
    },
-   "infoAt": 1797612598801,
+   "infoAt": 1797646633364,
    "base": {
     "t": 1797397481301,
     "name": "Teneo Protocol",
@@ -2908,7 +2958,7 @@
    "peakLiq": 64115.93449517883,
    "peakPool": "4PNhz3EfrGbrRssyDaRye7WsSddHp4JcAn5dekyAbWnk",
    "prev": {
-    "t": 1797612598801,
+    "t": 1797646633364,
     "name": "Teneo Protocol",
     "symbol": "TENEO",
     "image": "https://assets.geckoterminal.com/l5kozjumuznhl8wanmlz17np2iky",
@@ -2956,7 +3006,7 @@
      "honeypot": "unknown",
      "categories": []
     },
-    "infoAt": 1797612598801,
+    "infoAt": 1797646633364,
     "mint": {
      "program": "spl-token",
      "mintAuthority": null,
@@ -3010,6 +3060,11 @@
      "t": 1797612598801,
      "liq": 0.00000639169547366082,
      "p": 0.01112208758
+    },
+    {
+     "t": 1797646633364,
+     "liq": 0.00000639169547366082,
+     "p": 0.01112208758
     }
    ]
   },
@@ -3017,7 +3072,7 @@
    "mainPool": "Gw3KkXGcJCmtztuU74KFijmnrP9tbrFgAyoiyRLXSGP9",
    "mainPoolName": "Freefall / SOL",
    "mainPoolDex": "pumpswap",
-   "mainPoolAt": 1797612598801,
+   "mainPoolAt": 1797646633364,
    "info": {
     "gtScore": 40.25974025974026,
     "holders": 11,
@@ -3026,7 +3081,7 @@
     "honeypot": "unknown",
     "categories": []
    },
-   "infoAt": 1797612598801,
+   "infoAt": 1797646633364,
    "base": {
     "t": 1797397481301,
     "name": "Freefall",
@@ -3094,7 +3149,7 @@
    "peakLiq": 40697.129225984805,
    "peakPool": "Gw3KkXGcJCmtztuU74KFijmnrP9tbrFgAyoiyRLXSGP9",
    "prev": {
-    "t": 1797612598801,
+    "t": 1797646633364,
     "name": "Freefall",
     "symbol": "Freefall",
     "image": "https://assets.geckoterminal.com/jcyhlpcdf8dkjhhzvbvpe4ht03jg",
@@ -3142,7 +3197,7 @@
      "honeypot": "unknown",
      "categories": []
     },
-    "infoAt": 1797612598801,
+    "infoAt": 1797646633364,
     "mint": {
      "program": "spl-token",
      "mintAuthority": null,
@@ -3200,6 +3255,11 @@
      "t": 1797612598801,
      "liq": 0.000004250704538562192,
      "p": 0.00003684756862
+    },
+    {
+     "t": 1797646633364,
+     "liq": 0.000004250704538562192,
+     "p": 0.00003684756862
     }
    ]
   },
@@ -3207,7 +3267,7 @@
    "mainPool": "8QKm39V2nWb5rXUaHkyYfczfCVXXkcyXk5sXTjdUmMDv",
    "mainPoolName": "BitBalls / SOL",
    "mainPoolDex": "pumpswap",
-   "mainPoolAt": 1797612598801,
+   "mainPoolAt": 1797646633364,
    "info": {
     "gtScore": 48.57142857142857,
     "holders": 52,
@@ -3218,7 +3278,7 @@
      "Pump Fun"
     ]
    },
-   "infoAt": 1797612598801,
+   "infoAt": 1797646633364,
    "base": {
     "t": 1797397481301,
     "name": "BitBalls",
@@ -3288,7 +3348,7 @@
    "peakLiq": 48391.47261576156,
    "peakPool": "8QKm39V2nWb5rXUaHkyYfczfCVXXkcyXk5sXTjdUmMDv",
    "prev": {
-    "t": 1797612598801,
+    "t": 1797646633364,
     "name": "BitBalls",
     "symbol": "BitBalls",
     "image": "https://assets.geckoterminal.com/2igbx0fzjifczb6jujtlu9hkiwk2",
@@ -3311,8 +3371,8 @@
      },
      "h6": {
       "buys": 0,
-      "sells": 1,
-      "sellers": 1,
+      "sells": 0,
+      "sellers": 0,
       "buyers": 0
      },
      "h24": {
@@ -3338,7 +3398,7 @@
       "Pump Fun"
      ]
     },
-    "infoAt": 1797612598801,
+    "infoAt": 1797646633364,
     "mint": {
      "program": "spl-token-2022",
      "mintAuthority": null,
@@ -3392,6 +3452,11 @@
      "t": 1797612598801,
      "liq": 729.861875857503,
      "p": 0.000001145303156
+    },
+    {
+     "t": 1797646633364,
+     "liq": 729.861875857503,
+     "p": 0.000001145303156
     }
    ]
   },
@@ -3399,7 +3464,7 @@
    "mainPool": "GTEMaN8BnzaGjoyDsWQP6FytGECj7zDyRq2hagbLUyq4",
    "mainPoolName": "VADER / SOL",
    "mainPoolDex": "pumpswap",
-   "mainPoolAt": 1797612598801,
+   "mainPoolAt": 1797646633364,
    "info": {
     "gtScore": 44.15584415584416,
     "holders": 43,
@@ -3410,7 +3475,7 @@
      "Pump Fun"
     ]
    },
-   "infoAt": 1797612598801,
+   "infoAt": 1797646633364,
    "base": {
     "t": 1797397481301,
     "name": "VaderCoin",
@@ -3480,7 +3545,7 @@
    "peakLiq": 8584.18148832753,
    "peakPool": "GTEMaN8BnzaGjoyDsWQP6FytGECj7zDyRq2hagbLUyq4",
    "prev": {
-    "t": 1797612598801,
+    "t": 1797646633364,
     "name": "VaderCoin",
     "symbol": "VADER",
     "image": "https://assets.geckoterminal.com/nw7g2rguj4okmsg13x0u8ckwt5b5",
@@ -3497,14 +3562,14 @@
      "quotePriceUsd": 56.3506116040232,
      "h1": {
       "buys": 0,
-      "sells": 1,
-      "sellers": 1,
+      "sells": 0,
+      "sellers": 0,
       "buyers": 0
      },
      "h6": {
       "buys": 0,
-      "sells": 1,
-      "sellers": 1,
+      "sells": 0,
+      "sellers": 0,
       "buyers": 0
      },
      "h24": {
@@ -3530,7 +3595,7 @@
       "Pump Fun"
      ]
     },
-    "infoAt": 1797612598801,
+    "infoAt": 1797646633364,
     "mint": {
      "program": "spl-token-2022",
      "mintAuthority": null,
@@ -3584,6 +3649,11 @@
      "t": 1797612598801,
      "liq": 1363.5234764838394,
      "p": 0.000001427397549
+    },
+    {
+     "t": 1797646633364,
+     "liq": 1363.5234764838394,
+     "p": 0.000001427397549
     }
    ]
   },
@@ -3591,7 +3661,7 @@
    "mainPool": "Evqh2fnxBbStmqtdcBy4evBQPXBBMQ2EZBtC3AQcQPi7",
    "mainPoolName": "FOLIO / SOL",
    "mainPoolDex": "pumpswap",
-   "mainPoolAt": 1797612598801,
+   "mainPoolAt": 1797646633364,
    "info": {
     "gtScore": 47.27272727272727,
     "holders": 54,
@@ -3600,7 +3670,7 @@
     "honeypot": "unknown",
     "categories": []
    },
-   "infoAt": 1797612598801,
+   "infoAt": 1797646633364,
    "base": {
     "t": 1797397481301,
     "name": "Folio",
@@ -3668,7 +3738,7 @@
    "peakLiq": 383.66331015184664,
    "peakPool": "Evqh2fnxBbStmqtdcBy4evBQPXBBMQ2EZBtC3AQcQPi7",
    "prev": {
-    "t": 1797612598801,
+    "t": 1797646633364,
     "name": "Folio",
     "symbol": "FOLIO",
     "image": "https://assets.geckoterminal.com/lwhvjhbexyj0n9qhmoj6m0brnq5x",
@@ -3690,10 +3760,10 @@
       "buyers": 0
      },
      "h6": {
-      "buys": 1,
+      "buys": 0,
       "sells": 0,
       "sellers": 0,
-      "buyers": 1
+      "buyers": 0
      },
      "h24": {
       "buys": 1,
@@ -3716,7 +3786,7 @@
      "honeypot": "unknown",
      "categories": []
     },
-    "infoAt": 1797612598801,
+    "infoAt": 1797646633364,
     "mint": {
      "program": "spl-token-2022",
      "mintAuthority": null,
@@ -3766,6 +3836,11 @@
      "t": 1797612598801,
      "liq": 373.0418978815212,
      "p": 0.000001151455893
+    },
+    {
+     "t": 1797646633364,
+     "liq": 373.0418978815212,
+     "p": 0.000001151455893
     }
    ],
    "mainPoolChangedAt": 1797527682228
@@ -3779,5 +3854,5 @@
   "2026-12-13": 6,
   "2026-12-16": 6
  },
- "patrols": 28
+ "patrols": 29
 }
