@@ -1,5 +1,68 @@
 [
  {
+  "id": "a-mxulnypy-token-sellersscarce",
+  "t": 1797695802502,
+  "mint": "6WoTdLuEcvZUFMVg3G4nAdAPqpgpbkWtAhy1zXfaFkR2",
+  "symbol": "善绵绵",
+  "name": "善绵绵",
+  "image": null,
+  "type": "sellers_scarce",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "善绵绵: many buyers, very few sellers",
+   "pt": "善绵绵: muitos compram, quase ninguém vende"
+  },
+  "body": {
+   "en": "1,975 different wallets bought in the last 6 hours, but only 15 wallets sold (6,005 sell transactions). Selling is concentrated in a handful of wallets.",
+   "pt": "1,975 carteiras diferentes compraram nas últimas 6 horas, mas só 15 carteiras venderam (6,005 vendas). As vendas estão concentradas em poucas carteiras."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Wallets that bought in 6 h",
+    "pt": "Carteiras que compraram em 6 h",
+    "value": "1,975",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/5yQQtwn1RguzM4ieXCVv2jywWXuL44byVMGe6kM9pVxp"
+    }
+   },
+   {
+    "en": "Wallets that sold in 6 h",
+    "pt": "Carteiras que venderam em 6 h",
+    "value": "15",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/5yQQtwn1RguzM4ieXCVv2jywWXuL44byVMGe6kM9pVxp"
+    }
+   },
+   {
+    "en": "Sell transactions in 6 h",
+    "pt": "Transações de venda em 6 h",
+    "value": "6,005",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/5yQQtwn1RguzM4ieXCVv2jywWXuL44byVMGe6kM9pVxp"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · 善绵绵: many buyers, very few sellers\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxulnypy-token-sellersscarce",
+    "pt": "🛡️ SolSentry · 善绵绵: muitos compram, quase ninguém vende\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxulnypy-token-sellersscarce"
+   },
+   "telegram": {
+    "en": "*SolSentry · 善绵绵: many buyers, very few sellers*\n1,975 different wallets bought in the last 6 hours, but only 15 wallets sold (6,005 sell transactions). Selling is concentrated in a handful of wallets.\n\n• Wallets that bought in 6 h: 1,975 — https://www.geckoterminal.com/solana/pools/5yQQtwn1RguzM4ieXCVv2jywWXuL44byVMGe6kM9pVxp\n• Wallets that sold in 6 h: 15 — https://www.geckoterminal.com/solana/pools/5yQQtwn1RguzM4ieXCVv2jywWXuL44byVMGe6kM9pVxp\n• Sell transactions in 6 h: 6,005 — https://www.geckoterminal.com/solana/pools/5yQQtwn1RguzM4ieXCVv2jywWXuL44byVMGe6kM9pVxp\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · 善绵绵: muitos compram, quase ninguém vende*\n1,975 carteiras diferentes compraram nas últimas 6 horas, mas só 15 carteiras venderam (6,005 vendas). As vendas estão concentradas em poucas carteiras.\n\n• Carteiras que compraram em 6 h: 1,975 — https://www.geckoterminal.com/solana/pools/5yQQtwn1RguzM4ieXCVv2jywWXuL44byVMGe6kM9pVxp\n• Carteiras que venderam em 6 h: 15 — https://www.geckoterminal.com/solana/pools/5yQQtwn1RguzM4ieXCVv2jywWXuL44byVMGe6kM9pVxp\n• Transações de venda em 6 h: 6,005 — https://www.geckoterminal.com/solana/pools/5yQQtwn1RguzM4ieXCVv2jywWXuL44byVMGe6kM9pVxp\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
   "id": "a-mxtse3kk-usdc-supplyminted",
   "t": 1797646633364,
   "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
