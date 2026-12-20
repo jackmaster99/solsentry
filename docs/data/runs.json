@@ -1,5 +1,35 @@
 [
  {
+  "t": 1797731919435,
+  "trigger": "schedule",
+  "ms": 9151,
+  "tokens": 15,
+  "wallets": 0,
+  "coingeckoCalls": 32,
+  "coingeckoErrors": 0,
+  "rpcCalls": 2,
+  "rpcErrors": 0,
+  "opened": [
+   "a-mxv762q3-token-liquiditypulled",
+   "a-mxv762q3-banthropic-liquiditypulled",
+   "a-mxv762q3-xpay-liquiditypulled",
+   "a-mxv762q3-xpay-concentrationup",
+   "a-mxv762q3-teneo-liquiditypulled",
+   "a-mxv762q3-teneo-concentrationup"
+  ],
+  "resolved": [
+   "a-mxulnypy-token-sellersscarce"
+  ],
+  "llm": {
+   "used": 0,
+   "rejected": 0,
+   "failed": 6,
+   "model": "openai-fast",
+   "lastError": "HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key"
+  },
+  "errors": []
+ },
+ {
   "t": 1797695802502,
   "trigger": "schedule",
   "ms": 7543,
