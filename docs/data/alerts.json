@@ -1,5 +1,111 @@
 [
  {
+  "id": "a-mxw1o8jz-ceideon-marketsilent",
+  "t": 1797783155279,
+  "mint": "4sbj2TSdANDko8WwZkFnJ3RtKAJvqZS69fzcoXx4576S",
+  "symbol": "CEIDEON",
+  "name": "CEIDEON",
+  "image": "https://assets.geckoterminal.com/98lhra17dmjtuvhreunw1h8xbd3y",
+  "type": "market_silent",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "CEIDEON: the market went silent",
+   "pt": "CEIDEON: o mercado ficou em silêncio"
+  },
+  "body": {
+   "en": "It had 8,740 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.",
+   "pt": "Tinha 8,740 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Trades in 24 h when watching started",
+    "pt": "Negociações em 24 h no início",
+    "value": "8,740",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/7Mqg7ftxa9dvSTuSn2v6wZtAV1i3MGEgQsoqwiYtXvoV"
+    }
+   },
+   {
+    "en": "Trades in the last 24 h",
+    "pt": "Negociações nas últimas 24 h",
+    "value": "0",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/7Mqg7ftxa9dvSTuSn2v6wZtAV1i3MGEgQsoqwiYtXvoV"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · CEIDEON: the market went silent\n\nIt had 8,740 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxw1o8jz-ceideon-marketsilent",
+    "pt": "🛡️ SolSentry · CEIDEON: o mercado ficou em silêncio\n\nTinha 8,740 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxw1o8jz-ceideon-marketsilent"
+   },
+   "telegram": {
+    "en": "*SolSentry · CEIDEON: the market went silent*\nIt had 8,740 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\n• Trades in 24 h when watching started: 8,740 — https://www.geckoterminal.com/solana/pools/7Mqg7ftxa9dvSTuSn2v6wZtAV1i3MGEgQsoqwiYtXvoV\n• Trades in the last 24 h: 0 — https://www.geckoterminal.com/solana/pools/7Mqg7ftxa9dvSTuSn2v6wZtAV1i3MGEgQsoqwiYtXvoV\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · CEIDEON: o mercado ficou em silêncio*\nTinha 8,740 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\n• Negociações em 24 h no início: 8,740 — https://www.geckoterminal.com/solana/pools/7Mqg7ftxa9dvSTuSn2v6wZtAV1i3MGEgQsoqwiYtXvoV\n• Negociações nas últimas 24 h: 0 — https://www.geckoterminal.com/solana/pools/7Mqg7ftxa9dvSTuSn2v6wZtAV1i3MGEgQsoqwiYtXvoV\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-mxw1o8jz-banthropic-concentrationup",
+  "t": 1797783155279,
+  "mint": "3xMdQBnbTdr8LbJJ2PTBxj1P69ux35SCd7CmagUuwVu6",
+  "symbol": "Banthropic",
+  "name": "Banthropic",
+  "image": "https://assets.geckoterminal.com/aiss3v2mb9gqjf1atdzl48ht4tz2",
+  "type": "concentration_up",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "Banthropic: a few wallets now hold much more",
+   "pt": "Banthropic: poucas carteiras agora concentram muito mais"
+  },
+  "body": {
+   "en": "The top 10 holders went from 86.2% to 100.0% of the supply. If they sell, the price can fall hard.",
+   "pt": "Os 10 maiores donos foram de 86.2% para 100.0% da oferta. Se eles venderem, o preço pode despencar."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Top 10 holders' share at start",
+    "pt": "Fatia dos 10 maiores no início",
+    "value": "86.2%",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/info",
+     "doc": "https://docs.coingecko.com/reference/token-info-contract-address",
+     "page": "https://www.geckoterminal.com/solana/tokens/3xMdQBnbTdr8LbJJ2PTBxj1P69ux35SCd7CmagUuwVu6"
+    }
+   },
+   {
+    "en": "Top 10 holders' share now",
+    "pt": "Fatia dos 10 maiores agora",
+    "value": "100.0%",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/info",
+     "doc": "https://docs.coingecko.com/reference/token-info-contract-address",
+     "page": "https://www.geckoterminal.com/solana/tokens/3xMdQBnbTdr8LbJJ2PTBxj1P69ux35SCd7CmagUuwVu6"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · Banthropic: a few wallets now hold much more\n\nThe top 10 holders went from 86.2% to 100.0% of the supply. If they sell, the price can fall hard.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxw1o8jz-banthropic-concentrationup",
+    "pt": "🛡️ SolSentry · Banthropic: poucas carteiras agora concentram muito mais\n\nOs 10 maiores donos foram de 86.2% para 100.0% da oferta. Se eles venderem, o preço pode despencar.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxw1o8jz-banthropic-concentrationup"
+   },
+   "telegram": {
+    "en": "*SolSentry · Banthropic: a few wallets now hold much more*\nThe top 10 holders went from 86.2% to 100.0% of the supply. If they sell, the price can fall hard.\n\n• Top 10 holders' share at start: 86.2% — https://www.geckoterminal.com/solana/tokens/3xMdQBnbTdr8LbJJ2PTBxj1P69ux35SCd7CmagUuwVu6\n• Top 10 holders' share now: 100.0% — https://www.geckoterminal.com/solana/tokens/3xMdQBnbTdr8LbJJ2PTBxj1P69ux35SCd7CmagUuwVu6\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · Banthropic: poucas carteiras agora concentram muito mais*\nOs 10 maiores donos foram de 86.2% para 100.0% da oferta. Se eles venderem, o preço pode despencar.\n\n• Fatia dos 10 maiores no início: 86.2% — https://www.geckoterminal.com/solana/tokens/3xMdQBnbTdr8LbJJ2PTBxj1P69ux35SCd7CmagUuwVu6\n• Fatia dos 10 maiores agora: 100.0% — https://www.geckoterminal.com/solana/tokens/3xMdQBnbTdr8LbJJ2PTBxj1P69ux35SCd7CmagUuwVu6\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
   "id": "a-mxv762q3-teneo-concentrationup",
   "t": 1797731919435,
   "mint": "AsomhXkvsp4jbVyGBRttgXC3jnXqSawBJNDSmTnbpump",
