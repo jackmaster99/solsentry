@@ -1,5 +1,68 @@
 [
  {
+  "id": "a-mxy6aukx-usdc-supplyminted",
+  "t": 1797911861073,
+  "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "symbol": "USDC",
+  "name": "USD Coin",
+  "image": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+  "type": "supply_minted",
+  "severity": "high",
+  "status": "event",
+  "wallet": null,
+  "headline": {
+   "en": "USDC: new tokens were created",
+   "pt": "USDC: tokens novos foram criados"
+  },
+  "body": {
+   "en": "Supply went from 7,996,666,577 to 8,159,064,890 between two patrols (2.03% more). New supply dilutes what you hold.",
+   "pt": "A oferta foi de 7,996,666,577 para 8,159,064,890 entre duas rondas (2.03% a mais). Oferta nova dilui o que você tem."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Supply at the previous patrol",
+    "pt": "Oferta na ronda anterior",
+    "value": "7,996,666,577",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+   },
+   {
+    "en": "Supply now",
+    "pt": "Oferta agora",
+    "value": "8,159,064,890",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+   },
+   {
+    "en": "New tokens created",
+    "pt": "Tokens novos criados",
+    "value": "2.03%",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · USDC: new tokens were created\n\nSupply went from 7,996,666,577 to 8,159,064,890 between two patrols (2.03% more). New supply dilutes what you hold.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxy6aukx-usdc-supplyminted",
+    "pt": "🛡️ SolSentry · USDC: tokens novos foram criados\n\nA oferta foi de 7,996,666,577 para 8,159,064,890 entre duas rondas (2.03% a mais). Oferta nova dilui o que você tem.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mxy6aukx-usdc-supplyminted"
+   },
+   "telegram": {
+    "en": "*SolSentry · USDC: new tokens were created*\nSupply went from 7,996,666,577 to 8,159,064,890 between two patrols (2.03% more). New supply dilutes what you hold.\n\n• Supply at the previous patrol: 7,996,666,577 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• Supply now: 8,159,064,890 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• New tokens created: 2.03% — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · USDC: tokens novos foram criados*\nA oferta foi de 7,996,666,577 para 8,159,064,890 entre duas rondas (2.03% a mais). Oferta nova dilui o que você tem.\n\n• Oferta na ronda anterior: 7,996,666,577 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• Oferta agora: 8,159,064,890 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• Tokens novos criados: 2.03% — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
   "id": "a-mxwn9ehj-whosright-concentrationup",
   "t": 1797819414679,
   "mint": "DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump",
@@ -8,7 +71,7 @@
   "image": "https://coin-images.coingecko.com/coins/images/102180736/large/wkq1h4t7uklf31d831sutc33pt4m.?1797754536",
   "type": "concentration_up",
   "severity": "medium",
-  "status": "open",
+  "status": "resolved",
   "wallet": null,
   "headline": {
    "en": "WHOSRIGHT: a few wallets now hold much more",
@@ -50,7 +113,8 @@
     "en": "*SolSentry · WHOSRIGHT: a few wallets now hold much more*\nThe top 10 holders went from 31.8% to 42.4% of the supply. If they sell, the price can fall hard.\n\n• Top 10 holders' share at start: 31.8% — https://www.geckoterminal.com/solana/tokens/DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump\n• Top 10 holders' share now: 42.4% — https://www.geckoterminal.com/solana/tokens/DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump\n\nData by CoinGecko API and Solana RPC",
     "pt": "*SolSentry · WHOSRIGHT: poucas carteiras agora concentram muito mais*\nOs 10 maiores donos foram de 31.8% para 42.4% da oferta. Se eles venderem, o preço pode despencar.\n\n• Fatia dos 10 maiores no início: 31.8% — https://www.geckoterminal.com/solana/tokens/DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump\n• Fatia dos 10 maiores agora: 42.4% — https://www.geckoterminal.com/solana/tokens/DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump\n\nDados da CoinGecko API e da rede Solana"
    }
-  }
+  },
+  "resolvedAt": 1797911861073
  },
  {
   "id": "a-mxwn9ehj-banthropic-marketsilent",
