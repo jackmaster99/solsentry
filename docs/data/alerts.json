@@ -1,5 +1,164 @@
 [
  {
+  "id": "a-my0fpoog-grinch-marketsilent",
+  "t": 1798048602160,
+  "mint": "ApXdsDmutU2LmpEFLP2HmXxzkqQAoYk4jftmtpaoc7E",
+  "symbol": "Grinch",
+  "name": "The Last Polar Bear",
+  "image": "https://assets.geckoterminal.com/bzhivkyjg8k0dil3xxnfxx72qwhy",
+  "type": "market_silent",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "Grinch: the market went silent",
+   "pt": "Grinch: o mercado ficou em silêncio"
+  },
+  "body": {
+   "en": "It had 11,192 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.",
+   "pt": "Tinha 11,192 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Trades in 24 h when watching started",
+    "pt": "Negociações em 24 h no início",
+    "value": "11,192",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/GdtLedkm9xAbputg3ZQekJNQtZVriaQLrkdSdySa6PkF"
+    }
+   },
+   {
+    "en": "Trades in the last 24 h",
+    "pt": "Negociações nas últimas 24 h",
+    "value": "0",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/GdtLedkm9xAbputg3ZQekJNQtZVriaQLrkdSdySa6PkF"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · Grinch: the market went silent\n\nIt had 11,192 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my0fpoog-grinch-marketsilent",
+    "pt": "🛡️ SolSentry · Grinch: o mercado ficou em silêncio\n\nTinha 11,192 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my0fpoog-grinch-marketsilent"
+   },
+   "telegram": {
+    "en": "*SolSentry · Grinch: the market went silent*\nIt had 11,192 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\n• Trades in 24 h when watching started: 11,192 — https://www.geckoterminal.com/solana/pools/GdtLedkm9xAbputg3ZQekJNQtZVriaQLrkdSdySa6PkF\n• Trades in the last 24 h: 0 — https://www.geckoterminal.com/solana/pools/GdtLedkm9xAbputg3ZQekJNQtZVriaQLrkdSdySa6PkF\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · Grinch: o mercado ficou em silêncio*\nTinha 11,192 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\n• Negociações em 24 h no início: 11,192 — https://www.geckoterminal.com/solana/pools/GdtLedkm9xAbputg3ZQekJNQtZVriaQLrkdSdySa6PkF\n• Negociações nas últimas 24 h: 0 — https://www.geckoterminal.com/solana/pools/GdtLedkm9xAbputg3ZQekJNQtZVriaQLrkdSdySa6PkF\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-my0fpoog-grinch-concentrationup",
+  "t": 1798048602160,
+  "mint": "ApXdsDmutU2LmpEFLP2HmXxzkqQAoYk4jftmtpaoc7E",
+  "symbol": "Grinch",
+  "name": "The Last Polar Bear",
+  "image": "https://assets.geckoterminal.com/bzhivkyjg8k0dil3xxnfxx72qwhy",
+  "type": "concentration_up",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "Grinch: a few wallets now hold much more",
+   "pt": "Grinch: poucas carteiras agora concentram muito mais"
+  },
+  "body": {
+   "en": "The top 10 holders went from 4.6% to 100.0% of the supply. If they sell, the price can fall hard.",
+   "pt": "Os 10 maiores donos foram de 4.6% para 100.0% da oferta. Se eles venderem, o preço pode despencar."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Top 10 holders' share at start",
+    "pt": "Fatia dos 10 maiores no início",
+    "value": "4.6%",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/info",
+     "doc": "https://docs.coingecko.com/reference/token-info-contract-address",
+     "page": "https://www.geckoterminal.com/solana/tokens/ApXdsDmutU2LmpEFLP2HmXxzkqQAoYk4jftmtpaoc7E"
+    }
+   },
+   {
+    "en": "Top 10 holders' share now",
+    "pt": "Fatia dos 10 maiores agora",
+    "value": "100.0%",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/info",
+     "doc": "https://docs.coingecko.com/reference/token-info-contract-address",
+     "page": "https://www.geckoterminal.com/solana/tokens/ApXdsDmutU2LmpEFLP2HmXxzkqQAoYk4jftmtpaoc7E"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · Grinch: a few wallets now hold much more\n\nThe top 10 holders went from 4.6% to 100.0% of the supply. If they sell, the price can fall hard.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my0fpoog-grinch-concentrationup",
+    "pt": "🛡️ SolSentry · Grinch: poucas carteiras agora concentram muito mais\n\nOs 10 maiores donos foram de 4.6% para 100.0% da oferta. Se eles venderem, o preço pode despencar.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my0fpoog-grinch-concentrationup"
+   },
+   "telegram": {
+    "en": "*SolSentry · Grinch: a few wallets now hold much more*\nThe top 10 holders went from 4.6% to 100.0% of the supply. If they sell, the price can fall hard.\n\n• Top 10 holders' share at start: 4.6% — https://www.geckoterminal.com/solana/tokens/ApXdsDmutU2LmpEFLP2HmXxzkqQAoYk4jftmtpaoc7E\n• Top 10 holders' share now: 100.0% — https://www.geckoterminal.com/solana/tokens/ApXdsDmutU2LmpEFLP2HmXxzkqQAoYk4jftmtpaoc7E\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · Grinch: poucas carteiras agora concentram muito mais*\nOs 10 maiores donos foram de 4.6% para 100.0% da oferta. Se eles venderem, o preço pode despencar.\n\n• Fatia dos 10 maiores no início: 4.6% — https://www.geckoterminal.com/solana/tokens/ApXdsDmutU2LmpEFLP2HmXxzkqQAoYk4jftmtpaoc7E\n• Fatia dos 10 maiores agora: 100.0% — https://www.geckoterminal.com/solana/tokens/ApXdsDmutU2LmpEFLP2HmXxzkqQAoYk4jftmtpaoc7E\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-my0fpoog-nof-marketsilent",
+  "t": 1798048602160,
+  "mint": "E7Z99gVUEH5jwAhoA6LDFBJvh3k8TL3TbRmscfNF3SVP",
+  "symbol": "NOF",
+  "name": "National Oil Fund",
+  "image": "https://assets.geckoterminal.com/qbdtziho2d25zeovq887unyl3gkg",
+  "type": "market_silent",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "NOF: the market went silent",
+   "pt": "NOF: o mercado ficou em silêncio"
+  },
+  "body": {
+   "en": "NOF trades dropped from 10,925 in 24 h to 0 in the last 24 h. A silent market is hard to sell into.",
+   "pt": "NOF as negociações caíram de 10.925 em 24 h para 0 nas últimas 24 h. Um mercado silencioso é difícil de vender."
+  },
+  "narrator": "AI (openai-fast), checked against the facts",
+  "facts": [
+   {
+    "en": "Trades in 24 h when watching started",
+    "pt": "Negociações em 24 h no início",
+    "value": "10,925",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/BjnE7GFVDL2sJtKM1xQQDDR9wJwhAVcYvK3HSqHFPgjF"
+    }
+   },
+   {
+    "en": "Trades in the last 24 h",
+    "pt": "Negociações nas últimas 24 h",
+    "value": "0",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/BjnE7GFVDL2sJtKM1xQQDDR9wJwhAVcYvK3HSqHFPgjF"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · NOF: the market went silent\n\nNOF trades dropped from 10,925 in 24 h to 0 in the last 24 h. A silent market is hard to sell into.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my0fpoog-nof-marketsilent",
+    "pt": "🛡️ SolSentry · NOF: o mercado ficou em silêncio\n\nNOF as negociações caíram de 10.925 em 24 h para 0 nas últimas 24 h. Um mercado silencioso é difícil de vender.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my0fpoog-nof-marketsilent"
+   },
+   "telegram": {
+    "en": "*SolSentry · NOF: the market went silent*\nNOF trades dropped from 10,925 in 24 h to 0 in the last 24 h. A silent market is hard to sell into.\n\n• Trades in 24 h when watching started: 10,925 — https://www.geckoterminal.com/solana/pools/BjnE7GFVDL2sJtKM1xQQDDR9wJwhAVcYvK3HSqHFPgjF\n• Trades in the last 24 h: 0 — https://www.geckoterminal.com/solana/pools/BjnE7GFVDL2sJtKM1xQQDDR9wJwhAVcYvK3HSqHFPgjF\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · NOF: o mercado ficou em silêncio*\nNOF as negociações caíram de 10.925 em 24 h para 0 nas últimas 24 h. Um mercado silencioso é difícil de vender.\n\n• Negociações em 24 h no início: 10,925 — https://www.geckoterminal.com/solana/pools/BjnE7GFVDL2sJtKM1xQQDDR9wJwhAVcYvK3HSqHFPgjF\n• Negociações nas últimas 24 h: 0 — https://www.geckoterminal.com/solana/pools/BjnE7GFVDL2sJtKM1xQQDDR9wJwhAVcYvK3HSqHFPgjF\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
   "id": "a-mxzkidgt-csm-liquiditypulled",
   "t": 1797996192941,
   "mint": "FZafPCMRo24qwwppHkeZKLtyct4hKgdDAZy7gHQ14AvB",
@@ -399,7 +558,7 @@
   "image": "https://assets.geckoterminal.com/tadi9l8rmh3efk79tb7ycsoghb7l",
   "type": "sellers_scarce",
   "severity": "medium",
-  "status": "open",
+  "status": "resolved",
   "wallet": null,
   "headline": {
    "en": "FIGHT: many buyers, very few sellers",
@@ -451,7 +610,8 @@
     "en": "*SolSentry · FIGHT: many buyers, very few sellers*\n2,924 different wallets bought in the last 6 hours, but only 34 wallets sold (12,479 sell transactions). Selling is concentrated in a handful of wallets.\n\n• Wallets that bought in 6 h: 2,924 — https://www.geckoterminal.com/solana/pools/46Tt1RvE4uRKsmunErQCbZdRGcaJa295pYVpFvfNmvHf\n• Wallets that sold in 6 h: 34 — https://www.geckoterminal.com/solana/pools/46Tt1RvE4uRKsmunErQCbZdRGcaJa295pYVpFvfNmvHf\n• Sell transactions in 6 h: 12,479 — https://www.geckoterminal.com/solana/pools/46Tt1RvE4uRKsmunErQCbZdRGcaJa295pYVpFvfNmvHf\n\nData by CoinGecko API and Solana RPC",
     "pt": "*SolSentry · FIGHT: muitos compram, quase ninguém vende*\n2,924 carteiras diferentes compraram nas últimas 6 horas, mas só 34 carteiras venderam (12,479 vendas). As vendas estão concentradas em poucas carteiras.\n\n• Carteiras que compraram em 6 h: 2,924 — https://www.geckoterminal.com/solana/pools/46Tt1RvE4uRKsmunErQCbZdRGcaJa295pYVpFvfNmvHf\n• Carteiras que venderam em 6 h: 34 — https://www.geckoterminal.com/solana/pools/46Tt1RvE4uRKsmunErQCbZdRGcaJa295pYVpFvfNmvHf\n• Transações de venda em 6 h: 12,479 — https://www.geckoterminal.com/solana/pools/46Tt1RvE4uRKsmunErQCbZdRGcaJa295pYVpFvfNmvHf\n\nDados da CoinGecko API e da rede Solana"
    }
-  }
+  },
+  "resolvedAt": 1798048602160
  },
  {
   "id": "a-mxz0dzbl-usdt-depeg",
