@@ -1,5 +1,164 @@
 [
  {
+  "id": "a-my64d8cx-olano-marketsilent",
+  "t": 1798392342417,
+  "mint": "Gf4TK3TqmhoLMg5njhXmLQ6sVC1kvNFmdpX9yzrfrknC",
+  "symbol": "OLANO",
+  "name": "Olano Ai",
+  "image": "https://assets.geckoterminal.com/tgfjy7bgqdf96xfl73cneyl8jj2a",
+  "type": "market_silent",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "OLANO: the market went silent",
+   "pt": "OLANO: o mercado ficou em silêncio"
+  },
+  "body": {
+   "en": "It had 35,534 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.",
+   "pt": "Tinha 35,534 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Trades in 24 h when watching started",
+    "pt": "Negociações em 24 h no início",
+    "value": "35,534",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/EoUGpNYiWEt3meUzsWQqLNjiBndn2KzhbWH4oUyK1nnG"
+    }
+   },
+   {
+    "en": "Trades in the last 24 h",
+    "pt": "Negociações nas últimas 24 h",
+    "value": "0",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/EoUGpNYiWEt3meUzsWQqLNjiBndn2KzhbWH4oUyK1nnG"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · OLANO: the market went silent\n\nIt had 35,534 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my64d8cx-olano-marketsilent",
+    "pt": "🛡️ SolSentry · OLANO: o mercado ficou em silêncio\n\nTinha 35,534 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my64d8cx-olano-marketsilent"
+   },
+   "telegram": {
+    "en": "*SolSentry · OLANO: the market went silent*\nIt had 35,534 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\n• Trades in 24 h when watching started: 35,534 — https://www.geckoterminal.com/solana/pools/EoUGpNYiWEt3meUzsWQqLNjiBndn2KzhbWH4oUyK1nnG\n• Trades in the last 24 h: 0 — https://www.geckoterminal.com/solana/pools/EoUGpNYiWEt3meUzsWQqLNjiBndn2KzhbWH4oUyK1nnG\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · OLANO: o mercado ficou em silêncio*\nTinha 35,534 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\n• Negociações em 24 h no início: 35,534 — https://www.geckoterminal.com/solana/pools/EoUGpNYiWEt3meUzsWQqLNjiBndn2KzhbWH4oUyK1nnG\n• Negociações nas últimas 24 h: 0 — https://www.geckoterminal.com/solana/pools/EoUGpNYiWEt3meUzsWQqLNjiBndn2KzhbWH4oUyK1nnG\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-my64d8cx-help-marketsilent",
+  "t": 1798392342417,
+  "mint": "zvmXR6ni8KanMYkUDSbJ3SWVZ4Zk7rRHLB4G3LHAnXF",
+  "symbol": "HELP",
+  "name": "HELP SOMEBODY",
+  "image": "https://assets.geckoterminal.com/4kcis40tx91118k4w2hu3cmwkym2",
+  "type": "market_silent",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "HELP: the market went silent",
+   "pt": "HELP: o mercado ficou em silêncio"
+  },
+  "body": {
+   "en": "It had 49,382 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.",
+   "pt": "Tinha 49,382 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Trades in 24 h when watching started",
+    "pt": "Negociações em 24 h no início",
+    "value": "49,382",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/5sNtyN1V5dtaFGkfBnAnh6aQKNEMDirBN66rri37PCg"
+    }
+   },
+   {
+    "en": "Trades in the last 24 h",
+    "pt": "Negociações nas últimas 24 h",
+    "value": "0",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/5sNtyN1V5dtaFGkfBnAnh6aQKNEMDirBN66rri37PCg"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · HELP: the market went silent\n\nIt had 49,382 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my64d8cx-help-marketsilent",
+    "pt": "🛡️ SolSentry · HELP: o mercado ficou em silêncio\n\nTinha 49,382 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my64d8cx-help-marketsilent"
+   },
+   "telegram": {
+    "en": "*SolSentry · HELP: the market went silent*\nIt had 49,382 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\n• Trades in 24 h when watching started: 49,382 — https://www.geckoterminal.com/solana/pools/5sNtyN1V5dtaFGkfBnAnh6aQKNEMDirBN66rri37PCg\n• Trades in the last 24 h: 0 — https://www.geckoterminal.com/solana/pools/5sNtyN1V5dtaFGkfBnAnh6aQKNEMDirBN66rri37PCg\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · HELP: o mercado ficou em silêncio*\nTinha 49,382 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\n• Negociações em 24 h no início: 49,382 — https://www.geckoterminal.com/solana/pools/5sNtyN1V5dtaFGkfBnAnh6aQKNEMDirBN66rri37PCg\n• Negociações nas últimas 24 h: 0 — https://www.geckoterminal.com/solana/pools/5sNtyN1V5dtaFGkfBnAnh6aQKNEMDirBN66rri37PCg\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-my64d8cx-fcr-marketsilent",
+  "t": 1798392342417,
+  "mint": "FzkHdGJ6UViV11pheGWjptuy7tTJvwrJAWnKV2LwVLPH",
+  "symbol": "FCR",
+  "name": "FCR",
+  "image": "https://assets.geckoterminal.com/j80qplhvuothbf1q14ptfueailah",
+  "type": "market_silent",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "FCR: the market went silent",
+   "pt": "FCR: o mercado ficou em silêncio"
+  },
+  "body": {
+   "en": "FCR: the market went silent. Trades in 24 h when watching started: 26,435. Trades in the last 24 h: 0. A silent market is hard to sell into.",
+   "pt": "FCR: o mercado ficou em silêncio. Negócios em 24 h quando começou a observar: 26.435. Negócios nas últimas 24 h: 0. Um mercado silencioso é difícil de vender."
+  },
+  "narrator": "AI (openai-fast), checked against the facts",
+  "facts": [
+   {
+    "en": "Trades in 24 h when watching started",
+    "pt": "Negociações em 24 h no início",
+    "value": "26,435",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/DHmqpgWknxBjy28Mpck32XL7WMsXfdon5xo8YFpEqEYK"
+    }
+   },
+   {
+    "en": "Trades in the last 24 h",
+    "pt": "Negociações nas últimas 24 h",
+    "value": "0",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/DHmqpgWknxBjy28Mpck32XL7WMsXfdon5xo8YFpEqEYK"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · FCR: the market went silent\n\nFCR: the market went silent. Trades in 24 h when watching started: 26,435. Trades in the last 24 h: 0. A silent market is hard to sell into.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my64d8cx-fcr-marketsilent",
+    "pt": "🛡️ SolSentry · FCR: o mercado ficou em silêncio\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my64d8cx-fcr-marketsilent"
+   },
+   "telegram": {
+    "en": "*SolSentry · FCR: the market went silent*\nFCR: the market went silent. Trades in 24 h when watching started: 26,435. Trades in the last 24 h: 0. A silent market is hard to sell into.\n\n• Trades in 24 h when watching started: 26,435 — https://www.geckoterminal.com/solana/pools/DHmqpgWknxBjy28Mpck32XL7WMsXfdon5xo8YFpEqEYK\n• Trades in the last 24 h: 0 — https://www.geckoterminal.com/solana/pools/DHmqpgWknxBjy28Mpck32XL7WMsXfdon5xo8YFpEqEYK\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · FCR: o mercado ficou em silêncio*\nFCR: o mercado ficou em silêncio. Negócios em 24 h quando começou a observar: 26.435. Negócios nas últimas 24 h: 0. Um mercado silencioso é difícil de vender.\n\n• Negociações em 24 h no início: 26,435 — https://www.geckoterminal.com/solana/pools/DHmqpgWknxBjy28Mpck32XL7WMsXfdon5xo8YFpEqEYK\n• Negociações nas últimas 24 h: 0 — https://www.geckoterminal.com/solana/pools/DHmqpgWknxBjy28Mpck32XL7WMsXfdon5xo8YFpEqEYK\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
   "id": "a-my4nr51w-olano-liquiditypulled",
   "t": 1798303971668,
   "mint": "Gf4TK3TqmhoLMg5njhXmLQ6sVC1kvNFmdpX9yzrfrknC",
