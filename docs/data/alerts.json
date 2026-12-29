@@ -1,5 +1,320 @@
 [
  {
+  "id": "a-my87xw5n-2027-sellersscarce",
+  "t": 1798519277579,
+  "mint": "2UU9Lw1c8pAJXg8ATsAPcWEsYtm8vJSQB9vscxX6wBvd",
+  "symbol": "2027",
+  "name": "Live Until 2027",
+  "image": "https://assets.geckoterminal.com/uylaao4keymwac6hvc8kdgig3xvb",
+  "type": "sellers_scarce",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "2027: many buyers, very few sellers",
+   "pt": "2027: muitos compram, quase ninguém vende"
+  },
+  "body": {
+   "en": "2,007 different wallets bought in the last 6 hours, but only 26 wallets sold (5,751 sell transactions). Selling is concentrated in a handful of wallets.",
+   "pt": "2,007 carteiras diferentes compraram nas últimas 6 horas, mas só 26 carteiras venderam (5,751 vendas). As vendas estão concentradas em poucas carteiras."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Wallets that bought in 6 h",
+    "pt": "Carteiras que compraram em 6 h",
+    "value": "2,007",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/DmZYg5RHPbGvpQmaDAphNRA7RmRW3PBx82cKMFKQwsL"
+    }
+   },
+   {
+    "en": "Wallets that sold in 6 h",
+    "pt": "Carteiras que venderam em 6 h",
+    "value": "26",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/DmZYg5RHPbGvpQmaDAphNRA7RmRW3PBx82cKMFKQwsL"
+    }
+   },
+   {
+    "en": "Sell transactions in 6 h",
+    "pt": "Transações de venda em 6 h",
+    "value": "5,751",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/DmZYg5RHPbGvpQmaDAphNRA7RmRW3PBx82cKMFKQwsL"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · 2027: many buyers, very few sellers\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my87xw5n-2027-sellersscarce",
+    "pt": "🛡️ SolSentry · 2027: muitos compram, quase ninguém vende\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my87xw5n-2027-sellersscarce"
+   },
+   "telegram": {
+    "en": "*SolSentry · 2027: many buyers, very few sellers*\n2,007 different wallets bought in the last 6 hours, but only 26 wallets sold (5,751 sell transactions). Selling is concentrated in a handful of wallets.\n\n• Wallets that bought in 6 h: 2,007 — https://www.geckoterminal.com/solana/pools/DmZYg5RHPbGvpQmaDAphNRA7RmRW3PBx82cKMFKQwsL\n• Wallets that sold in 6 h: 26 — https://www.geckoterminal.com/solana/pools/DmZYg5RHPbGvpQmaDAphNRA7RmRW3PBx82cKMFKQwsL\n• Sell transactions in 6 h: 5,751 — https://www.geckoterminal.com/solana/pools/DmZYg5RHPbGvpQmaDAphNRA7RmRW3PBx82cKMFKQwsL\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · 2027: muitos compram, quase ninguém vende*\n2,007 carteiras diferentes compraram nas últimas 6 horas, mas só 26 carteiras venderam (5,751 vendas). As vendas estão concentradas em poucas carteiras.\n\n• Carteiras que compraram em 6 h: 2,007 — https://www.geckoterminal.com/solana/pools/DmZYg5RHPbGvpQmaDAphNRA7RmRW3PBx82cKMFKQwsL\n• Carteiras que venderam em 6 h: 26 — https://www.geckoterminal.com/solana/pools/DmZYg5RHPbGvpQmaDAphNRA7RmRW3PBx82cKMFKQwsL\n• Transações de venda em 6 h: 5,751 — https://www.geckoterminal.com/solana/pools/DmZYg5RHPbGvpQmaDAphNRA7RmRW3PBx82cKMFKQwsL\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-my87xw5n-hedwig-sellersscarce",
+  "t": 1798519277579,
+  "mint": "8MQi6k6h3EqftsNCxRpps1ktyLAN9VA3WELZcRjHYq1X",
+  "symbol": "Hedwig",
+  "name": "Baby Hedwig",
+  "image": "https://assets.geckoterminal.com/5extyt42tiutf7dle0v5zbogrqbg",
+  "type": "sellers_scarce",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "Hedwig: many buyers, very few sellers",
+   "pt": "Hedwig: muitos compram, quase ninguém vende"
+  },
+  "body": {
+   "en": "2,936 different wallets bought in the last 6 hours, but only 30 wallets sold (8,870 sell transactions). Selling is concentrated in a handful of wallets.",
+   "pt": "2,936 carteiras diferentes compraram nas últimas 6 horas, mas só 30 carteiras venderam (8,870 vendas). As vendas estão concentradas em poucas carteiras."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Wallets that bought in 6 h",
+    "pt": "Carteiras que compraram em 6 h",
+    "value": "2,936",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/31mqw6teZN5nKZssHjM6ji62pYogjCZio4kjzWKudXVH"
+    }
+   },
+   {
+    "en": "Wallets that sold in 6 h",
+    "pt": "Carteiras que venderam em 6 h",
+    "value": "30",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/31mqw6teZN5nKZssHjM6ji62pYogjCZio4kjzWKudXVH"
+    }
+   },
+   {
+    "en": "Sell transactions in 6 h",
+    "pt": "Transações de venda em 6 h",
+    "value": "8,870",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/31mqw6teZN5nKZssHjM6ji62pYogjCZio4kjzWKudXVH"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · Hedwig: many buyers, very few sellers\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my87xw5n-hedwig-sellersscarce",
+    "pt": "🛡️ SolSentry · Hedwig: muitos compram, quase ninguém vende\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my87xw5n-hedwig-sellersscarce"
+   },
+   "telegram": {
+    "en": "*SolSentry · Hedwig: many buyers, very few sellers*\n2,936 different wallets bought in the last 6 hours, but only 30 wallets sold (8,870 sell transactions). Selling is concentrated in a handful of wallets.\n\n• Wallets that bought in 6 h: 2,936 — https://www.geckoterminal.com/solana/pools/31mqw6teZN5nKZssHjM6ji62pYogjCZio4kjzWKudXVH\n• Wallets that sold in 6 h: 30 — https://www.geckoterminal.com/solana/pools/31mqw6teZN5nKZssHjM6ji62pYogjCZio4kjzWKudXVH\n• Sell transactions in 6 h: 8,870 — https://www.geckoterminal.com/solana/pools/31mqw6teZN5nKZssHjM6ji62pYogjCZio4kjzWKudXVH\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · Hedwig: muitos compram, quase ninguém vende*\n2,936 carteiras diferentes compraram nas últimas 6 horas, mas só 30 carteiras venderam (8,870 vendas). As vendas estão concentradas em poucas carteiras.\n\n• Carteiras que compraram em 6 h: 2,936 — https://www.geckoterminal.com/solana/pools/31mqw6teZN5nKZssHjM6ji62pYogjCZio4kjzWKudXVH\n• Carteiras que venderam em 6 h: 30 — https://www.geckoterminal.com/solana/pools/31mqw6teZN5nKZssHjM6ji62pYogjCZio4kjzWKudXVH\n• Transações de venda em 6 h: 8,870 — https://www.geckoterminal.com/solana/pools/31mqw6teZN5nKZssHjM6ji62pYogjCZio4kjzWKudXVH\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-my87xw5n-uscuba-sellersscarce",
+  "t": 1798519277579,
+  "mint": "FGH6J1KcShEKgAZSQz1HZPX7nF4vYRQo8YtFMekdptHV",
+  "symbol": "US.CUBA",
+  "name": "Trump vs Cuba",
+  "image": "https://assets.geckoterminal.com/fr4mxu4ekifkplyp9083wbq4vfj0",
+  "type": "sellers_scarce",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "US.CUBA: many buyers, very few sellers",
+   "pt": "US.CUBA: muitos compram, quase ninguém vende"
+  },
+  "body": {
+   "en": "2,029 different wallets bought in the last 6 hours, but only 22 wallets sold (11,789 sell transactions). Selling is concentrated in a handful of wallets.",
+   "pt": "2,029 carteiras diferentes compraram nas últimas 6 horas, mas só 22 carteiras venderam (11,789 vendas). As vendas estão concentradas em poucas carteiras."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Wallets that bought in 6 h",
+    "pt": "Carteiras que compraram em 6 h",
+    "value": "2,029",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/5jeG2YiR3tKVSSdqqmzgoLoCzd4K1txaZRu2ven3czEV"
+    }
+   },
+   {
+    "en": "Wallets that sold in 6 h",
+    "pt": "Carteiras que venderam em 6 h",
+    "value": "22",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/5jeG2YiR3tKVSSdqqmzgoLoCzd4K1txaZRu2ven3czEV"
+    }
+   },
+   {
+    "en": "Sell transactions in 6 h",
+    "pt": "Transações de venda em 6 h",
+    "value": "11,789",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/5jeG2YiR3tKVSSdqqmzgoLoCzd4K1txaZRu2ven3czEV"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · US.CUBA: many buyers, very few sellers\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my87xw5n-uscuba-sellersscarce",
+    "pt": "🛡️ SolSentry · US.CUBA: muitos compram, quase ninguém vende\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my87xw5n-uscuba-sellersscarce"
+   },
+   "telegram": {
+    "en": "*SolSentry · US.CUBA: many buyers, very few sellers*\n2,029 different wallets bought in the last 6 hours, but only 22 wallets sold (11,789 sell transactions). Selling is concentrated in a handful of wallets.\n\n• Wallets that bought in 6 h: 2,029 — https://www.geckoterminal.com/solana/pools/5jeG2YiR3tKVSSdqqmzgoLoCzd4K1txaZRu2ven3czEV\n• Wallets that sold in 6 h: 22 — https://www.geckoterminal.com/solana/pools/5jeG2YiR3tKVSSdqqmzgoLoCzd4K1txaZRu2ven3czEV\n• Sell transactions in 6 h: 11,789 — https://www.geckoterminal.com/solana/pools/5jeG2YiR3tKVSSdqqmzgoLoCzd4K1txaZRu2ven3czEV\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · US.CUBA: muitos compram, quase ninguém vende*\n2,029 carteiras diferentes compraram nas últimas 6 horas, mas só 22 carteiras venderam (11,789 vendas). As vendas estão concentradas em poucas carteiras.\n\n• Carteiras que compraram em 6 h: 2,029 — https://www.geckoterminal.com/solana/pools/5jeG2YiR3tKVSSdqqmzgoLoCzd4K1txaZRu2ven3czEV\n• Carteiras que venderam em 6 h: 22 — https://www.geckoterminal.com/solana/pools/5jeG2YiR3tKVSSdqqmzgoLoCzd4K1txaZRu2ven3czEV\n• Transações de venda em 6 h: 11,789 — https://www.geckoterminal.com/solana/pools/5jeG2YiR3tKVSSdqqmzgoLoCzd4K1txaZRu2ven3czEV\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-my87xw5n-usdc-supplyminted",
+  "t": 1798519277579,
+  "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "symbol": "USDC",
+  "name": "USD Coin",
+  "image": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+  "type": "supply_minted",
+  "severity": "high",
+  "status": "event",
+  "wallet": null,
+  "headline": {
+   "en": "USDC: new tokens were created",
+   "pt": "USDC: tokens novos foram criados"
+  },
+  "body": {
+   "en": "Supply went from 7,865,457,188 to 8,035,029,602 between two patrols (2.16% more). New supply dilutes what you hold.",
+   "pt": "A oferta foi de 7,865,457,188 para 8,035,029,602 entre duas rondas (2.16% a mais). Oferta nova dilui o que você tem."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Supply at the previous patrol",
+    "pt": "Oferta na ronda anterior",
+    "value": "7,865,457,188",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+   },
+   {
+    "en": "Supply now",
+    "pt": "Oferta agora",
+    "value": "8,035,029,602",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+   },
+   {
+    "en": "New tokens created",
+    "pt": "Tokens novos criados",
+    "value": "2.16%",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · USDC: new tokens were created\n\nSupply went from 7,865,457,188 to 8,035,029,602 between two patrols (2.16% more). New supply dilutes what you hold.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my87xw5n-usdc-supplyminted",
+    "pt": "🛡️ SolSentry · USDC: tokens novos foram criados\n\nA oferta foi de 7,865,457,188 para 8,035,029,602 entre duas rondas (2.16% a mais). Oferta nova dilui o que você tem.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my87xw5n-usdc-supplyminted"
+   },
+   "telegram": {
+    "en": "*SolSentry · USDC: new tokens were created*\nSupply went from 7,865,457,188 to 8,035,029,602 between two patrols (2.16% more). New supply dilutes what you hold.\n\n• Supply at the previous patrol: 7,865,457,188 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• Supply now: 8,035,029,602 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• New tokens created: 2.16% — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · USDC: tokens novos foram criados*\nA oferta foi de 7,865,457,188 para 8,035,029,602 entre duas rondas (2.16% a mais). Oferta nova dilui o que você tem.\n\n• Oferta na ronda anterior: 7,865,457,188 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• Oferta agora: 8,035,029,602 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• Tokens novos criados: 2.16% — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-my87xw5n-pyusd-supplyminted",
+  "t": 1798519277579,
+  "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+  "symbol": "PYUSD",
+  "name": "PayPal USD",
+  "image": "https://coin-images.coingecko.com/coins/images/31212/large/PYUSD_Token_Logo_2x.png?1765987788",
+  "type": "supply_minted",
+  "severity": "high",
+  "status": "event",
+  "wallet": null,
+  "headline": {
+   "en": "PYUSD: new tokens were created",
+   "pt": "PYUSD: tokens novos foram criados"
+  },
+  "body": {
+   "en": "PYUSD supply increased from 689,643,587 to 707,904,836, a 2.65% rise. New tokens dilute existing holders.",
+   "pt": "Oferta de PYUSD subiu de 689.643.587 para 707.904.836, alta de 2,65%. Novos tokens diluem quem já detém."
+  },
+  "narrator": "AI (openai-fast), checked against the facts",
+  "facts": [
+   {
+    "en": "Supply at the previous patrol",
+    "pt": "Oferta na ronda anterior",
+    "value": "689,643,587",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo"
+    }
+   },
+   {
+    "en": "Supply now",
+    "pt": "Oferta agora",
+    "value": "707,904,836",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo"
+    }
+   },
+   {
+    "en": "New tokens created",
+    "pt": "Tokens novos criados",
+    "value": "2.65%",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · PYUSD: new tokens were created\n\nPYUSD supply increased from 689,643,587 to 707,904,836, a 2.65% rise. New tokens dilute existing holders.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my87xw5n-pyusd-supplyminted",
+    "pt": "🛡️ SolSentry · PYUSD: tokens novos foram criados\n\nOferta de PYUSD subiu de 689.643.587 para 707.904.836, alta de 2,65%. Novos tokens diluem quem já detém.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-my87xw5n-pyusd-supplyminted"
+   },
+   "telegram": {
+    "en": "*SolSentry · PYUSD: new tokens were created*\nPYUSD supply increased from 689,643,587 to 707,904,836, a 2.65% rise. New tokens dilute existing holders.\n\n• Supply at the previous patrol: 689,643,587 — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n• Supply now: 707,904,836 — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n• New tokens created: 2.65% — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · PYUSD: tokens novos foram criados*\nOferta de PYUSD subiu de 689.643.587 para 707.904.836, alta de 2,65%. Novos tokens diluem quem já detém.\n\n• Oferta na ronda anterior: 689,643,587 — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n• Oferta agora: 707,904,836 — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n• Tokens novos criados: 2.65% — https://solscan.io/token/2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
   "id": "a-my7snvpl-fcr-liquiditypulled",
   "t": 1798493616201,
   "mint": "yXTfwHhD1eUQtzp6yNnEKFtzBZPdUh5ACbd6fW5pump",
@@ -8,7 +323,7 @@
   "image": "https://assets.geckoterminal.com/o5l6tsfuvkrh1xg657nofrmmrcz4",
   "type": "liquidity_pulled",
   "severity": "high",
-  "status": "open",
+  "status": "resolved",
   "wallet": null,
   "headline": {
    "en": "FCR: liquidity pulled from the exit pool",
@@ -70,7 +385,8 @@
     "en": "*SolSentry · FCR: liquidity pulled from the exit pool*\nFCR liquidity dropped from $293,950 to $0.000165 (100% down). With much less pool money, selling is harder or impossible.\n\n• Exit pool liquidity at the previous patrol: $293,950 — https://www.geckoterminal.com/solana/pools/Hz9L8ZvhJpbTuC9nkNRMU6TPneSMgzs3nyAEbnXLruY2\n• Exit pool liquidity now: $0.000165 — https://www.geckoterminal.com/solana/pools/Hz9L8ZvhJpbTuC9nkNRMU6TPneSMgzs3nyAEbnXLruY2\n• Drop: 100% — https://www.geckoterminal.com/solana/pools/Hz9L8ZvhJpbTuC9nkNRMU6TPneSMgzs3nyAEbnXLruY2\n• Pool: FCR / SOL — https://www.geckoterminal.com/solana/pools/Hz9L8ZvhJpbTuC9nkNRMU6TPneSMgzs3nyAEbnXLruY2\n\nData by CoinGecko API and Solana RPC",
     "pt": "*SolSentry · FCR: liquidez retirada do pool de saída*\nLiquidez do FCR caiu de $293.950 para $0,000165 (queda de 100%). Com muito menos dinheiro na pool, vender fica mais difícil ou impossível.\n\n• Liquidez do pool de saída na ronda anterior: $293,950 — https://www.geckoterminal.com/solana/pools/Hz9L8ZvhJpbTuC9nkNRMU6TPneSMgzs3nyAEbnXLruY2\n• Liquidez do pool de saída agora: $0.000165 — https://www.geckoterminal.com/solana/pools/Hz9L8ZvhJpbTuC9nkNRMU6TPneSMgzs3nyAEbnXLruY2\n• Queda: 100% — https://www.geckoterminal.com/solana/pools/Hz9L8ZvhJpbTuC9nkNRMU6TPneSMgzs3nyAEbnXLruY2\n• Pool: FCR / SOL — https://www.geckoterminal.com/solana/pools/Hz9L8ZvhJpbTuC9nkNRMU6TPneSMgzs3nyAEbnXLruY2\n\nDados da CoinGecko API e da rede Solana"
    }
-  }
+  },
+  "resolvedAt": 1798519277579
  },
  {
   "id": "a-my6ooii7-gtfs-liquiditypulled",
