@@ -1,5 +1,78 @@
 [
  {
+  "id": "a-mybx7fcx-fudel-liquiditypulled",
+  "t": 1798743111297,
+  "mint": "6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump",
+  "symbol": "FUDEL",
+  "name": "Fudel Castro",
+  "image": "https://assets.geckoterminal.com/6gb1or9mv2l5nnms2zccagvu1dg0",
+  "type": "liquidity_pulled",
+  "severity": "high",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "FUDEL: liquidity pulled from the exit pool",
+   "pt": "FUDEL: liquidez retirada do pool de saída"
+  },
+  "body": {
+   "en": "FUDEL exit pool liquidity dropped from $16,839 to $5,967, a 65% decrease. With less money in the pool, selling now costs more or may not be possible.",
+   "pt": "Liquidez da pool de saída do FUDEL caiu de $16.839 para $5.967, uma queda de 65%. Com menos dinheiro na pool, vender agora custa mais ou pode não ser possível."
+  },
+  "narrator": "AI (openai-fast), checked against the facts",
+  "facts": [
+   {
+    "en": "Highest exit pool liquidity since watching started",
+    "pt": "Maior liquidez do pool de saída desde o início",
+    "value": "$16,839",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/tawMdd81X3k7q1KzdZyYkA2zchXx5of1mBuoBErCV9q"
+    }
+   },
+   {
+    "en": "Exit pool liquidity now",
+    "pt": "Liquidez do pool de saída agora",
+    "value": "$5,967",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/tawMdd81X3k7q1KzdZyYkA2zchXx5of1mBuoBErCV9q"
+    }
+   },
+   {
+    "en": "Drop",
+    "pt": "Queda",
+    "value": "65%",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/tawMdd81X3k7q1KzdZyYkA2zchXx5of1mBuoBErCV9q"
+    }
+   },
+   {
+    "en": "Pool",
+    "pt": "Pool",
+    "value": "FUDEL / SOL",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/tawMdd81X3k7q1KzdZyYkA2zchXx5of1mBuoBErCV9q"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · FUDEL: liquidity pulled from the exit pool\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mybx7fcx-fudel-liquiditypulled",
+    "pt": "🛡️ SolSentry · FUDEL: liquidez retirada do pool de saída\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mybx7fcx-fudel-liquiditypulled"
+   },
+   "telegram": {
+    "en": "*SolSentry · FUDEL: liquidity pulled from the exit pool*\nFUDEL exit pool liquidity dropped from $16,839 to $5,967, a 65% decrease. With less money in the pool, selling now costs more or may not be possible.\n\n• Highest exit pool liquidity since watching started: $16,839 — https://www.geckoterminal.com/solana/pools/tawMdd81X3k7q1KzdZyYkA2zchXx5of1mBuoBErCV9q\n• Exit pool liquidity now: $5,967 — https://www.geckoterminal.com/solana/pools/tawMdd81X3k7q1KzdZyYkA2zchXx5of1mBuoBErCV9q\n• Drop: 65% — https://www.geckoterminal.com/solana/pools/tawMdd81X3k7q1KzdZyYkA2zchXx5of1mBuoBErCV9q\n• Pool: FUDEL / SOL — https://www.geckoterminal.com/solana/pools/tawMdd81X3k7q1KzdZyYkA2zchXx5of1mBuoBErCV9q\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · FUDEL: liquidez retirada do pool de saída*\nLiquidez da pool de saída do FUDEL caiu de $16.839 para $5.967, uma queda de 65%. Com menos dinheiro na pool, vender agora custa mais ou pode não ser possível.\n\n• Maior liquidez do pool de saída desde o início: $16,839 — https://www.geckoterminal.com/solana/pools/tawMdd81X3k7q1KzdZyYkA2zchXx5of1mBuoBErCV9q\n• Liquidez do pool de saída agora: $5,967 — https://www.geckoterminal.com/solana/pools/tawMdd81X3k7q1KzdZyYkA2zchXx5of1mBuoBErCV9q\n• Queda: 65% — https://www.geckoterminal.com/solana/pools/tawMdd81X3k7q1KzdZyYkA2zchXx5of1mBuoBErCV9q\n• Pool: FUDEL / SOL — https://www.geckoterminal.com/solana/pools/tawMdd81X3k7q1KzdZyYkA2zchXx5of1mBuoBErCV9q\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
   "id": "a-myb0sotj-2027-marketsilent",
   "t": 1798688676007,
   "mint": "2UU9Lw1c8pAJXg8ATsAPcWEsYtm8vJSQB9vscxX6wBvd",
