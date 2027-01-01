@@ -1,5 +1,131 @@
 [
  {
+  "id": "a-mydcpxzp-turbo-sellersscarce",
+  "t": 1798829635669,
+  "mint": "ABg997KAXAfuMMrafSMGkaLEQU8jxBKq5Z7TRGK75nA1",
+  "symbol": "TURBO",
+  "name": "Turbo",
+  "image": "https://assets.geckoterminal.com/k6k6owojazrau2k3l7f6v70y8t05",
+  "type": "sellers_scarce",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "TURBO: many buyers, very few sellers",
+   "pt": "TURBO: muitos compram, quase ninguém vende"
+  },
+  "body": {
+   "en": "1,987 different wallets bought in the last 6 hours, but only 22 wallets sold (9,439 sell transactions). Selling is concentrated in a handful of wallets.",
+   "pt": "1,987 carteiras diferentes compraram nas últimas 6 horas, mas só 22 carteiras venderam (9,439 vendas). As vendas estão concentradas em poucas carteiras."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Wallets that bought in 6 h",
+    "pt": "Carteiras que compraram em 6 h",
+    "value": "1,987",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/HJHNVMijnHBxhuadhQvHcbWmvVYbbjWrHau2HeGDRG9r"
+    }
+   },
+   {
+    "en": "Wallets that sold in 6 h",
+    "pt": "Carteiras que venderam em 6 h",
+    "value": "22",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/HJHNVMijnHBxhuadhQvHcbWmvVYbbjWrHau2HeGDRG9r"
+    }
+   },
+   {
+    "en": "Sell transactions in 6 h",
+    "pt": "Transações de venda em 6 h",
+    "value": "9,439",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/HJHNVMijnHBxhuadhQvHcbWmvVYbbjWrHau2HeGDRG9r"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · TURBO: many buyers, very few sellers\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mydcpxzp-turbo-sellersscarce",
+    "pt": "🛡️ SolSentry · TURBO: muitos compram, quase ninguém vende\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mydcpxzp-turbo-sellersscarce"
+   },
+   "telegram": {
+    "en": "*SolSentry · TURBO: many buyers, very few sellers*\n1,987 different wallets bought in the last 6 hours, but only 22 wallets sold (9,439 sell transactions). Selling is concentrated in a handful of wallets.\n\n• Wallets that bought in 6 h: 1,987 — https://www.geckoterminal.com/solana/pools/HJHNVMijnHBxhuadhQvHcbWmvVYbbjWrHau2HeGDRG9r\n• Wallets that sold in 6 h: 22 — https://www.geckoterminal.com/solana/pools/HJHNVMijnHBxhuadhQvHcbWmvVYbbjWrHau2HeGDRG9r\n• Sell transactions in 6 h: 9,439 — https://www.geckoterminal.com/solana/pools/HJHNVMijnHBxhuadhQvHcbWmvVYbbjWrHau2HeGDRG9r\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · TURBO: muitos compram, quase ninguém vende*\n1,987 carteiras diferentes compraram nas últimas 6 horas, mas só 22 carteiras venderam (9,439 vendas). As vendas estão concentradas em poucas carteiras.\n\n• Carteiras que compraram em 6 h: 1,987 — https://www.geckoterminal.com/solana/pools/HJHNVMijnHBxhuadhQvHcbWmvVYbbjWrHau2HeGDRG9r\n• Carteiras que venderam em 6 h: 22 — https://www.geckoterminal.com/solana/pools/HJHNVMijnHBxhuadhQvHcbWmvVYbbjWrHau2HeGDRG9r\n• Transações de venda em 6 h: 9,439 — https://www.geckoterminal.com/solana/pools/HJHNVMijnHBxhuadhQvHcbWmvVYbbjWrHau2HeGDRG9r\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-mydcpxzp-p27-sellersscarce",
+  "t": 1798829635669,
+  "mint": "BFTaG5yJY2XHFFDMbapLtty4RG46tQwarK7VaPPvJDGk",
+  "symbol": "P27",
+  "name": "PROJECT 2027",
+  "image": "https://assets.geckoterminal.com/35kfg0gxl8q9zkieabnxi7imknge",
+  "type": "sellers_scarce",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "P27: many buyers, very few sellers",
+   "pt": "P27: muitos compram, quase ninguém vende"
+  },
+  "body": {
+   "en": "2,025 wallets bought in 6 h, but only 15 wallets sold (11,715 sell transactions). Selling is concentrated in few wallets.",
+   "pt": "2.025 carteiras compraram em 6 h, mas apenas 15 venderam (11.715 transações de venda). Venda concentrada em poucas carteiras."
+  },
+  "narrator": "AI (openai-fast), checked against the facts",
+  "facts": [
+   {
+    "en": "Wallets that bought in 6 h",
+    "pt": "Carteiras que compraram em 6 h",
+    "value": "2,025",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/5hKq6rZBy4cu32LiwZdP39ujbcFX59c9DxC4Tshj3D5B"
+    }
+   },
+   {
+    "en": "Wallets that sold in 6 h",
+    "pt": "Carteiras que venderam em 6 h",
+    "value": "15",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/5hKq6rZBy4cu32LiwZdP39ujbcFX59c9DxC4Tshj3D5B"
+    }
+   },
+   {
+    "en": "Sell transactions in 6 h",
+    "pt": "Transações de venda em 6 h",
+    "value": "11,715",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/5hKq6rZBy4cu32LiwZdP39ujbcFX59c9DxC4Tshj3D5B"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · P27: many buyers, very few sellers\n\n2,025 wallets bought in 6 h, but only 15 wallets sold (11,715 sell transactions). Selling is concentrated in few wallets.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mydcpxzp-p27-sellersscarce",
+    "pt": "🛡️ SolSentry · P27: muitos compram, quase ninguém vende\n\n2.025 carteiras compraram em 6 h, mas apenas 15 venderam (11.715 transações de venda). Venda concentrada em poucas carteiras.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mydcpxzp-p27-sellersscarce"
+   },
+   "telegram": {
+    "en": "*SolSentry · P27: many buyers, very few sellers*\n2,025 wallets bought in 6 h, but only 15 wallets sold (11,715 sell transactions). Selling is concentrated in few wallets.\n\n• Wallets that bought in 6 h: 2,025 — https://www.geckoterminal.com/solana/pools/5hKq6rZBy4cu32LiwZdP39ujbcFX59c9DxC4Tshj3D5B\n• Wallets that sold in 6 h: 15 — https://www.geckoterminal.com/solana/pools/5hKq6rZBy4cu32LiwZdP39ujbcFX59c9DxC4Tshj3D5B\n• Sell transactions in 6 h: 11,715 — https://www.geckoterminal.com/solana/pools/5hKq6rZBy4cu32LiwZdP39ujbcFX59c9DxC4Tshj3D5B\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · P27: muitos compram, quase ninguém vende*\n2.025 carteiras compraram em 6 h, mas apenas 15 venderam (11.715 transações de venda). Venda concentrada em poucas carteiras.\n\n• Carteiras que compraram em 6 h: 2,025 — https://www.geckoterminal.com/solana/pools/5hKq6rZBy4cu32LiwZdP39ujbcFX59c9DxC4Tshj3D5B\n• Carteiras que venderam em 6 h: 15 — https://www.geckoterminal.com/solana/pools/5hKq6rZBy4cu32LiwZdP39ujbcFX59c9DxC4Tshj3D5B\n• Transações de venda em 6 h: 11,715 — https://www.geckoterminal.com/solana/pools/5hKq6rZBy4cu32LiwZdP39ujbcFX59c9DxC4Tshj3D5B\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
   "id": "a-mycgg3hd-usdc-supplyminted",
   "t": 1798775428513,
   "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
