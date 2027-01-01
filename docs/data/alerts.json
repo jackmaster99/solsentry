@@ -1,5 +1,68 @@
 [
  {
+  "id": "a-mycgg3hd-usdc-supplyminted",
+  "t": 1798775428513,
+  "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "symbol": "USDC",
+  "name": "USD Coin",
+  "image": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+  "type": "supply_minted",
+  "severity": "high",
+  "status": "event",
+  "wallet": null,
+  "headline": {
+   "en": "USDC: new tokens were created",
+   "pt": "USDC: tokens novos foram criados"
+  },
+  "body": {
+   "en": "USDC supply increased from 7,904,586,469 to 8,048,775,806, a 1.82% rise. New tokens dilute existing holders.",
+   "pt": "Oferta de USDC subiu de 7,904,586,469 para 8,048,775,806, alta de 1,82%. Novos tokens diluem quem já possui."
+  },
+  "narrator": "AI (openai-fast), checked against the facts",
+  "facts": [
+   {
+    "en": "Supply at the previous patrol",
+    "pt": "Oferta na ronda anterior",
+    "value": "7,904,586,469",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+   },
+   {
+    "en": "Supply now",
+    "pt": "Oferta agora",
+    "value": "8,048,775,806",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+   },
+   {
+    "en": "New tokens created",
+    "pt": "Tokens novos criados",
+    "value": "1.82%",
+    "source": {
+     "endpoint": "Solana RPC getMultipleAccounts (jsonParsed mint)",
+     "doc": "https://solana.com/docs/rpc/http/getmultipleaccounts",
+     "page": "https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · USDC: new tokens were created\n\nUSDC supply increased from 7,904,586,469 to 8,048,775,806, a 1.82% rise. New tokens dilute existing holders.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mycgg3hd-usdc-supplyminted",
+    "pt": "🛡️ SolSentry · USDC: tokens novos foram criados\n\nOferta de USDC subiu de 7,904,586,469 para 8,048,775,806, alta de 1,82%. Novos tokens diluem quem já possui.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-mycgg3hd-usdc-supplyminted"
+   },
+   "telegram": {
+    "en": "*SolSentry · USDC: new tokens were created*\nUSDC supply increased from 7,904,586,469 to 8,048,775,806, a 1.82% rise. New tokens dilute existing holders.\n\n• Supply at the previous patrol: 7,904,586,469 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• Supply now: 8,048,775,806 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• New tokens created: 1.82% — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · USDC: tokens novos foram criados*\nOferta de USDC subiu de 7,904,586,469 para 8,048,775,806, alta de 1,82%. Novos tokens diluem quem já possui.\n\n• Oferta na ronda anterior: 7,904,586,469 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• Oferta agora: 8,048,775,806 — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n• Tokens novos criados: 1.82% — https://solscan.io/token/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
   "id": "a-mybx7fcx-fudel-liquiditypulled",
   "t": 1798743111297,
   "mint": "6YyT8uBipqEJihYKFUenSseLC7aaw9hrg65snyswpump",
