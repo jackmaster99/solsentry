@@ -1,5 +1,164 @@
 [
  {
+  "id": "a-myep244v-uoaf-concentrationup",
+  "t": 1798910825071,
+  "mint": "GWuc3zw53dHcFfsTEhanvuEHfwFvxst3gdzAPQH7pump",
+  "symbol": "UOAF",
+  "name": "United Oil Asset Fund",
+  "image": "https://assets.geckoterminal.com/n0qt6moc3qffxu3hg312utw6k2rz",
+  "type": "concentration_up",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "UOAF: a few wallets now hold much more",
+   "pt": "UOAF: poucas carteiras agora concentram muito mais"
+  },
+  "body": {
+   "en": "The top 10 holders went from 9.1% to 99.9% of the supply. If they sell, the price can fall hard.",
+   "pt": "Os 10 maiores donos foram de 9.1% para 99.9% da oferta. Se eles venderem, o preço pode despencar."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Top 10 holders' share at start",
+    "pt": "Fatia dos 10 maiores no início",
+    "value": "9.1%",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/info",
+     "doc": "https://docs.coingecko.com/reference/token-info-contract-address",
+     "page": "https://www.geckoterminal.com/solana/tokens/GWuc3zw53dHcFfsTEhanvuEHfwFvxst3gdzAPQH7pump"
+    }
+   },
+   {
+    "en": "Top 10 holders' share now",
+    "pt": "Fatia dos 10 maiores agora",
+    "value": "99.9%",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/info",
+     "doc": "https://docs.coingecko.com/reference/token-info-contract-address",
+     "page": "https://www.geckoterminal.com/solana/tokens/GWuc3zw53dHcFfsTEhanvuEHfwFvxst3gdzAPQH7pump"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · UOAF: a few wallets now hold much more\n\nThe top 10 holders went from 9.1% to 99.9% of the supply. If they sell, the price can fall hard.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-myep244v-uoaf-concentrationup",
+    "pt": "🛡️ SolSentry · UOAF: poucas carteiras agora concentram muito mais\n\nOs 10 maiores donos foram de 9.1% para 99.9% da oferta. Se eles venderem, o preço pode despencar.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-myep244v-uoaf-concentrationup"
+   },
+   "telegram": {
+    "en": "*SolSentry · UOAF: a few wallets now hold much more*\nThe top 10 holders went from 9.1% to 99.9% of the supply. If they sell, the price can fall hard.\n\n• Top 10 holders' share at start: 9.1% — https://www.geckoterminal.com/solana/tokens/GWuc3zw53dHcFfsTEhanvuEHfwFvxst3gdzAPQH7pump\n• Top 10 holders' share now: 99.9% — https://www.geckoterminal.com/solana/tokens/GWuc3zw53dHcFfsTEhanvuEHfwFvxst3gdzAPQH7pump\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · UOAF: poucas carteiras agora concentram muito mais*\nOs 10 maiores donos foram de 9.1% para 99.9% da oferta. Se eles venderem, o preço pode despencar.\n\n• Fatia dos 10 maiores no início: 9.1% — https://www.geckoterminal.com/solana/tokens/GWuc3zw53dHcFfsTEhanvuEHfwFvxst3gdzAPQH7pump\n• Fatia dos 10 maiores agora: 99.9% — https://www.geckoterminal.com/solana/tokens/GWuc3zw53dHcFfsTEhanvuEHfwFvxst3gdzAPQH7pump\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-myep244v-p27-marketsilent",
+  "t": 1798910825071,
+  "mint": "BFTaG5yJY2XHFFDMbapLtty4RG46tQwarK7VaPPvJDGk",
+  "symbol": "P27",
+  "name": "PROJECT 2027",
+  "image": "https://assets.geckoterminal.com/35kfg0gxl8q9zkieabnxi7imknge",
+  "type": "market_silent",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "P27: the market went silent",
+   "pt": "P27: o mercado ficou em silêncio"
+  },
+  "body": {
+   "en": "It had 35,549 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.",
+   "pt": "Tinha 35,549 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender."
+  },
+  "narrator": "template",
+  "facts": [
+   {
+    "en": "Trades in 24 h when watching started",
+    "pt": "Negociações em 24 h no início",
+    "value": "35,549",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/5hKq6rZBy4cu32LiwZdP39ujbcFX59c9DxC4Tshj3D5B"
+    }
+   },
+   {
+    "en": "Trades in the last 24 h",
+    "pt": "Negociações nas últimas 24 h",
+    "value": "0",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/pools",
+     "doc": "https://docs.coingecko.com/reference/top-pools-contract-address",
+     "page": "https://www.geckoterminal.com/solana/pools/5hKq6rZBy4cu32LiwZdP39ujbcFX59c9DxC4Tshj3D5B"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · P27: the market went silent\n\nIt had 35,549 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-myep244v-p27-marketsilent",
+    "pt": "🛡️ SolSentry · P27: o mercado ficou em silêncio\n\nTinha 35,549 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-myep244v-p27-marketsilent"
+   },
+   "telegram": {
+    "en": "*SolSentry · P27: the market went silent*\nIt had 35,549 trades in 24 hours when watching started. In the last 24 hours: 0. A silent market is hard to sell into.\n\n• Trades in 24 h when watching started: 35,549 — https://www.geckoterminal.com/solana/pools/5hKq6rZBy4cu32LiwZdP39ujbcFX59c9DxC4Tshj3D5B\n• Trades in the last 24 h: 0 — https://www.geckoterminal.com/solana/pools/5hKq6rZBy4cu32LiwZdP39ujbcFX59c9DxC4Tshj3D5B\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · P27: o mercado ficou em silêncio*\nTinha 35,549 negociações em 24 horas quando a vigia começou. Nas últimas 24 horas: 0. Mercado parado é difícil de vender.\n\n• Negociações em 24 h no início: 35,549 — https://www.geckoterminal.com/solana/pools/5hKq6rZBy4cu32LiwZdP39ujbcFX59c9DxC4Tshj3D5B\n• Negociações nas últimas 24 h: 0 — https://www.geckoterminal.com/solana/pools/5hKq6rZBy4cu32LiwZdP39ujbcFX59c9DxC4Tshj3D5B\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
+  "id": "a-myep244v-ugr-concentrationup",
+  "t": 1798910825071,
+  "mint": "MBcHpJ6HUkgVfWeJgUiryMBzgHLv2rEsqmMvA7qpump",
+  "symbol": "UGR",
+  "name": "UGR",
+  "image": "https://assets.geckoterminal.com/bq8y3etke84h066wiru2gn5cjdle",
+  "type": "concentration_up",
+  "severity": "medium",
+  "status": "open",
+  "wallet": null,
+  "headline": {
+   "en": "UGR: a few wallets now hold much more",
+   "pt": "UGR: poucas carteiras agora concentram muito mais"
+  },
+  "body": {
+   "en": "UGR: Top 10 holders' share increased from 82.5% to 98.8%. Higher concentration raises sell pressure risk.",
+   "pt": "UGR: A participação dos 10 principais holders subiu de 82,5% para 98,8%. Maior concentração aumenta risco de pressão de venda."
+  },
+  "narrator": "AI (openai-fast), checked against the facts",
+  "facts": [
+   {
+    "en": "Top 10 holders' share at start",
+    "pt": "Fatia dos 10 maiores no início",
+    "value": "82.5%",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/info",
+     "doc": "https://docs.coingecko.com/reference/token-info-contract-address",
+     "page": "https://www.geckoterminal.com/solana/tokens/MBcHpJ6HUkgVfWeJgUiryMBzgHLv2rEsqmMvA7qpump"
+    }
+   },
+   {
+    "en": "Top 10 holders' share now",
+    "pt": "Fatia dos 10 maiores agora",
+    "value": "98.8%",
+    "source": {
+     "endpoint": "GET /onchain/networks/solana/tokens/{address}/info",
+     "doc": "https://docs.coingecko.com/reference/token-info-contract-address",
+     "page": "https://www.geckoterminal.com/solana/tokens/MBcHpJ6HUkgVfWeJgUiryMBzgHLv2rEsqmMvA7qpump"
+    }
+   }
+  ],
+  "drafts": {
+   "x": {
+    "en": "🛡️ SolSentry · UGR: a few wallets now hold much more\n\nUGR: Top 10 holders' share increased from 82.5% to 98.8%. Higher concentration raises sell pressure risk.\n\nData: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-myep244v-ugr-concentrationup",
+    "pt": "🛡️ SolSentry · UGR: poucas carteiras agora concentram muito mais\n\nDados: @coingecko_api\nhttps://jackmaster99.github.io/solsentry/#a-myep244v-ugr-concentrationup"
+   },
+   "telegram": {
+    "en": "*SolSentry · UGR: a few wallets now hold much more*\nUGR: Top 10 holders' share increased from 82.5% to 98.8%. Higher concentration raises sell pressure risk.\n\n• Top 10 holders' share at start: 82.5% — https://www.geckoterminal.com/solana/tokens/MBcHpJ6HUkgVfWeJgUiryMBzgHLv2rEsqmMvA7qpump\n• Top 10 holders' share now: 98.8% — https://www.geckoterminal.com/solana/tokens/MBcHpJ6HUkgVfWeJgUiryMBzgHLv2rEsqmMvA7qpump\n\nData by CoinGecko API and Solana RPC",
+    "pt": "*SolSentry · UGR: poucas carteiras agora concentram muito mais*\nUGR: A participação dos 10 principais holders subiu de 82,5% para 98,8%. Maior concentração aumenta risco de pressão de venda.\n\n• Fatia dos 10 maiores no início: 82.5% — https://www.geckoterminal.com/solana/tokens/MBcHpJ6HUkgVfWeJgUiryMBzgHLv2rEsqmMvA7qpump\n• Fatia dos 10 maiores agora: 98.8% — https://www.geckoterminal.com/solana/tokens/MBcHpJ6HUkgVfWeJgUiryMBzgHLv2rEsqmMvA7qpump\n\nDados da CoinGecko API e da rede Solana"
+   }
+  }
+ },
+ {
   "id": "a-mydv7sou-turbo-liquiditypulled",
   "t": 1798860701694,
   "mint": "ABg997KAXAfuMMrafSMGkaLEQU8jxBKq5Z7TRGK75nA1",
